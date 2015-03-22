@@ -8,8 +8,23 @@ If you wish to contribute but you don't know what to do, feel free to [browse ta
 
 <small>Main contributors are [db0](http://github.com/db0company/) and [Lamagicien](http://github.com/Engil/).</small>
 
-_Note: To contribute to [School Idol Contest](http://schoolido.lu/contest/), go to [the other repo](https://github.com/Engil/SchoolIdolContest)._
+## School Idol Contest
 
+### Repository
+
+[SchoolIdolTomodachi/SchoolIdolContest](https://github.com/SchoolIdolTomodachi/SchoolIdolContest)
+
+### Contributors Guide
+
+See [School Idol Contest repo README](https://github.com/SchoolIdolTomodachi/SchoolIdolContest#readme)
+
+## School Idol Tomodachi Website & API
+
+### Repository
+
+[SchoolIdolTomodachi/SchoolIdolAPI](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI)
+
+### Contributors Guide
 #### Install the 1st time
 
 ```shell
