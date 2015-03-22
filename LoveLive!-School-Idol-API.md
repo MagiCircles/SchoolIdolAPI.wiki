@@ -8,9 +8,15 @@ _Note that since we provide this service for free, unfortunately, we cannot 100%
 
 If you would like to get more data that is not available in the current API, [contact us](http://schoolido.lu/#contactModal) and we will see what we can do for you ;)
 
-If you would like to contribute, see [the __contribute__ page](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/Contribute).
+If you would like to contribute, see [[the contribute page|Contribute]].
 
 ## Methods
+
+1. [Get a __card__ by id](#get-a-card-by-id)
+2. [Get the list of __cards__](#get-the-list-of-cards)
+3. [Get only card ids](#get-only-card-ids)
+4. [Get the list of __events__](#get-the-list-of-events)
+5. [Get the list of __idols__](#get-the-list-of-idols)
 
 ### Get a card by id
 ```json
