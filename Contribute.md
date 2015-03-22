@@ -1,0 +1,110 @@
+# Contribute
+
+Our project is **open-source** and open for contributions. We would be more than happy to accept your **pull-requests** on GitHub.
+
+The website has been made using [Django](https://docs.djangoproject.com/), the facemash has been made using [Pyramid](http://www.pylonsproject.org/), and the public API has been made using [Django-Rest-Framework](http://www.django-rest-framework.org/), so in Python. We also use [LESS CSS](http://lesscss.org/), [Bootstrap](http://getbootstrap.com/), [JQuery](http://jquery.com/) and [Bower](http://bower.io/) for the front-end of the website.
+
+If you wish to contribute but you don't know what to do, feel free to [browse tasks that are ready to be implemented](https://waffle.io/schoolidoltomodachi/schoolidolapi): [![Stories in Ready](https://badge.waffle.io/schoolidoltomodachi/schoolidolapi.png?label=ready&title=Ready)](https://waffle.io/schoolidoltomodachi/schoolidolapi)
+
+<small>Main contributors are [db0](http://github.com/db0company/) and [Lamagicien](http://github.com/Engil/).</small>
+
+_Note: To contribute to [School Idol Contest](http://schoolido.lu/contest/), go to [the other repo](https://github.com/Engil/SchoolIdolContest)._
+
+#### Install the 1st time
+
+```shell
+# Install pre-requirements
+apt-get install libpython-dev libffi-dev python-virtualenv libmysqlclient-dev nodejs
+
+# Create a virtualenv to isolate the package dependencies locally
+virtualenv env
+source env/bin/activate
+
+# Clone the repo
+git clone git@github.com:db0company/SchoolIdolAPI.git
+cd SchoolIdolAPI
+
+# Install packages, no need to be root
+pip install -r requirements.txt
+
+# Create tables, initialize database
+python manage.py migrate
+
+# Fill database with cards
+python manage.py importcards
+
+# Compile localized messages
+python manage.py compilemessages
+
+# Download front-end dependencies
+npm install -g bower lessc
+bower install
+
+# Compile LESS to CSS
+lessc -x web/static/less/style.less web/static/css/style.less
+```
+
+#### Anytime
+
+##### Reactivate the environment
+```shell
+source env/bin/activate
+```
+
+##### Launch the server
+
+```shell
+python manage.py runserver
+```
+If you want it to be externally visible, add an extra argument `0.0.0.0:8000`.
+
+No need to restart it to see your modifications, the server reloads itself automatically.
+
+##### Whenever you change the models
+
+```shell
+python manage.py makemigrations
+python manage.py migrate
+```
+
+##### Whenever you add messages that should be translated
+
+Generate terms:
+```shell
+python manage.py makemessages -l ja --ignore=env/* --ignore=schoolidolapi/settings.py --ignore=api/models_languages.py
+```
+
+Then go to [POEditor](https://poeditor.com/projects/view?id=29518) and import the tems. When the new terms are translated in all languages, generate the new files and put them in the repo. Either manually or using the [POEditor integration](https://poeditor.com/github/projects).
+
+Compile all languages
+```shell
+python manage.py compilemessages
+```
+
+##### Update the cards & events from the internet
+
+```shell
+python manage.py importcards
+```
+
+Extra command line arguments:
+- `redownload` will download the images for the cards, even when they already have been downloaded
+- `delete` will remove all information about `cards` and `events` in the database
+- `local` will consider you already have the `*.html` files with information at the root of the repo and will not download them from the internet (good for testing & development)
+
+##### Fill the database with users' location
+
+To show locations on the map at `/map/` (http://schoolido.lu/map/)
+
+```shell
+python manage.py latlong
+```
+
+Extra command line arguments:
+- `reload` will force reload all the locations in the database, even the ones already in. This is not recommended since OpenStreetMap has service restrictions.
+
+##### When you edit the style
+
+Edit `web/templates/base.html` and uncomment the LESS lines + comment the CSS line.
+
+Modify only the LESS files. To see the changes while changing the code, add `#!watch` at the end of the URL. Do not commit the CSS files nor the changes in `base.html`.
