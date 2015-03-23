@@ -1,5 +1,3 @@
-# Contribute
-
 Our project is **open-source** and open for contributions. We would be more than happy to accept your **pull-requests** on GitHub.
 
 The website has been made using [Django](https://docs.djangoproject.com/), the facemash has been made using [Pyramid](http://www.pylonsproject.org/), and the public API has been made using [Django-Rest-Framework](http://www.django-rest-framework.org/), so in Python. We also use [LESS CSS](http://lesscss.org/), [Bootstrap](http://getbootstrap.com/), [JQuery](http://jquery.com/) and [Bower](http://bower.io/) for the front-end of the website.
