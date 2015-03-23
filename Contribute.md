@@ -54,7 +54,7 @@ npm install -g bower lessc
 bower install
 
 # Compile LESS to CSS
-lessc -x web/static/less/style.less web/static/css/style.less
+lessc -x web/static/less/style.less web/static/css/style.css
 ```
 
 #### Anytime
