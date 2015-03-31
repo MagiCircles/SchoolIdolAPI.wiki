@@ -115,9 +115,3 @@ python manage.py latlong
 
 Extra command line arguments:
 - `reload` will force reload all the locations in the database, even the ones already in. This is not recommended since OpenStreetMap has service restrictions.
-
-##### When you edit the style
-
-Edit `web/templates/base.html` and uncomment the LESS lines + comment the CSS line.
-
-Modify only the LESS files. To see the changes while changing the code, add `#!watch` at the end of the URL. Do not commit the CSS files nor the changes in `base.html`.
