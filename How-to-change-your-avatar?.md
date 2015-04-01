@@ -2,4 +2,4 @@ If you want to show your avatar from **Twitter** or **Facebook**, go to [your se
 
 If you want another avatar, go to [Gravatar.com](https://en.gravatar.com/) and create an account using the same email address you used to sign up, then upload your avatar.
 
-Note that it might take some time to update your avatar on the website.
+_Note that it might take some time to update your avatar on the website._
