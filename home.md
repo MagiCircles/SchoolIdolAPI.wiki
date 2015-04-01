@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-# Cards
+## Cards
 
 - [[What's the difference between the deck, the album and the present box?]]
 - [[How to add a card?]]
@@ -9,7 +9,7 @@
 - [[How to delete a card?]]
 - [[Why my cards are not automatically imported?]]
 
-# Profile
+## Profile
 
 - [[How to add your location on the map?]]
 - [[How to recover your password or username?]]
@@ -17,12 +17,12 @@
 - [[How to change your avatar?]]
 - [[My avatar doesn't change!]]
 
-# Help us!
+## Help us!
 
 - Do you speak another language? [[Translate the website]]
 - Help us find the videos of side stories in JP: [Edit the Google Spreadsheet](https://docs.google.com/spreadsheets/d/1AlLTBEuxEBXSVcxE6PpyE8ZcjWfvAQQCsgnKQyFQlPY/edit#gid=0)
 
-# Developers
+## Developers
 
 - [[LoveLive! School Idol API]]
 - [[Contribute]]
