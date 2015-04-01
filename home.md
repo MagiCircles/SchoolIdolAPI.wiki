@@ -1,3 +1,5 @@
+[![school idol tomodachi](http://i.imgur.com/6oHYT4B.png)](http://schoolido.lu/)
+
 # Frequently Asked Questions
 
 ## Cards
