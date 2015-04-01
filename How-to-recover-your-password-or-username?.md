@@ -1,0 +1,1 @@
+Send us an email contact@schoolido.lu from the email address you used to sign up. We will reset your password for you.
