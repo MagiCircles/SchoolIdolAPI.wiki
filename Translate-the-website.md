@@ -1,0 +1,12 @@
+Thank you so much for your help!
+
+- Send us an email to contact@schoolido.lu to tell us you want to help, and the language you can speak.
+- We will add you to our tool called POEditor.
+- You will receive an email from POEditor and will have to click on the link.
+- The tool is very easy to use!
+- If you have any question, feel free to ask.
+
+- You can get more info about the context in the comments and ask questions in the comments as well:
+![poeditor comments](http://i.imgur.com/Qwrs2xG.png)
+
+​- ​You should translate the terms the same way you would talk to a friend in your language about the game. For instance, if you say "Smile" and "idolized" without translating, then you shouldn't translate the terms. If you translate "card" orally, then you should translate.
