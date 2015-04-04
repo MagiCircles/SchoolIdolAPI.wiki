@@ -9,7 +9,7 @@ Verifications are done manually by the staff of School Idol Tomodachi.
 - Open the game you want to get verified
 - Go to "Other" (その他) then "Profile" (プロフィール) and take a screenshot
 - Go to "Members" (部員) then "Member List" (部員リスト), order by "Rarity" (レアリティ) and take screenshots of all the pages that have URs
-- Send an email to contact@schoolido.lu with a link to your profile and the screenshots
+- Send an email to verify@schoolido.lu with a link to your profile and the screenshots
 
 _[[How to take screenshots?]]_
 
@@ -17,7 +17,7 @@ _[[How to take screenshots?]]_
 --
 
 - Generate a transfer code on the game
-- Send an email to contact@schoolido.lu with a link to your profile and the transfer code
+- Send an email to verify@schoolido.lu with a link to your profile and the transfer code
 - Once we verify your account, we will send you back an email with a new transfer code
 
 _We will only check that your account on the website is the same that on the app, and will not change anything on your account. We have an iPhone and an Android phone to test each, so you will not loose any loveca._
