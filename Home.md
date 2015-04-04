@@ -18,6 +18,7 @@
 - [[How to recover your password or username?]]
 - [[How to recover your comments on your profile page when you changed your username?]]
 - [[How to change your avatar?]]
+- [[How to get a verified account?|Verified Accounts]]
 
 ## Help us!
 
