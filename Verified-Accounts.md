@@ -22,7 +22,7 @@ _[[How to take screenshots?]]_
  - if you play on Android/iPhone
 - Once we verify your account, we will send you back an email with a new transfer code
 
-_We will only check that your account on the website is the same that on the app, and will not change anything on your account._
+_We will enter the transfer code in one of our devices, check the info, then generate a new transfer code and send it back. We're not going to do anything with your LPs, lovecas, cards, or anything else :)_
 
 ![gold verified](http://i.imgur.com/RzY62A5.png)
 
