@@ -16,8 +16,8 @@ _[[How to take screenshots?]]_
 --
 
 - Generate a transfer code on the game
-- Send an email to verify@schoolido.lu:
- - with a link to your profile
+- Send an email to verify@schoolido.lu with:
+ - a link to your profile
  - the transfer code
  - if you play on Android/iPhone
 - Once we verify your account, we will send you back an email with a new transfer code
