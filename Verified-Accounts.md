@@ -53,6 +53,12 @@ However, if your rank jumps too fast or you get too many URs at once, we might a
 
 We have an iPhone and an Android phone to verify your accounts, so you will not lose any loveca.
 
+#### What if you transfer my account while I play a song?
+
+During events, we always ask for a confirmation right before doing it to make sure we don't stop you in the middle of a song.
+
+If no event is going on but you still want to be notified before we transfer your account, just say so in your email :)
+
 #### What are the benefits of a Gold Verification over a Silver Verification?
 
 Besides the pretty gold star, nothing.
