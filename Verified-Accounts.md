@@ -16,7 +16,10 @@ _[[How to take screenshots?]]_
 --
 
 - Generate a transfer code on the game
-- Send an email to verify@schoolido.lu with a link to your profile and the transfer code
+- Send an email to verify@schoolido.lu:
+ - with a link to your profile
+ - the transfer code
+ - if you play on Android/iPhone
 - Once we verify your account, we will send you back an email with a new transfer code
 
 _We will only check that your account on the website is the same that on the app, and will not change anything on your account._
@@ -48,7 +51,7 @@ However, if your rank jumps too fast or you get too many URs at once, we might a
 
 #### Will I lose my lovecas if you transfer my account?
 
-We have an iPhone and an Android phone to test each, so you will not lose any loveca.
+We have an iPhone and an Android phone to verify your accounts, so you will not lose any loveca.
 
 #### What are the benefits of a Gold Verification over a Silver Verification?
 
