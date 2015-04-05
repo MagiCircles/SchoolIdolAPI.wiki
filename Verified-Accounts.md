@@ -3,7 +3,7 @@ It's very easy and doesn't take a lot of time.
 
 Verifications are done manually by the staff of School Idol Tomodachi.
 
-Silver Verification (with screenshots)
+![silver](http://i.imgur.com/gKH6quR.png) Silver Verification (with screenshots)
 --
 
 - Open the game you want to get verified
@@ -15,7 +15,7 @@ _[[How to take screenshots?]]_
 
 ![silver verified profile](http://i.imgur.com/QNhlMCV.png)
 
-Gold Verification (with transfer code)
+![gold](http://i.imgur.com/sc7Zh5i.png) Gold Verification (with transfer code)
 --
 
 - Generate a transfer code on the game
