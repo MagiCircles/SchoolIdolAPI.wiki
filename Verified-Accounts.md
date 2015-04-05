@@ -50,6 +50,10 @@ However, if your rank jumps too fast or you get too many URs at once, we might a
 
 We have an iPhone and an Android phone to test each, so you will not lose any loveca.
 
+#### What are the benefits of a Gold Verification over a Silver Verification?
+
+Besides the pretty gold star, nothing. However, Gold verification will be required in the future for people who wish to trade accounts.
+
 #### Transfer code? Seriously?
 
 _If you prefer not to trust us, that's OK. We totally understand. You can go for the Silver Verification! (or no verification at all)_
