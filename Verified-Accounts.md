@@ -22,9 +22,7 @@ _[[How to take screenshots?]]_
 - Send an email to verify@schoolido.lu with a link to your profile and the transfer code
 - Once we verify your account, we will send you back an email with a new transfer code
 
-_We will only check that your account on the website is the same that on the app, and will not change anything on your account. We have an iPhone and an Android phone to test each, so you will not loose any loveca._
-
-_If you prefer not to trust us, no worries, you can go for the Silver Verification._
+_We will only check that your account on the website is the same that on the app, and will not change anything on your account._
 
 ![gold verified](http://i.imgur.com/RzY62A5.png)
 
@@ -50,3 +48,13 @@ Being verified is required to have a rank over 200. Otherwise, it's up to you.
 No, you're considered a trusted user.
 
 However, if your rank jumps too fast or you get too much URs at once, we might ask you to send us new proofs.
+
+#### Will I lose my lovecas if you transfer my account?
+
+We have an iPhone and an Android phone to test each, so you will not lose any loveca.
+
+#### Transfer code? Seriously?
+
+_If you prefer not to trust us, that's OK. We totally understand. You can go for the Silver Verification!_
+
+The main reason for this is that we are currently working on a "Safe Transfer" feature with the admins of the Facebook Trading group, because they are having lots of issues with scammers.
