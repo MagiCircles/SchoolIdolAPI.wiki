@@ -52,7 +52,9 @@ We have an iPhone and an Android phone to test each, so you will not lose any lo
 
 #### What are the benefits of a Gold Verification over a Silver Verification?
 
-Besides the pretty gold star, nothing. However, Gold verification will be required in the future for people who wish to trade accounts.
+Besides the pretty gold star, nothing.
+
+Gold verification will be required in the future for people who wish to trade accounts.
 
 #### Transfer code? Seriously?
 
