@@ -32,7 +32,7 @@ Frequently Asked Questions
 #### Who can get verified?
 
 - Accounts with a rank above 50.
-- Filled profile on School Idol Tomodachi with minimum: URs, SRs, friend ID and rank.
+- Filled profiles on School Idol Tomodachi with at least: URs, SRs, friend ID and rank.
 
 #### Do I have to?
 
@@ -40,14 +40,14 @@ Being verified is required to have a rank over 200. Otherwise, it's up to you.
 
 #### What do you verify?
 
-- Rank is equal or higher
+- Rank is equal or higher to the one on your profile
 - URs and idolized SRs
 
 #### Do I have to get verified again when I rank up or get new URs?
 
 No, you're considered a trusted user.
 
-However, if your rank jumps too fast or you get too much URs at once, we might ask you to send us new proofs.
+However, if your rank jumps too fast or you get too many URs at once, we might ask you to send us new a new proof.
 
 #### Will I lose my lovecas if you transfer my account?
 
