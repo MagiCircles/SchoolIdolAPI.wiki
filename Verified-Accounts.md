@@ -33,6 +33,7 @@ Frequently Asked Questions
 
 - Accounts with a rank above 50.
 - Filled profiles on School Idol Tomodachi with at least: URs, SRs, friend ID and rank.
+- For Gold: JP or EN accounts on iPhone or Android
 
 #### Do I have to?
 
