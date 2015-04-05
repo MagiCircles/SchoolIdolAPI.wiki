@@ -1,6 +1,3 @@
-Increase your community recognition and credibility: get a verified account!
-It's very easy and doesn't take a lot of time.
-
 Verifications are done manually by the staff of School Idol Tomodachi.
 
 ![silver](http://i.imgur.com/gKH6quR.png) Silver Verification (with screenshots)
@@ -55,6 +52,10 @@ We have an iPhone and an Android phone to test each, so you will not lose any lo
 
 #### Transfer code? Seriously?
 
-_If you prefer not to trust us, that's OK. We totally understand. You can go for the Silver Verification!_
+_If you prefer not to trust us, that's OK. We totally understand. You can go for the Silver Verification! (or no verification at all)_
 
-The main reason for this is that we are currently working on a "Safe Transfer" feature with the admins of the Facebook Trading group, because they are having lots of issues with scammers.
+The main reasons for this feature are:
+- We recently got tons of fake accounts, and that's not cool
+- We are currently working on a "Safe Transfer" feature with the admins of the Facebook Trading group, since a lot of scammers steal accounts so they need a trusted platform
+- Lots of people set their rank very high just to be on top of the ranking on the website, not cool. 
+- We made a survey, and the most popular feature were verified accounts. Which is probably because badges on profiles look cool :)
