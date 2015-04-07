@@ -16,17 +16,17 @@ _[[How to take screenshots?]]_
 ![gold](http://i.imgur.com/sc7Zh5i.png) Gold Verification (with transfer code)
 --
 
-- Generate a transfer code on the game
+- Generate a transfer code on the game. _[[How to generate a transfer code?]]_
 - Send an email to verify@schoolido.lu with:
  - a link to your profile
  - the transfer code
  - if you play on Android/iPhone
  - "Gold" in the subject
-- Once we verify your account, we will send you back an email with a new transfer code
+- Once we verify your account, we will send you back an email with a new transfer code. _[[How to enter a transfer code?]]_
 
 _We will enter the transfer code in one of our devices, check the info, then generate a new transfer code and send it back. We're not going to do anything with your LPs, lovecas, cards, or anything else :)_
 
-_Note: To make sure you get back your account safely, we keep your account on a device until you take it back, so we can re-generate a transfer code if you're having trouble. In consideration to others that want to be verified, please take it back as soon as possible so we can use the testing device!_
+_Note: The device used to verify will not be used for anything else until you take your account back, to make sure you don't have any trouble. In consideration to others that want to be verified, **please take it back as soon as possible**!_
 
 ![gold verified](http://i.imgur.com/RzY62A5.png)
 
@@ -62,11 +62,22 @@ No, you're considered a trusted user.
 
 However, if your rank jumps too fast or you get too many URs at once, we might ask you to send us new a new proof.
 
-#### Who does the verification?
+#### Who's in charge of the verification?
 
-Verifications are done manually by the staff of School Idol Tomodachi:
+Verifications are done _manually_ by the staff of School Idol Tomodachi:
 - Silver are verified by [Lamagicien](http://schoolido.lu/user/Lamagicien/) or [db0](schoolido.lu/user/db0/)
 - Gold are verified by [db0](http://schoolido.lu/user/db0/)
+
+
+#### I don't like this feature. Why did you do that?
+
+The main reasons for this feature are:
+- We recently got tons of fake accounts, and that's not cool
+- We are currently working on a "Safe Transfer" feature with the admins of the Facebook Trading group, since a lot of scammers steal accounts so they need a trusted platform
+- Lots of people set their rank very high just to be on top of the ranking on the website, not cool. 
+- We made a survey, and the most popular feature were verified accounts. Which is probably because badges on profiles look cool :)
+
+We hope your understand, but feel free to ask any question!
 
 ### Gold Verification FAQ
 
@@ -96,15 +107,3 @@ Besides the pretty gold star, nothing.
 We already verified [a lot of accounts](http://schoolido.lu/users/?term=&ordering=-accounts_set__verified), and all those happy players got back their accounts very quickly without losing anything.
 
 _If you prefer not to trust us, that's OK. We totally understand. You can go for the Silver Verification! (or no verification at all)_
-
----
-
-#### Why the f*ck did you decided to add this sh*tty feature?
-
-The main reasons for this feature are:
-- We recently got tons of fake accounts, and that's not cool
-- We are currently working on a "Safe Transfer" feature with the admins of the Facebook Trading group, since a lot of scammers steal accounts so they need a trusted platform
-- Lots of people set their rank very high just to be on top of the ranking on the website, not cool. 
-- We made a survey, and the most popular feature were verified accounts. Which is probably because badges on profiles look cool :)
-
-We hope your understand, but feel free to ask any question!
