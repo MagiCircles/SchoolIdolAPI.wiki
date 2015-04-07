@@ -46,21 +46,29 @@ Frequently Asked Questions
 
 #### Do I have to?
 
-Absolutely not! Feel free to use School Idol Tomodachi the way you want. Verified accounts is just a service we provide for people who wanted.
+Absolutely not! Feel free to use School Idol Tomodachi the way you want. Verified accounts is just a service we provide for people who want it.
 
 However, to make sure the players ranking makes sense, we do not allow non-verified accounts to have a rank above 200. Thanks for your understanding.
 
 #### What do you verify?
 
+- Friend ID
 - Rank is equal or higher to the one on your profile
 - URs and idolized SRs
-- Friend ID
 
 #### Do I have to get verified again when I rank up or get new URs?
 
 No, you're considered a trusted user.
 
 However, if your rank jumps too fast or you get too many URs at once, we might ask you to send us new a new proof.
+
+#### Who does the verification?
+
+Verifications are done manually by the staff of School Idol Tomodachi:
+- Silver are verified by [Lamagicien](http://schoolido.lu/user/Lamagicien/) or [db0](schoolido.lu/user/db0/)
+- Gold are verified by [db0](http://schoolido.lu/user/db0/)
+
+### Gold Verification FAQ
 
 #### Will I lose my lovecas if you transfer my account?
 
@@ -72,6 +80,13 @@ Please allow a 30 minutes window for us to verify your account after you send yo
 
 If we couldn't verify it within 30 minutes, we will ask you by email if "now" is the right time to do it and wait for your confirmation, to make sure you don't lose any LP or we don't stop you in the middle of a song.
 
+#### What are the devices you use to verify accounts?
+
+- Android EN: Nexus 7 first generation, Nexus 7 last generation, Galaxy Nexus
+- Android JP: Nexus 7 first generation
+- iOs JP: iPhone 5
+- iOs EN: iPhone 5
+
 #### What are the benefits of a Gold Verification over a Silver Verification?
 
 Besides the pretty gold star, nothing.
@@ -82,11 +97,7 @@ We already verified [a lot of accounts](http://schoolido.lu/users/?term=&orderin
 
 _If you prefer not to trust us, that's OK. We totally understand. You can go for the Silver Verification! (or no verification at all)_
 
-#### Who does the verification?
-
-Verifications are done manually by the staff of School Idol Tomodachi:
-- Silver are verified by [Lamagicien](http://schoolido.lu/user/Lamagicien/) or [db0](schoolido.lu/user/db0/)
-- Gold are verified by [db0](http://schoolido.lu/user/db0/)
+---
 
 #### Why the f*ck did you decided to add this sh*tty feature?
 
