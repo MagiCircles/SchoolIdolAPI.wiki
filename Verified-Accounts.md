@@ -1,5 +1,3 @@
-Verifications are done manually by the staff of School Idol Tomodachi.
-
 ![silver](http://i.imgur.com/gKH6quR.png) Silver Verification (with screenshots)
 --
 
@@ -83,6 +81,12 @@ Besides the pretty gold star, nothing.
 We already verified [a lot of accounts](http://schoolido.lu/users/?term=&ordering=-accounts_set__verified), and all those happy players got back their accounts very quickly without losing anything.
 
 _If you prefer not to trust us, that's OK. We totally understand. You can go for the Silver Verification! (or no verification at all)_
+
+#### Who does the verification?
+
+Verifications are done manually by the staff of School Idol Tomodachi:
+- Silver are verified by [Lamagicien](http://schoolido.lu/user/Lamagicien/) or [db0](schoolido.lu/user/db0/)
+- Gold are verified by [db0](http://schoolido.lu/user/db0/)
 
 #### Why the f*ck did you decided to add this sh*tty feature?
 
