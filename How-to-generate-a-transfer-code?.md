@@ -29,4 +29,6 @@ If you transfer your account from an iOs to an Android or vice-versa, you will _
 
 ![](http://i.imgur.com/oWTZ5sQ.png?1) ![](http://i.imgur.com/BY70HhA.png?1)
 
-_We recommend you to [[take a screenshot|How to take screenshots?]] and not rewrite it to make sure you don't make a typo_
+- We recommend you to [[take a screenshot|How to take screenshots?]] and not rewrite it to make sure you don't make a typo
+
+- See also [[How to enter a transfer code?]]
