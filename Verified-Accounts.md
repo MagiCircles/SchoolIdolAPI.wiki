@@ -6,7 +6,10 @@ Verifications are done manually by the staff of School Idol Tomodachi.
 - Open the game you want to get verified
 - Go to "Other" (その他) then "Profile" (プロフィール) and take a screenshot
 - Go to "Members" (部員) then "Member List" (部員リスト), order by "Rarity" (レアリティ) and take screenshots of all the pages that have URs or idolized SRs
-- Send an email to verify@schoolido.lu with a link to your profile and the screenshots
+- Send an email to verify@schoolido.lu with:
+ - a link to your schoolido.lu profile
+ - the screenshots
+ - "Silver" in the subject
 
 _[[How to take screenshots?]]_
 
@@ -20,9 +23,12 @@ _[[How to take screenshots?]]_
  - a link to your profile
  - the transfer code
  - if you play on Android/iPhone
+ - "Gold" in the subject
 - Once we verify your account, we will send you back an email with a new transfer code
 
 _We will enter the transfer code in one of our devices, check the info, then generate a new transfer code and send it back. We're not going to do anything with your LPs, lovecas, cards, or anything else :)_
+
+_Note: To make sure you get back your account safely, we keep your account on a device until you take it back, so we can re-generate a transfer code if you're having trouble. In consideration to others that want to be verified, please take it back as soon as possible so we can use the testing device!_
 
 ![gold verified](http://i.imgur.com/RzY62A5.png)
 
@@ -31,19 +37,26 @@ Frequently Asked Questions
 
 #### Who can get verified?
 
-- Accounts with a rank above 50.
-- Filled profiles on School Idol Tomodachi with at least: URs, SRs, friend ID and rank.
-- Profile is not private.
-- For Gold: JP or EN accounts on iPhone or Android
+- Non-private schoolido.lu profiles
+- Accounts with a rank above 50
+- Accounts filled with at least:
+ - URs (if you have any)
+ - SRs (if you have any)
+ - Friend ID
+ - Rank
+- For Gold, we can only check JP/EN accounts on iPhone/Android
 
 #### Do I have to?
 
-Being verified is required to have a rank over 200. Otherwise, it's up to you.
+Absolutely not! Feel free to use School Idol Tomodachi the way you want. Verified accounts is just a service we provide for people who wanted.
+
+However, to make sure the players ranking makes sense, we do not allow non-verified accounts to have a rank above 200. Thanks for your understanding.
 
 #### What do you verify?
 
 - Rank is equal or higher to the one on your profile
 - URs and idolized SRs
+- Friend ID
 
 #### Do I have to get verified again when I rank up or get new URs?
 
@@ -57,22 +70,26 @@ We have an iPhone and an Android phone to verify your accounts, so you will not 
 
 #### What if you transfer my account while I play a song?
 
-During events, we always ask for a confirmation right before doing it to make sure we don't stop you in the middle of a song.
+Please allow a 30 minutes window for us to verify your account after you send your email.
 
-If no event is going on but you still want to be notified before we transfer your account, just say so in your email :)
+If we couldn't verify it within 30 minutes, we will ask you by email if "now" is the right time to do it and wait for your confirmation, to make sure you don't lose any LP or we don't stop you in the middle of a song.
 
 #### What are the benefits of a Gold Verification over a Silver Verification?
 
 Besides the pretty gold star, nothing.
 
-Gold verification will be required in the future for people who wish to trade accounts.
+#### How can I make sure I can really trust you?
 
-#### Transfer code? Seriously?
+We already verified [a lot of accounts](http://schoolido.lu/users/?term=&ordering=-accounts_set__verified), and all those happy players got back their accounts very quickly without losing anything.
 
 _If you prefer not to trust us, that's OK. We totally understand. You can go for the Silver Verification! (or no verification at all)_
+
+#### Why the f*ck did you decided to add this sh*tty feature?
 
 The main reasons for this feature are:
 - We recently got tons of fake accounts, and that's not cool
 - We are currently working on a "Safe Transfer" feature with the admins of the Facebook Trading group, since a lot of scammers steal accounts so they need a trusted platform
 - Lots of people set their rank very high just to be on top of the ranking on the website, not cool. 
 - We made a survey, and the most popular feature were verified accounts. Which is probably because badges on profiles look cool :)
+
+We hope your understand, but feel free to ask any question!
