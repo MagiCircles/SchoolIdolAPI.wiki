@@ -2,7 +2,7 @@
 
 # Frequently Asked Questions
 
-## Cards
+## School Idol Tomodachi Cards
 
 - [[What's the difference between the deck, the album and the present box?]]
 - [[How to add cards?]]
@@ -11,7 +11,7 @@
 - [[Add/Edit cards doesn't work on iOs?]]
 - [[Why my cards are not automatically imported?]]
 
-## Profile
+## School Idol Tomodachi Profile
 
 - [[What if I play multiple versions of the game?]]
 - [[How to add your location on the map?]]
@@ -19,6 +19,12 @@
 - [[How to recover your comments on your profile page when you changed your username?]]
 - [[How to change your avatar?]]
 - [[How to get a verified account?|Verified Accounts]]
+
+## School Idol Festival, the game
+
+- [[How to generate a transfer code?]]
+- [[How to enter a transfer code?]]
+- [[How to take screenshots?]]
 
 ## Help us!
 
