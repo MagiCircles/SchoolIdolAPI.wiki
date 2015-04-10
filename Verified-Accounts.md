@@ -8,6 +8,7 @@
  - a link to your schoolido.lu profile
  - the screenshots
  - "Silver" in the subject
+- No need to refresh your profile, we will tell you when you're verified!
 
 _[[How to take screenshots?]]_
 
