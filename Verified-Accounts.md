@@ -1,4 +1,4 @@
-![silver](http://i.imgur.com/gKH6quR.png) Silver Verification (with screenshots)
+![silver](http://i.imgur.com/gKH6quR.png) Silver Verification
 --
 
 - Open the game you want to get verified
@@ -9,13 +9,11 @@
  - the screenshots
  - "Silver" in the subject
 
-See also: _[[How to take screenshots?]]_
-
-Examples:
+_[[How to take screenshots?]]_
 
 ![](http://i.imgur.com/T2L8a25.png?2) ![](http://i.imgur.com/vOgXzlF.png?2)
 
-![gold](http://i.imgur.com/sc7Zh5i.png) Gold Verification (with transfer code)
+![gold](http://i.imgur.com/sc7Zh5i.png) Gold Verification
 --
 
 - Generate a transfer code on the game. _[[How to generate a transfer code?]]_
