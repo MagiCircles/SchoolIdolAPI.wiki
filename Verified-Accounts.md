@@ -13,7 +13,7 @@ See also: _[[How to take screenshots?]]_
 
 Examples:
 
-![](http://i.imgur.com/T2L8a25.png?1) ![](http://i.imgur.com/vOgXzlF.png?1)
+![](http://i.imgur.com/T2L8a25.png?2) ![](http://i.imgur.com/vOgXzlF.png?2)
 
 ![gold](http://i.imgur.com/sc7Zh5i.png) Gold Verification (with transfer code)
 --
