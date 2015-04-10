@@ -9,9 +9,11 @@
  - the screenshots
  - "Silver" in the subject
 
-_[[How to take screenshots?]]_
+See also: _[[How to take screenshots?]]_
 
-![silver verified profile](http://i.imgur.com/QNhlMCV.png)
+Examples:
+
+![](http://i.imgur.com/T2L8a25.png?1) ![](http://i.imgur.com/vOgXzlF.png?1)
 
 ![gold](http://i.imgur.com/sc7Zh5i.png) Gold Verification (with transfer code)
 --
@@ -28,7 +30,7 @@ _We will enter the transfer code in one of our devices, check the info, then gen
 
 _Note: The device used to verify will not be used for anything else until you take your account back, to make sure you don't have any trouble. In consideration to others that want to be verified, **please take it back as soon as possible**!_
 
-![gold verified](http://i.imgur.com/RzY62A5.png)
+![gold verified](http://i.imgur.com/RO48vz7.png)
 
 Frequently Asked Questions
 ===
