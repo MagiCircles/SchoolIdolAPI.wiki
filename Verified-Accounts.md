@@ -4,13 +4,12 @@
 - Open the game you want to get verified
 - Go to "Other" (その他) then "Profile" (プロフィール) and take a screenshot
 - Go to "Members" (部員) then "Member List" (部員リスト), order by "Rarity" (レアリティ) and take screenshots of all the pages that have URs or idolized SRs
+- See _[[How to take screenshots?]]_
 - Send an email to verify@schoolido.lu with:
  - a link to your schoolido.lu profile
  - the screenshots
  - "Silver" in the subject
 - No need to refresh your profile, we will tell you when you're verified!
-
-_[[How to take screenshots?]]_
 
 ![](http://i.imgur.com/T2L8a25.png?2) ![](http://i.imgur.com/vOgXzlF.png?2)
 
