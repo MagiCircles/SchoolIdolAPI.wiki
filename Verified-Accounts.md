@@ -1,3 +1,15 @@
+Requirements
+---
+
+- Your schoolido.lu profile is not private
+- Your rank is above 50
+- Your account on schoolido.lu is filled with at least:
+ - all your URs (if you have any)
+ - all your SRs (if you have any)
+ - your Friend ID
+ - your Rank
+- For Gold, we can only check JP/EN accounts on iPhone/Android
+
 ![silver](http://i.imgur.com/gKH6quR.png) Silver Verification
 --
 
@@ -32,17 +44,6 @@ _Note: The device used to verify will not be used for anything else until you ta
 
 Frequently Asked Questions
 ===
-
-#### Who can get verified?
-
-- Non-private schoolido.lu profiles
-- Accounts with a rank above 50
-- Accounts filled with at least:
- - URs (if you have any)
- - SRs (if you have any)
- - Friend ID
- - Rank
-- For Gold, we can only check JP/EN accounts on iPhone/Android
 
 #### Do I have to?
 
