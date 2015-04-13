@@ -6,6 +6,7 @@ Requirements
 - Your account on schoolido.lu is filled with at least:
  - all your URs (if you have any)
  - all your SRs (if you have any)
+ - if you don't have any SRs or URs, add all your Rs and Ns
  - your Friend ID
  - your Rank
 - For Gold, we can only check JP/EN accounts on iPhone/Android
