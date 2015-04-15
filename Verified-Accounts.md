@@ -32,8 +32,6 @@ Requirements
 
 - No need to refresh your profile, we will tell you when you're verified!
 
-- _**Bonus**: We can also check your SRs if you send us all of them in the screenshots, just to tell you if you forgot any._
-
 ![](http://i.imgur.com/T2L8a25.png?2) ![](http://i.imgur.com/vOgXzlF.png?2)
 
 ![gold](http://i.imgur.com/sc7Zh5i.png) Gold Verification
