@@ -1,45 +1,59 @@
 Requirements
 ---
 
-- Your schoolido.lu profile is not private
-- Your rank is above 50
+- Your rank is above **50**
+
 - Your account on schoolido.lu is filled with at least:
- - all your URs (if you have any)
- - all your SRs (if you have any)
+ - all your **URs** (if you have any)
+ - all your **SRs** (if you have any)
  - if you don't have any SRs or URs, add all your Rs and Ns
- - your Friend ID
- - your Rank
+ - your **Friend ID**
+ - your **Rank**
+
+- Your schoolido.lu profile is not private
+
 - For Gold, we can only check JP/EN accounts on iPhone/Android
 
 ![silver](http://i.imgur.com/gKH6quR.png) Silver Verification
 --
 
 - Open the game you want to get verified
-- Go to "Other" (その他) then "Profile" (プロフィール) and take a screenshot
-- Go to "Members" (部員) then "Member List" (部員リスト), order by "Rarity" (レアリティ) and take screenshots of all the pages that have URs or idolized SRs
+
+- Go to "**Other**" (その他) then "**Profile**" (プロフィール) and take a **screenshot**
+
+- Go to "**Members**" (部員) then "**Member List**" (部員リスト), order by "**Rarity**" (レアリティ) and take **screenshots** of all the pages that have URs or idolized SRs
+
 - See _[[How to take screenshots?]]_
+
 - Send an email to verify@schoolido.lu with:
  - a link to your schoolido.lu profile
  - the screenshots
  - "Silver" in the subject
+
 - No need to refresh your profile, we will tell you when you're verified!
+
+- _**Bonus**: We can also check your SRs if you send us all of them in the screenshots, just to tell you if you forgot any._
 
 ![](http://i.imgur.com/T2L8a25.png?2) ![](http://i.imgur.com/vOgXzlF.png?2)
 
 ![gold](http://i.imgur.com/sc7Zh5i.png) Gold Verification
 --
 
-- Generate a transfer code on the game. _[[How to generate a transfer code?]]_
+- Generate a **transfer code** on the game. _[[How to generate a transfer code?]]_
+
 - Send an email to verify@schoolido.lu with:
  - a link to your profile
- - the transfer code
- - if you play on Android/iPhone
+ - the transfer code _(screenshot or numbers)_
+ - if you play on Android or iPhone, EN or JP
  - "Gold" in the subject
-- Once we verify your account, we will send you back an email with a new transfer code. _[[How to enter a transfer code?]]_
 
-_We will enter the transfer code in one of our devices, check the info, then generate a new transfer code and send it back. We're not going to do anything with your LPs, lovecas, cards, or anything else :)_
+- Please allow a **2 hours** window for us to verify your account after you send your email. If we couldn't verify it within 2 hours, we will ask you for a confirmation before starting the process.
 
-_Note: The device used to verify will not be used for anything else until you take your account back, to make sure you don't have any trouble. In consideration to others that want to be verified, **please take it back as soon as possible**!_
+- We will enter the transfer code in [one of our devices](#what-are-the-devices-you-use-to-verify-accounts), check the info, then generate a new transfer code. We're not going to do anything with your LPs, lovecas, cards, or anything else :)
+
+- Then we will send you the new transfer code by email. _[[How to enter a transfer code?]]_
+
+- _**Note**: The device used to verify will not be used for anything else until you take your account back, to make sure you don't have any trouble. In consideration to others that want to be verified, **please take it back as soon as possible**!_
 
 ![gold verified](http://i.imgur.com/RO48vz7.png)
 
@@ -70,7 +84,6 @@ Verifications are done _manually_ by the staff of School Idol Tomodachi:
 - Silver are verified by [Lamagicien](http://schoolido.lu/user/Lamagicien/) or [db0](schoolido.lu/user/db0/)
 - Gold are verified by [db0](http://schoolido.lu/user/db0/)
 
-
 #### I don't like this feature. Why did you do that?
 
 The main reasons for this feature are:
@@ -87,18 +100,14 @@ We hope your understand, but feel free to ask any question!
 
 We have an iPhone and an Android phone to verify your accounts, so you will not lose any loveca.
 
-#### What if you transfer my account while I play a song?
-
-Please allow a 30 minutes window for us to verify your account after you send your email.
-
-If we couldn't verify it within 30 minutes, we will ask you by email if "now" is the right time to do it and wait for your confirmation, to make sure you don't lose any LP or we don't stop you in the middle of a song.
-
 #### What are the devices you use to verify accounts?
 
 - Android EN: Nexus 7 first generation, Nexus 7 last generation, Galaxy Nexus
 - Android JP: Nexus 7 first generation
 - iOs JP: iPhone 5
 - iOs EN: iPhone 5
+
+![test devices](https://pbs.twimg.com/media/CB0Zqw6UkAE2ZHf.jpg)
 
 #### What are the benefits of a Gold Verification over a Silver Verification?
 
