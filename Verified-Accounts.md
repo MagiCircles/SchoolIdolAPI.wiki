@@ -74,7 +74,7 @@ However, to make sure the players ranking makes sense, we do not allow non-verif
 
 No, you're considered a trusted user.
 
-However, if your rank jumps too fast or you get too many URs at once, we might ask you to send us new a new proof.
+However, if your rank jumps too fast or you get too many URs at once, we might ask you to send us a new proof.
 
 #### Who's in charge of the verification?
 
@@ -90,7 +90,7 @@ The main reasons for this feature are:
 - Lots of people set their rank very high just to be on top of the ranking on the website, not cool. 
 - We made a survey, and the most popular feature were verified accounts. Which is probably because badges on profiles look cool :)
 
-We hope your understand, but feel free to ask any question!
+We hope you understand, but feel free to ask any question!
 
 ### Gold Verification FAQ
 
