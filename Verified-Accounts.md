@@ -16,6 +16,7 @@ Requirements
 
 ![silver](http://i.imgur.com/gKH6quR.png) Silver Verification
 --
+![](http://i.imgur.com/mA3mh0G.png)
 
 - Open the game you want to get verified
 
@@ -36,6 +37,7 @@ Requirements
 
 ![gold](http://i.imgur.com/sc7Zh5i.png) Gold Verification
 --
+![](http://i.imgur.com/4YUFGyt.png)
 
 - Generate a **transfer code** on the game. _[[How to generate a transfer code?]]_
 
