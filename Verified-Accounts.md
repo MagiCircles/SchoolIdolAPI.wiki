@@ -27,7 +27,7 @@ Requirements
 - See _[[How to take screenshots?]]_
 
 - Send an email to verify@schoolido.lu with:
- - a link to your schoolido.lu profile
+ - a link to your [School Idol Tomodachi](http://schoolido.lu) profile
  - the screenshots
  - "Silver" in the subject
 
@@ -42,7 +42,7 @@ Requirements
 - Generate a **transfer code** on the game. _[[How to generate a transfer code?]]_
 
 - Send an email to verify@schoolido.lu with:
- - a link to your profile
+ - a link to your [School Idol Tomodachi](http://schoolido.lu) profile
  - the transfer code _(screenshot or numbers)_
  - if you play on Android or iPhone, EN or JP
  - "Gold" in the subject
@@ -56,6 +56,9 @@ Requirements
 - _**Note**: The device used to verify will not be used for anything else until you take your account back, to make sure you don't have any trouble. In consideration to others that want to be verified, **please take it back as soon as possible**!_
 
 ![gold verified](http://i.imgur.com/RO48vz7.png)
+
+***
+***
 
 Frequently Asked Questions
 ===
@@ -97,6 +100,8 @@ The main reasons for this feature are:
 - We made a survey, and the most popular feature were verified accounts. Which is probably because badges on profiles look cool :)
 
 We hope you understand, but feel free to ask any question!
+
+***
 
 ### Gold Verification FAQ
 
