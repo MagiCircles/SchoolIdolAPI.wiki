@@ -60,6 +60,10 @@ Requirements
 Frequently Asked Questions
 ===
 
+#### What does it mean to be "verified"?
+
+It means the [School Idol Tomodachi](http://schoolido.lu/) staff officially certified that your account is real.
+
 #### Do I have to?
 
 Absolutely not! Feel free to use School Idol Tomodachi the way you want. Verified accounts is just a service we provide for people who want it.
