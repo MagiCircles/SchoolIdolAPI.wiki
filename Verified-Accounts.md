@@ -3,7 +3,7 @@ Requirements
 
 - Your rank is above **50**
 
-- Your account on schoolido.lu is filled with at least:
+- Your account on [School Idol Tomodachi](http://schoolido.lu) is filled with at least:
  - all your **URs** (if you have any)
  - all your **SRs** (if you have any)
  - if you don't have any SRs or URs, add all your Rs and Ns
