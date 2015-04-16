@@ -10,7 +10,7 @@ Requirements
  - your **Friend ID**
  - your **Rank**
 
-- Your schoolido.lu profile is not private
+- Your [School Idol Tomodachi](http://schoolido.lu) profile is not private
 
 - For Gold, we can only check JP/EN accounts on iPhone/Android
 
