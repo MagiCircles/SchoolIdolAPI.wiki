@@ -25,6 +25,7 @@
 - [[How to generate a transfer code?]]
 - [[How to enter a transfer code?]]
 - [[How to take screenshots?]]
+- [[How to install the Japanese version on Android?]]
 
 ## Help us!
 
