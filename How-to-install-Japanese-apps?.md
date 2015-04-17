@@ -6,9 +6,9 @@ Android
 - Create an account then login on the app
 - Change the country to **Japan** and connect the VPN
 ![](http://i.imgur.com/ZLEgnWm.png)
-- Go to Android settings
+- Go to Android settings, then Accounts
 ![](http://i.imgur.com/3zvNJoY.png?1)
-- Add account, then Google, then Create Account
+- Add a Google Account
 - Create a new Google account
 ![](http://i.imgur.com/FUI8wXx.png?1)
 - You can skip the payment
