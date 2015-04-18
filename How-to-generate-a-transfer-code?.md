@@ -4,7 +4,9 @@ It's a unique code that lets you transfer your game account from a device to ano
 
 #### Why should I generate a transfer code?
 
-You should always have a valid transfer code in case you lose or break your device.
+You should always have a valid transfer code in case you lose or break your device. You also need a transfer code to give your account to someone else.
+
+Note that if you play the Japanese version, you can also link your account to Google+ or Game Center, which will allow you to transfer your account as well, but not to someone else.
 
 #### Will it be valid forever?
 
@@ -21,9 +23,9 @@ If you transfer your account from an iOs to an Android or vice-versa, you will _
 
 ![](http://i.imgur.com/IRjfslX.png?1) ![](http://i.imgur.com/Bdn8e71.png?1)
 
-- First tab "Account" (アカウント), last line, use the second button "Issue" (発行)
+- First tab "Account" (アカウント), use the button "Issue" (発行)
 
-![](http://i.imgur.com/5y60uJA.png?1) ![](http://i.imgur.com/ikFHri6.png?1)
+![](http://i.imgur.com/0IE2esD.png?2) ![](http://i.imgur.com/ikFHri6.png?1)
 
 - "OK"
 
