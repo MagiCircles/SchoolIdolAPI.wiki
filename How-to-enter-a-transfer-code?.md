@@ -3,6 +3,8 @@
 - Go to "Data transfer" (データ引き継ぎ)
 
 ![data transfer](http://i.imgur.com/93PTRVK.png?1)
+![transfer option](http://i.imgur.com/mUb0o3Q.png?2)
+
 - Enter the transfer code
 
 ![enter transfer](http://i.imgur.com/O785RjD.png?1)
@@ -16,6 +18,6 @@
 - Go to "Other" (その他) then "Settings" (各種設定)
 
 ![](http://i.imgur.com/IRjfslX.png?1) ![](http://i.imgur.com/Bdn8e71.png?1)
-- First tab "Account" (アカウント), last line, use the first button "Enter" (入力)
+- First tab "Account" (アカウント), use the button "Enter" (入力)
 
-![](http://i.imgur.com/ZaPJwxQ.png?1) ![](http://i.imgur.com/l3LzJrH.png?1)
+![](http://i.imgur.com/uHQ0FVM.png?2) ![](http://i.imgur.com/l3LzJrH.png?1)
