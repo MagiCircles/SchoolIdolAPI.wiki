@@ -11,8 +11,8 @@ Thank you so much for your help!
 
 - If there are no comments, you can ask questions, or you can get an idea of the context by putting your mouse over the sentence. It will tell you the file in which the sentence is.
 
-- ​You should translate the terms the same way you would talk to a friend in your language about the game. For instance, if you say "Smile" and "idolized" without translating, then you shouldn't translate the terms. If you translate "card" orally, then you should translate.
-
 - If there are different levels of politeness in your language, consider you're talking to a friend.
+
+- ​You should translate the terms the same way you would talk to a friend in your language about the game. For instance, if you say "Smile" and "idolized" without translating, then you shouldn't translate the terms. If you translate "card" orally, then you should translate.
 
 - For the terms you don't have to translate, thought it will work if you leave the field empty, we recommend you to rewrite the term in English. This way, you'll know which terms you still have to translate.
