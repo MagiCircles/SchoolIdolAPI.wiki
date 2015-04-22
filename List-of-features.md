@@ -18,11 +18,12 @@ _Cards_
 ![](http://i.imgur.com/czRbFJf.png)
 
 - [Search / Filter / Order the cards with lots of options, including filtering the cards you own](http://schoolido.lu/cards/)
+
 ![screenshot](http://i.imgur.com/6uetgyc.png)
 
 - [Watch English videos on each cards](http://schoolido.lu/cards/) (thanks to /u/Umida and [this post](http://www.reddit.com/r/SchoolIdolFestival/comments/2wa96s/love_live_side_story_project/))
 
-![](https://pbs.twimg.com/media/CATlWEGW4AA_8eR.png:large)
+![](https://pbs.twimg.com/media/B-UkZc1CMAABhrm.jpg:large)
 
 _Idols_
 ---
@@ -37,7 +38,7 @@ _Idols_
 
 - [2 Rankings: Best girls + Best cards](http://schoolido.lu/contest/best)
 
-![]()
+![](http://i.imgur.com/XbVEJlg.png)
 
 - [Special Contests twice a month! See all past contests](http://schoolido.lu/contest/results)
 
@@ -46,65 +47,64 @@ _Idols_
 _Social_
 ---
 
-- Create [a profile](http://schoolido.lu/user/db0/) to show the cards you proudly own
+- [Create a profile to show the cards you proudly own](http://schoolido.lu/user/db0/)
 
 ![](https://pbs.twimg.com/media/CAtjgMvU8AA39CK.png:large)
 
-- Customize your profile with your avatar, your attribute, a free description, your Twitter/Facebook/Reddit/Line/Tumblr/Twitch/Otonokizaka/MyAnimeList and your waifu
+- [Customize your profile with your avatar, your attribute, a free description, your Twitter/Facebook/Reddit/Line/Tumblr/Twitch/Otonokizaka/MyAnimeList and your waifu](http://schoolido.lu/edit/)
 
 ![](https://pbs.twimg.com/media/CB9RRWEUIAQFrYs.png:large)
 
-- Follow other players and see their activities:
+- [Follow other players and see their activities](http://schoolido.lu/)
+
 ![screenshot](https://pbs.twimg.com/media/B_ECCAKU0AAT3Hq.png)
 
-- Comment on player's profiles, each card, each idol
+- [Comment on player's profiles, each card, each idol](http://schoolido.lu/)
 
 ![](https://pbs.twimg.com/media/CBE4IOXUcAARl_7.png:large)
 
-- Find the other LLSIF players near you on the world map: [link](http://schoolido.lu/map/)
+- [Find the other LLSIF players near you on the world map](http://schoolido.lu/map/)
 
 ![](http://i.imgur.com/Rl92fpk.gif)
 
-- Search through players using nicknames, social usernames, friend id, rank, ...: [link](http://schoolido.lu/users/)
+- [Search through players using nicknames, social usernames, friend id, rank, ...](http://schoolido.lu/users/)
 
 ![](http://i.imgur.com/zRcDGHj.png)
 
-- Set your profile as private if you just want to track the cards for yourself (people can't follow private profiles and can't see cards, activities, events)
+- [Set your profile as private if you just want to track the cards for yourself (people can't follow private profiles and can't see cards, activities, events)](http://schoolido.lu/edit/)
 
 ![](http://i.imgur.com/DhKJlcQ.png?1)
 
-- Verified accounts: we ask screenshots or transfer code and if rank/friend ID/important cards match we set the profile as Gold or Silver verified! See [[Verified Accounts]]
+- [[Verified accounts: we ask screenshots or transfer code and if rank/friend ID/important cards match we set the profile as Gold or Silver verified!|Verified Accounts]]
 
 ![](http://i.imgur.com/4YUFGyt.png)
 
 _Events_
 ---
 
-- See all events: [link](http://schoolido.lu/events/)
+- [See all events](http://schoolido.lu/events/)
 
 ![](http://i.imgur.com/47oS0zt.jpg)
 
-- Track your ranking / song ranking / points on the events
+- [Track your ranking / song ranking / points on the events](http://schoolido.lu/events/)
 
 ![](http://i.imgur.com/i5YPCw8.png)
 
 _Other_
 ---
 
-- The website is available in 7 languages (English, Japanese, Chinese, Spanish, Portuguese, French and German)
+- [The website is available in 7 languages (English, Japanese, Chinese, Spanish, Portuguese, French and German)](http://schoolido.lu/)
 
 ![](http://i.imgur.com/AptHZBH.png)
 
-- The homepage shows a list of external resources sorted by categories, so you get all the tools, tutorials and communities in one place: [link](http://schoolido.lu/)
+- [The homepage shows a list of external resources sorted by categories, so you get all the tools, tutorials and communities in one place](http://schoolido.lu/)
 
 ![](http://i.imgur.com/aLkT4C5.png)
 
 _Developers_
 ---
 
-- We provide a REST API for you to get information about cards/events/idols in a very convenient JSON format. Feel free to use it and build your own service!
-
-- [API documentation](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/LoveLive!-School-Idol-API)
+- [We provide a REST API for you to get information about cards/events/idols in a very convenient JSON format. Feel free to use it and build your own service!](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/LoveLive!-School-Idol-API)
 
 ![](http://i.imgur.com/7NmJ1vW.png)
 
