@@ -2,6 +2,8 @@
 
 # Frequently Asked Questions
 
+[[List of features]]
+
 ## School Idol Tomodachi Cards
 
 - [[How to add an account to your profile?]]
