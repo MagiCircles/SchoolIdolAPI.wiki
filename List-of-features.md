@@ -5,35 +5,43 @@ _Cards_
 
 ![](http://i.imgur.com/l5473E8.jpg)
 
-- Track the cards you own in your album / deck / present box (with expiration), the cards you idolized / max leveled / max bonded and the skills of your cards
+- [Track the cards you own in your album / deck / present box (with expiration), the cards you idolized / max leveled / max bonded and the skills of your cards](http://schoolido.lu/cards/)
 
 ![](http://i.imgur.com/DnpG3FI.png)
 
-- Track the cards you would like to have in your wish list
+- [Track the cards you would like to have in your wish list](http://schoolido.lu/cards/)
 
 ![](http://i.imgur.com/3O9tOK9.png)
 
-- Switch between multiple game accounts in different versions (English, Japanese, Korean, Chinese & Taiwanese)
+- [Switch between multiple game accounts in different versions (English, Japanese, Korean, Chinese & Taiwanese)](http://schoolido.lu/)
 
 ![](http://i.imgur.com/czRbFJf.png)
 
-- Search / Filter / Order the cards with lots of options, including filtering the cards you own:
+- [Search / Filter / Order the cards with lots of options, including filtering the cards you own](http://schoolido.lu/cards/)
 ![screenshot](http://i.imgur.com/6uetgyc.png)
 
-- Watch English videos on each cards (thanks to /u/Umida and [this post](http://www.reddit.com/r/SchoolIdolFestival/comments/2wa96s/love_live_side_story_project/))
+- [Watch English videos on each cards](http://schoolido.lu/cards/) (thanks to /u/Umida and [this post](http://www.reddit.com/r/SchoolIdolFestival/comments/2wa96s/love_live_side_story_project/))
 
-![]()
+![](https://pbs.twimg.com/media/CATlWEGW4AA_8eR.png:large)
 
 _Idols_
 ---
 
-- Get all the info about the idols: [link](http://schoolido.lu/idols/)
+- [Get all the info about the idols](http://schoolido.lu/idols/)
 
-- Vote for your favorite idol and their cute outfits on [School Idol Contest](http://schoolido.lu/contest/)
+![](https://pbs.twimg.com/media/B_rWvSDVEAEPPNH.png:large)
 
-- 2 Rankings: Best girls + Best cards. [link](http://schoolido.lu/contest/best)
+- [Vote for your favorite idol and their cute outfits on School Idol Contest](http://schoolido.lu/contest/)
 
-- Special Contests twice a month! [See all past contests](http://schoolido.lu/contest/results)
+![](https://pbs.twimg.com/media/B_1xfakUYAAXMnE.jpg:large)
+
+- [2 Rankings: Best girls + Best cards](http://schoolido.lu/contest/best)
+
+![]()
+
+- [Special Contests twice a month! See all past contests](http://schoolido.lu/contest/results)
+
+![](http://i.imgur.com/P6ZvKXH.gif)
 
 _Social_
 ---
