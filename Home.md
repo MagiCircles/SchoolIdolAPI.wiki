@@ -4,6 +4,7 @@
 
 ## School Idol Tomodachi Cards
 
+- [[How to add an account to your profile?]]
 - [[What's the difference between the deck, the album and the present box?]]
 - [[How to add cards?]]
 - [[How to edit a card?]]
