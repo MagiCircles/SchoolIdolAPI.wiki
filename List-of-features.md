@@ -90,6 +90,10 @@ _Events_
 
 ![](http://i.imgur.com/i5YPCw8.png)
 
+- [Check the countdown to see how much time you have before the end of the event](http://schoolido.lu/events/)
+
+![](http://i.imgur.com/4kN9qAg.png)
+
 _Other_
 ---
 
