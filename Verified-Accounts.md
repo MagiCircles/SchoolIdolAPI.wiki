@@ -55,7 +55,8 @@ Requirements
 
 - _**Note**: The device used to verify will not be used for anything else until you take your account back, to make sure you don't have any trouble. In consideration to others that want to be verified, **please take it back as soon as possible**!_
 
-- _**Note**: Your settings are reset when your account is transferred._
+- _**Note**: Your preferences are reset when your account is transferred:_
+![preferences](http://i.imgur.com/df7DxDj.png?2)
 
 ![gold verified](http://i.imgur.com/RO48vz7.png)
 
