@@ -49,7 +49,7 @@ Requirements
 
 - Please allow a **2 hours** window for us to verify your account after you send your email. If we couldn't verify it within 2 hours, we will ask you for a confirmation before starting the process.
 
-- We will enter the transfer code in [one of our devices](#what-are-the-devices-you-use-to-verify-accounts), check the info, then generate a new transfer code. We're not going to do anything with your LPs, lovecas, cards, or anything else :)
+- We will enter the transfer code in [one of our devices](#what-are-the-devices-you-use-to-verify-accounts) and check the info. We're not going to do anything with your LPs, lovecas, cards, or anything else :)
 
 - Then we will send you the new transfer code by email. _[[How to enter a transfer code?]]_
 
