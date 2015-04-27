@@ -9,3 +9,4 @@
 See also:
 - [[What's the difference between the deck, the album and the present box?]]
 - [[Add/Edit cards doesn't work on iOs?]]
+- [[Why my cards are not automatically imported?]]
