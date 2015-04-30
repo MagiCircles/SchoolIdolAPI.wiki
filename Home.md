@@ -30,6 +30,7 @@
 - [[How to enter a transfer code?]]
 - [[How to take screenshots?]]
 - [[How to install Japanese apps?]]
+- [[How to contact KLab?]]
 
 ## Help us!
 
