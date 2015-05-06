@@ -91,7 +91,7 @@ However, if your rank jumps too fast or you get too many URs at once, we might a
 #### Who's in charge of the verification?
 
 Verifications are done _manually_ by the staff of School Idol Tomodachi:
-- Silver are verified by [Lamagicien](http://schoolido.lu/user/Lamagicien/) or [db0](schoolido.lu/user/db0/)
+- Silver are verified by [Lamagicien](http://schoolido.lu/user/Lamagicien/)
 - Gold are verified by [db0](http://schoolido.lu/user/db0/)
 
 #### I don't like this feature. Why did you do that?
