@@ -60,6 +60,16 @@ Requirements
 
 ![gold verified](http://i.imgur.com/RO48vz7.png)
 
+![bronze](http://i.imgur.com/gKH6quR.png) Bronze Verification
+--
+
+_This verification only lets you change your rank above 200. It does not give you a visible sign of verification on the website, since we did not verify your cards. The only reason you would want this verification is if your rank is above 200 and you do not wish to go through Gold/Silver verification._
+
+- Send an email to verify@schoolido.lu with:
+ - a link to your [School Idol Tomodachi](http://schoolido.lu) profile
+ - "Bronze" in the subject
+- We will tell you when your account has been set as verified and you'll be able to set your rank above 200.
+
 ***
 ***
 
@@ -68,7 +78,7 @@ Frequently Asked Questions
 
 #### What does it mean to be "verified"?
 
-It means the [School Idol Tomodachi](http://schoolido.lu/) staff officially certified that your account is real.
+It means the [School Idol Tomodachi](http://schoolido.lu/) staff officially certified that your account is real (see [What do you verify?](#what-do-you-verify)).
 
 #### Do I have to?
 
@@ -80,7 +90,7 @@ However, to make sure the players ranking makes sense, we do not allow non-verif
 
 - Friend ID
 - Rank is equal or higher to the one on your profile
-- URs and idolized SRs
+- URs and idolized SRs _(except Bronze verification)_
 
 #### Do I have to get verified again when I rank up or get new URs?
 
@@ -91,7 +101,7 @@ However, if your rank jumps too fast or you get too many URs at once, we might a
 #### Who's in charge of the verification?
 
 Verifications are done _manually_ by the staff of School Idol Tomodachi:
-- Silver are verified by [Lamagicien](http://schoolido.lu/user/Lamagicien/)
+- Bronze & Silver are verified by [Lamagicien](http://schoolido.lu/user/Lamagicien/)
 - Gold are verified by [db0](http://schoolido.lu/user/db0/)
 
 #### I don't like this feature. Why did you do that?
@@ -123,8 +133,7 @@ We have an iPhone and an Android phone to verify your accounts, so you will not 
 
 #### Note about transfer codes
 
-Though it is commonly used throughout various LLSIF communities, note that sharing your transfer code with a third party goes against the KLab Terms Of Services:
-![](http://i.imgur.com/KKK8ALO.png)
+Though it is commonly used throughout various LLSIF communities, note that sharing your transfer code with a third party goes against the [KLab Terms Of Services](http://i.imgur.com/KKK8ALO.png).
 
 If, for this reason or any other reason, you do not wish to send us your transfer code, we recommend you to go with Silver verification or no verification at all.
  
