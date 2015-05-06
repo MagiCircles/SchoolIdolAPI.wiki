@@ -134,7 +134,7 @@ We have an iPhone and an Android phone to verify your accounts, so you will not 
 
 #### Note about transfer codes
 
-Though it is commonly used throughout various LLSIF communities, note that sharing your transfer code with a third party goes against the [KLab Terms Of Services](http://i.imgur.com/KKK8ALO.png).
+Though it is a common practice to share transfer codes throughout various LLSIF communities, note that sharing your transfer code with a third party goes against the [KLab Terms Of Services](http://i.imgur.com/KKK8ALO.png).
 
 If, for this reason or any other reason, you do not wish to send us your transfer code, we recommend you to go with Silver verification or no verification at all.
  
