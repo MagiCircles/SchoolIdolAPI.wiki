@@ -68,6 +68,7 @@ _This verification only lets you change your rank above 200. It does not give yo
 - Send an email to verify@schoolido.lu with:
  - a link to your [School Idol Tomodachi](http://schoolido.lu) profile
  - "Bronze" in the subject
+- We will enter your friend ID in the game and check your rank.
 - We will tell you when your account has been set as verified and you'll be able to set your rank above 200.
 
 ***
