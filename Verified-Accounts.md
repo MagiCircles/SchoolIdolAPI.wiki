@@ -60,7 +60,7 @@ Requirements
 
 ![gold verified](http://i.imgur.com/RO48vz7.png)
 
-![bronze](http://i.imgur.com/gKH6quR.png) Bronze Verification
+Bronze Verification
 --
 
 _This verification only lets you change your rank above 200. It does not give you a visible sign of verification on the website, since we did not verify your cards. The only reason you would want this verification is if your rank is above 200 and you do not wish to go through Gold/Silver verification._
