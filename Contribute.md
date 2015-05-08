@@ -50,7 +50,7 @@ python manage.py importcards
 python manage.py compilemessages
 
 # Download front-end dependencies
-npm install -g bower lessc
+npm install -g bower less
 bower install
 
 # Compile LESS to CSS
