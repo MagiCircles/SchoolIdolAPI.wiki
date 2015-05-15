@@ -18,6 +18,8 @@ Requirements
 --
 ![](http://i.imgur.com/mA3mh0G.png)
 
+- Make sure you fulfill [the requirements](#requirements)
+
 - Open the game you want to get verified
 
 - Go to "**Other**" (その他) then "**Profile**" (プロフィール) and take a **screenshot**
@@ -38,6 +40,8 @@ Requirements
 ![gold](http://i.imgur.com/sc7Zh5i.png) Gold Verification
 --
 ![](http://i.imgur.com/4YUFGyt.png)
+
+- Make sure you fulfill [the requirements](#requirements)
 
 - Generate a **transfer code** on the game. _[[How to generate a transfer code?]]_
 
@@ -64,6 +68,8 @@ Bronze Verification
 --
 
 _This verification only lets you change your rank above 200. It does not give you a visible sign of verification on the website, since we did not verify your cards. The only reason you would want this verification is if your rank is above 200 and you do not wish to go through Gold/Silver verification._
+
+- Make sure you fulfill [the requirements](#requirements) + your rank is above 195
 
 - Send an email to verify@schoolido.lu with:
  - a link to your [School Idol Tomodachi](http://schoolido.lu) profile
