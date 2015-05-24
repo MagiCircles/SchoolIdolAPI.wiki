@@ -1,0 +1,1 @@
+[School Idol Tomodachi](http://schoolido.lu/)
