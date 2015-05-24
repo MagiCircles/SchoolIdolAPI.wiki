@@ -23,6 +23,7 @@
 - [[How to recover your comments on your profile page when you changed your username?]]
 - [[How to change your avatar?]]
 - [[How to get a verified account?|Verified Accounts]]
+- [[Can someone steal my game account using the information on my profile page?]]
 
 ## School Idol Festival, the game
 
