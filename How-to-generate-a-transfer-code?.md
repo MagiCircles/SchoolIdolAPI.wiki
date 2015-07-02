@@ -8,13 +8,19 @@ You should always have a valid transfer code in case you lose or break your devi
 
 Note that if you play the Japanese version, you can also link your account to Google+ or Game Center, which will allow you to transfer your account as well, but not to someone else.
 
+#### Where can I store my transfer code?
+
+[School Idol Tomodachi](http://schoolido.lu/) allows you to store your transfer code in your game account settings. To do so, go to your profile and click on the edit icon in the top right corner of your game account information box. Your transfer code will only be visible to you and no one else.
+
+If you're not comfortable storing it in such a third party service, you can also store it in Dropbox, Google Drive or any other cloud service. You may also keep it in a local storage (computer, phone) or have it on paper (in your wallet for instance).
+
 #### Will it be valid forever?
 
-Transfer codes are only valid once. If you use it, don't forget to generate a new one!
+Transfer codes are only valid once. If you just used a transfer code, don't forget to generate a new one right away!
 
 #### Can bad things happen if I transfer my account?
 
-If you transfer your account from an iOs to an Android or vice-versa, you will __lose your lovecas__, so make sure you transfer it to a device that has the same operating system or use all your lovecas before transfering.
+If you transfer your account from an iOs to an Android or vice-versa, you might __lose your lovecas__, so make sure you transfer it to a device that has __the same operating system__ or use all your lovecas before transfering.
 
 #### How to generate a transfer code?
 
