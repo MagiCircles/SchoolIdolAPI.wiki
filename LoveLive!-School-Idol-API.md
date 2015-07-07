@@ -1,8 +1,10 @@
 ![LoveLive! School Idol API Logo](http://i.imgur.com/iICRSYZ.png)
 
-If you're a developer and you would like to get the cards of the game in a convenient format, we provide a public REST API to get the cards and events.
+If you're a developer and you would like to get the cards of the game in a convenient format, we provide a public REST API to get the cards, events, idols, and more!
 
-It returns __JSON objects__ that you can easily parse and use in your own tools or services.
+It returns __JSON objects__ that you can easily parse and use in your own tools or services, using any programming language or library. It enables CORS, so you can use it in Javascript as well.
+
+__We'd love to talk to you!__ If you're creating or you plan to create something that uses our API, __[contact us](http://schoolido.lu/#contactModal)__ so we can help you, give you feedback, ideas, and even promote it when you're done.
 
 _Note that since we provide this service for free, unfortunately, we cannot 100% guarantee its uptime. However, we believe our architecture is reliable enough to be used in a production environment._
 
