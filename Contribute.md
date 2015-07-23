@@ -29,13 +29,13 @@ See [School Idol Contest repo README](https://github.com/SchoolIdolTomodachi/Sch
 # Install pre-requirements
 apt-get install libpython-dev libffi-dev python-virtualenv libmysqlclient-dev nodejs
 
-# Create a virtualenv to isolate the package dependencies locally
-virtualenv env
-source env/bin/activate
-
 # Clone the repo
 git clone git@github.com:db0company/SchoolIdolAPI.git
 cd SchoolIdolAPI
+
+# Create a virtualenv to isolate the package dependencies locally
+virtualenv env
+source env/bin/activate
 
 # Install packages, no need to be root
 pip install -r requirements.txt
