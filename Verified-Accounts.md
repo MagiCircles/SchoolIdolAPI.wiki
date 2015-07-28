@@ -6,13 +6,15 @@ Requirements
 - Your account on [School Idol Tomodachi](http://schoolido.lu) is filled with at least:
  - all your **URs** (if you have any)
  - all your **SRs** (if you have any)
- - if you don't have any SRs or URs, add all your Rs and Ns
+ - if you don't have any SRs or URs, add all your Rs
  - your **Friend ID**
  - your **Rank**
 
 - Your [School Idol Tomodachi](http://schoolido.lu) profile is not private
 
 - For Gold, we can only check JP/EN accounts on iPhone/Android
+
+Before sending your request, we highly recommend you to [[check that you entered all your cards|How to check that you entered all your cards?]].
 
 ![silver](http://i.imgur.com/gKH6quR.png) Silver Verification
 --
@@ -51,7 +53,9 @@ Requirements
  - if you play on Android or iPhone, EN or JP
  - "Gold" in the subject
 
-- Please allow a **2 hours** window for us to verify your account after you send your email. If we couldn't verify it within 2 hours, we will ask you for a confirmation before starting the process.
+- No matter when you send your email, your account will be verified **anytime** when there is **no event going on**.
+ - _If you want to be notified before we start the process, say so in your email._
+ - _If for some reason you would like to be verified at a specific time or on a specific day, please also send a request [here](doodle.com/lepage_b) with at least 3 different options._
 
 - We will enter the transfer code in [one of our devices](#what-are-the-devices-you-use-to-verify-accounts) and check the info. We're not going to do anything with your LPs, lovecas, cards, or anything else :)
 
@@ -104,6 +108,22 @@ However, to make sure the players ranking makes sense, we do not allow non-verif
 No, you're considered a trusted user.
 
 However, if your rank jumps too fast or you get too many URs at once, we might ask you to send us a new proof.
+
+#### How long does it takes to be verified?
+
+It completely depends on how many people asked to be verified. We do our best to verify you as soon as possible, but we sometimes get overwhelmed by requests. If you haven't heard from us in a month, feel free to contact us again.
+
+#### What if I get new SRs or I rank up after I send my verification email but before I get verified?
+
+No worries, we check that the extra cards were added after the date of your email and we allow a reasonable amount of extra levels.
+
+However, note that doing the extra verification of cards dates take some time, so if you don't mind sending updated screenshots, that's a big help for us.
+
+#### What happens if there are missing cards or extra cards?
+
+We remove the cards you don't have and we add the cards you forgot to add.
+
+If you don't want us to do that or if you wan't to be notified about the changes we made, just say so in your email.
 
 #### Who's in charge of the verification?
 
