@@ -131,6 +131,14 @@ Verifications are done _manually_ by the staff of School Idol Tomodachi:
 - Bronze & Silver are verified by [Lamagicien](http://schoolido.lu/user/Lamagicien/)
 - Gold are verified by [db0](http://schoolido.lu/user/db0/)
 
+#### I changed my mind, can I get [..] verification instead of [...] verification?
+
+Sure!
+
+#### Can I be both Gold and Silver?
+
+No, you can't have both stars on your profile, but being Gold implies your Silver since we check the same things.
+
 #### I don't like this feature. Why did you do that?
 
 The main reasons for this feature are:
