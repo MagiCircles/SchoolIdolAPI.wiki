@@ -111,7 +111,7 @@ However, if your rank jumps too fast or you get too many URs at once, we might a
 
 #### How long does it takes to be verified?
 
-It completely depends on how many people asked to be verified. We do our best to verify you as soon as possible, but we sometimes get overwhelmed by requests. If you haven't heard from us in a month, feel free to contact us again.
+It completely depends on how many people asked to be verified. We do our best to verify you as soon as possible, but we sometimes get overwhelmed with requests. If you haven't heard from us in a month, feel free to contact us again.
 
 #### What if I get new SRs or I rank up after I send my verification email but before I get verified?
 
@@ -121,7 +121,7 @@ However, note that doing the extra verification of cards dates take some time, s
 
 #### What happens if there are missing cards or extra cards?
 
-We remove the cards you don't have and we add the cards you forgot to add.
+We remove the cards you don't have and we add the cards you forgot to add - in [School Idol Tomodachi](http://schoolido.lu/), of course, not in the game.
 
 If you don't want us to do that or if you wan't to be notified about the changes we made, just say so in your email.
 
