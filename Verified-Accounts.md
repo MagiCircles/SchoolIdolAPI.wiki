@@ -137,7 +137,7 @@ Sure!
 
 #### Can I be both Gold and Silver?
 
-No, you can't have both stars on your profile, but being Gold implies your Silver since we check the same things.
+No, you can't have both stars on your profile, but being Gold implies that you're Silver since we check the same things.
 
 #### I don't like this feature. Why did you do that?
 
