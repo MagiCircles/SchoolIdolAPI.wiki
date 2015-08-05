@@ -44,7 +44,10 @@ pip install -r requirements.txt
 python manage.py migrate
 
 # Fill database with cards
-# If you don't have a good internet connection, you can skip the part that import the cards images by commenting the file `api/management/commands/importcards.py` from `print '### Import card pictures and skills details from wikia'` to `f.close()`
+# If you don't have a good internet connection, a lot of time and enough storage,
+# you can skip the part that import the cards images by commenting the file
+# `api/management/commands/importcards.py` from
+# `print '### Import card pictures and skills details from wikia'` to `f.close()`
 python manage.py importcards
 
 # Compile localized messages
