@@ -57,6 +57,66 @@ bower install
 lessc -x web/static/less/style.less web/static/css/style.css
 ```
 
+#### Anytime
+
+##### Reactivate the environment
+```shell
+source env/bin/activate
+```
+
+##### Launch the server
+
+```shell
+python manage.py runserver
+```
+If you want it to be externally visible, add an extra argument `0.0.0.0:8000`.
+
+No need to restart it to see your modifications, the server reloads itself automatically.
+
+##### Whenever you change the models
+
+```shell
+python manage.py makemigrations
+python manage.py migrate
+```
+
+##### Whenever you add messages that should be translated
+
+Generate terms:
+```shell
+python manage.py makemessages -l ja --ignore=env/* --ignore=schoolidolapi/settings.py --ignore=api/models_languages.py
+```
+
+Then go to [POEditor](https://poeditor.com/projects/view?id=29518) and import the tems. When the new terms are translated in all languages, generate the new files and put them in the repo. Either manually or using the [POEditor integration](https://poeditor.com/github/projects).
+
+Compile all languages
+```shell
+python manage.py compilemessages
+```
+
+##### Update the cards & events from the internet
+
+```shell
+python manage.py importcards
+```
+
+Extra command line arguments:
+- `redownload` will download the images for the cards, even when they already have been downloaded
+- `delete` will remove all information about `cards` and `events` in the database
+- `local` will consider you already have the `*.html` files with information at the root of the repo and will not download them from the internet (good for testing & development)
+
+##### Fill the database with users' location
+
+To show locations on the map at `/map/` (http://schoolido.lu/map/)
+
+```shell
+python manage.py latlong
+```
+
+Extra command line arguments:
+- `reload` will force reload all the locations in the database, even the ones already in. This is not recommended since OpenStreetMap has service restrictions.
+
+
 #### Configure
 
 To use your own configuration values, create a file `schoolidolapi/local_settings.py` and never commit it to the repo.
@@ -118,62 +178,3 @@ LOGGING = {
     },
 }
 ```
-
-#### Anytime
-
-##### Reactivate the environment
-```shell
-source env/bin/activate
-```
-
-##### Launch the server
-
-```shell
-python manage.py runserver
-```
-If you want it to be externally visible, add an extra argument `0.0.0.0:8000`.
-
-No need to restart it to see your modifications, the server reloads itself automatically.
-
-##### Whenever you change the models
-
-```shell
-python manage.py makemigrations
-python manage.py migrate
-```
-
-##### Whenever you add messages that should be translated
-
-Generate terms:
-```shell
-python manage.py makemessages -l ja --ignore=env/* --ignore=schoolidolapi/settings.py --ignore=api/models_languages.py
-```
-
-Then go to [POEditor](https://poeditor.com/projects/view?id=29518) and import the tems. When the new terms are translated in all languages, generate the new files and put them in the repo. Either manually or using the [POEditor integration](https://poeditor.com/github/projects).
-
-Compile all languages
-```shell
-python manage.py compilemessages
-```
-
-##### Update the cards & events from the internet
-
-```shell
-python manage.py importcards
-```
-
-Extra command line arguments:
-- `redownload` will download the images for the cards, even when they already have been downloaded
-- `delete` will remove all information about `cards` and `events` in the database
-- `local` will consider you already have the `*.html` files with information at the root of the repo and will not download them from the internet (good for testing & development)
-
-##### Fill the database with users' location
-
-To show locations on the map at `/map/` (http://schoolido.lu/map/)
-
-```shell
-python manage.py latlong
-```
-
-Extra command line arguments:
-- `reload` will force reload all the locations in the database, even the ones already in. This is not recommended since OpenStreetMap has service restrictions.
