@@ -54,8 +54,9 @@ Before sending your request, we highly recommend you to [[check that you entered
  - "Gold" in the subject
 
 - No matter when you send your email, your account will be verified **anytime** when there is **no event going on**.
- - _If you want to be notified before we start the process, say so in your email._
+ - _If you don't play during an event or you don't care, we can also verify you during events. Say so in your email._
  - _If for some reason you would like to be verified at a specific time or on a specific day, please also send a request [here](doodle.com/lepage_b) with at least 3 different options._
+ - _If you still play between events, we can notify you before we start the process. Ask for it in your email._
 
 - We will enter the transfer code in [one of our devices](#what-are-the-devices-you-use-to-verify-accounts) and check the info. We're not going to do anything with your LPs, lovecas, cards, or anything else :)
 
