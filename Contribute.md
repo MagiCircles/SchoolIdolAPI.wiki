@@ -1,6 +1,6 @@
 Our project is **open-source** and open for contributions. We would be more than happy to accept your **pull-requests** on GitHub.
 
-The website has been made using [Django](https://docs.djangoproject.com/), the facemash has been made using [Pyramid](http://www.pylonsproject.org/), and the public API has been made using [Django-Rest-Framework](http://www.django-rest-framework.org/), so in Python. We also use [LESS CSS](http://lesscss.org/), [Bootstrap](http://getbootstrap.com/), [JQuery](http://jquery.com/) and [Bower](http://bower.io/) for the front-end of the website.
+The website has been made using [Django](https://docs.djangoproject.com/), the facemash has been made using [Pyramid](http://www.pylonsproject.org/), and the public API has been made using [Django-Rest-Framework](http://www.django-rest-framework.org/), so in Python 2. We also use [LESS CSS](http://lesscss.org/), [Bootstrap](http://getbootstrap.com/), [JQuery](http://jquery.com/) and [Bower](http://bower.io/) for the front-end of the website.
 
 If you wish to contribute but you don't know what to do, feel free to [browse tasks that are ready to be implemented](https://waffle.io/schoolidoltomodachi/schoolidolapi): [![Stories in Ready](https://badge.waffle.io/schoolidoltomodachi/schoolidolapi.png?label=ready&title=Ready)](https://waffle.io/schoolidoltomodachi/schoolidolapi)
 
@@ -27,10 +27,13 @@ See [School Idol Contest repo README](https://github.com/SchoolIdolTomodachi/Sch
 
 ```shell
 # Install pre-requirements
+# Debian, Ubuntu, and variants
 apt-get install libpython-dev libffi-dev python-virtualenv libmysqlclient-dev nodejs
+# Arch
+pacman -S libffi python-virtualenv libmysqlclient nodejs
 
 # Clone the repo
-git clone git@github.com:db0company/SchoolIdolAPI.git
+git clone https://github.com/SchoolIdolTomodachi/SchoolIdolAPI.git
 cd SchoolIdolAPI
 
 # Create a virtualenv to isolate the package dependencies locally
