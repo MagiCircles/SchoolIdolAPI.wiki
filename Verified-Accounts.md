@@ -102,7 +102,7 @@ However, to make sure the players ranking makes sense, we do not allow non-verif
 
 #### My rank is higher than 200 and I'm still waiting to be verified! That's frustrating!
 
-If your rank is higher than 195, you have the priority over the other requests, so you can send an email to [Deby](http://schoolido.lu/user/db0/) directly: (mailto:deby@schoolido.lu)
+If your rank is higher than 195, you have the priority over the other requests, so you can send an email to [Deby](http://schoolido.lu/user/db0/) directly: [deby@schoolido.lu](mailto:deby@schoolido.lu)
 
 #### What do you verify?
 
