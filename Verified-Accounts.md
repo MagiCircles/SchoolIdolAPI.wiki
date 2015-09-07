@@ -27,8 +27,8 @@ Before sending your request, we highly recommend you to [[check that you entered
 - Go to "**Other**" (その他) then "**Profile**" (プロフィール) and take a **screenshot**
 
 - Go to "**Members**" (部員) then "**Member List**" (部員リスト), order by "**Rarity**" (レアリティ) and take **screenshots** of all the pages that have URs or idolized SRs
- - If you have SR/UR cards in your __album__ _(you used to have them but you sold them or used them in training)_, also take a screenshot of the said card in your album.
- - If you have SR/UR cards in your __present box__, also take a screenshot of the card in your present box.
+ - If you have SR/UR cards in your __album__ _(you used to have them but you sold them or used them in training)_, also take a screenshot of said cards in your album.
+ - If you have SR/UR cards in your __present box__, also take a screenshot of the cards in your present box.
 
 - See _[[How to take screenshots?]]_
 
@@ -116,9 +116,9 @@ No, you're considered a trusted user.
 
 However, if your rank jumps too fast or you get too many URs at once, we might ask you to send us a new proof.
 
-#### How long does it takes to be verified?
+#### How long does it take to be verified?
 
-It completely depends on how many people asked to be verified. We do our best to verify you as soon as possible, but we sometimes get overwhelmed with requests. If you haven't heard from us in a month, you may consider that your request got lost and we recommend you to resend it.
+It completely depends on how many people asked to be verified. We do our best to verify you as soon as possible, but we sometimes get overwhelmed with requests. If you haven't heard from us in a month, you may consider that your request got lost and we recommend you resend it.
 
 #### What if I get new SRs or I rank up after I send my verification email but before I get verified?
 
