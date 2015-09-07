@@ -27,6 +27,8 @@ Before sending your request, we highly recommend you to [[check that you entered
 - Go to "**Other**" (その他) then "**Profile**" (プロフィール) and take a **screenshot**
 
 - Go to "**Members**" (部員) then "**Member List**" (部員リスト), order by "**Rarity**" (レアリティ) and take **screenshots** of all the pages that have URs or idolized SRs
+ - If you have SR/UR cards in your __album__ _(you used to have them but you sold them or used them in training)_, also take a screenshot of the said card in your album.
+ - If you have SR/UR cards in your __present box__, also take a screenshot of the card in your present box.
 
 - See _[[How to take screenshots?]]_
 
@@ -98,6 +100,10 @@ Absolutely not! Feel free to use School Idol Tomodachi the way you want. Verifie
 
 However, to make sure the players ranking makes sense, we do not allow non-verified accounts to have a rank above 200. Thanks for your understanding.
 
+#### My rank is higher than 200 and I'm still waiting to be verified! That's frustrating!
+
+If your rank is higher than 195, you have the priority over the other requests, so you can send an email to [Deby](http://schoolido.lu/user/db0/) directly: (mailto:deby@schoolido.lu)
+
 #### What do you verify?
 
 - Friend ID
@@ -112,13 +118,13 @@ However, if your rank jumps too fast or you get too many URs at once, we might a
 
 #### How long does it takes to be verified?
 
-It completely depends on how many people asked to be verified. We do our best to verify you as soon as possible, but we sometimes get overwhelmed with requests. If you haven't heard from us in a month, feel free to contact us again.
+It completely depends on how many people asked to be verified. We do our best to verify you as soon as possible, but we sometimes get overwhelmed with requests. If you haven't heard from us in a month, you may consider that your request got lost and we recommend you to resend it.
 
 #### What if I get new SRs or I rank up after I send my verification email but before I get verified?
 
 No worries, we check that the extra cards were added after the date of your email and we allow a reasonable amount of extra levels.
 
-However, note that doing the extra verification of cards dates take some time, so if you don't mind sending updated screenshots, that's a big help for us.
+However, note that doing the extra verification of cards dates take some time, so __if you don't mind sending updated screenshots, that's a big help for us__.
 
 #### What happens if there are missing cards or extra cards?
 
@@ -129,8 +135,8 @@ If you don't want us to do that or if you wan't to be notified about the changes
 #### Who's in charge of the verification?
 
 Verifications are done _manually_ by the staff of School Idol Tomodachi:
-- Bronze & Silver are verified by [Lamagicien](http://schoolido.lu/user/Lamagicien/)
-- Gold are verified by [db0](http://schoolido.lu/user/db0/)
+- Bronze & Silver are verified by [Engil](http://schoolido.lu/user/Lamagicien/) or [Deby](http://schoolido.lu/user/db0/)
+- Gold are verified by [Deby](http://schoolido.lu/user/db0/)
 
 #### I changed my mind, can I get [..] verification instead of [...] verification?
 
@@ -175,7 +181,7 @@ If, for this reason or any other reason, you do not wish to send us your transfe
  
 #### What are the benefits of a Gold Verification over a Silver Verification?
 
-Besides the pretty gold star, nothing.
+It shows a higher level of trust. But it's mostly the pretty gold star.
 
 #### How can I make sure I can really trust you?
 
