@@ -229,7 +229,7 @@ GET http://schoolido.lu/api/idols/
 
 #### Navigate, Search
 
-* __Navigate__ through pages using the `page` parameter:
+* __Navigate__ through pages using the `page` parameter and the `page_size` parameter:
   * `GET http://schoolido.lu/api/idols/?page=2`
 
 * __Search__ using `search`:
