@@ -42,16 +42,6 @@ GET http://schoolido.lu/api/users/{username}/
             "skill":1
          },
          "rank":115
-      },
-      {  
-         "id":6734,
-         "owner":"db0",
-         "nickname":"dbtest",
-         "friend_id":null,
-         "language":"TW",
-         "os":"iOs",
-         "center":null,
-         "rank":null
       }
    ],
    "preferences":{  
