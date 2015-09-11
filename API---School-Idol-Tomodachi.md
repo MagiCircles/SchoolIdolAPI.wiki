@@ -1,73 +1,82 @@
+_[Full API Documentation](http://schoolido.lu/api/)_
+
 ### Get a __user__ by username
 
 ```json
 GET http://schoolido.lu/api/users/{username}/
 
-{
-  "count": 1,
-  "next": null,
-  "previous": null,
-  "results": [
-    {
-      "username": "db0",
-      "date_joined": "2015-02-05T05:16:54.953324Z",
-      "accounts": [
-        {
-          "pk": 1,
-          "owner": "db0",
-          "nickname": "\u30c7\u30d3",
-          "friend_id": 737445774,
-          "language": "JP",
-          "os": "Android",
-          "center": 206,
-          "rank": 132
-        },
-        {
-          "pk": 2,
-          "owner": "db0",
-          "nickname": "db0",
-          "friend_id": 571873126,
-          "language": "EN",
-          "os": "Android",
-          "center": 85,
-          "rank": 115
-        },
-        {
-          "pk": 6734,
-          "owner": "db0",
-          "nickname": "dbtest",
-          "friend_id": null,
-          "language": "TW",
-          "os": "iOs",
-          "center": null,
-          "rank": null
-        }
-      ],
-      "preferences": {
-        "color": "Pure",
-        "description": "I started playing LLSIF (EN+JP) last summer because I like rhythm games and anime idols, but I started watching the anime after playing the game. As a result, I changed my favorite character from Eli (because I liked the design) to Hanayo (because she loves food).\r\nI'm a relatively casual gamer, since I don't pay for lovecas and I never got a 2nd or 3rd SR in any event.\r\n\r\nI like collecting cards and getting rewards, so I created this website [School Idol \u53cb\u9054](http://schoolido.lu/) with [@lamagicien](http://schoolido.lu/user/Lamagicien) that lets you track the cards you own/idolized/max leveled/max bonded. It got a bit of attraction and people started using it just to show their cards to others, so we keep updating it. We're very happy to see that it's useful!\r\n\r\nIn real life, I'm the founder and CEO of a startup that publishes [an iPhone app](http://about.life.tl/) to make your life more exciting.\r\n\r\nAbout animes and stuff,  I founded [a fansub group](http://zerofansub.net/) about 8 years ago and it's still running today but I don't manage it anymore. I also used to do [cosplay](http://www.cosplay.com/member/125690/costumes/) but I stopped since my travelling habits don't allow me to do that anymore.\r\n\r\n- Chat with the staff on Twitter @schoolidolu\r\n- Use [this site](https://waffle.io/schoolidoltomodachi/schoolidolapi) to give us suggestions or report bugs\r\n- Browse my other projects on [my personal website](http://db0.fr/)",
-        "best_girl": "Koizumi Hanayo",
-        "location": "San Francisco, CA",
-        "latitude": 37.7792768,
-        "longitude": -122.4192704,
-        "private": true,
-        "status": "THANKS",
-        "avatar": "http://www.gravatar.com/avatar/8e731f8661ed8a4549e5445ccffe388a?s=200&d=http%3A%2F%2Fschoolido.lu%2Favatar%2Ftwitter%2Fdbschoolidol"
+{  
+   "username":"db0",
+   "date_joined":"2015-02-05T05:16:54.953324Z",
+   "accounts":[  
+      {  
+         "id":1,
+         "owner":"db0",
+         "nickname":"デビ",
+         "friend_id":737445774,
+         "language":"JP",
+         "os":"Android",
+         "center":{  
+            "id":206,
+            "card":449,
+            "idolized":true,
+            "max_level":true,
+            "max_bond":true,
+            "skill":1
+         },
+         "rank":132
       },
-      "links": [
-        {
-          "url": "http://twitter.com/dbschoolidol",
-          "relevance": null,
-          "type": "twitter"
-        },
-        {
-          "url": "https://www.facebook.com/db0company",
-          "relevance": null,
-          "type": "facebook"
-        }
-      ]
-    }
-  ]
+      {  
+         "id":2,
+         "owner":"db0",
+         "nickname":"db0",
+         "friend_id":571873126,
+         "language":"EN",
+         "os":"Android",
+         "center":{  
+            "id":85,
+            "card":136,
+            "idolized":true,
+            "max_level":true,
+            "max_bond":true,
+            "skill":1
+         },
+         "rank":115
+      },
+      {  
+         "id":6734,
+         "owner":"db0",
+         "nickname":"dbtest",
+         "friend_id":null,
+         "language":"TW",
+         "os":"iOs",
+         "center":null,
+         "rank":null
+      }
+   ],
+   "preferences":{  
+      "color":"Pure",
+      "description":"Hi there!",
+      "best_girl":"Koizumi Hanayo",
+      "location":"San Francisco, CA",
+      "latitude":37.7792768,
+      "longitude":-122.4192704,
+      "private":true,
+      "status":"THANKS",
+      "avatar":"http://www.gravatar.com/avatar/8e731f8661ed8a4549e5445ccffe388a?s=200&d=http%3A%2F%2Fschoolido.lu%2Favatar%2Ftwitter%2Fdbschoolidol"
+   },
+   "links":[
+      {  
+         "url":"http://twitter.com/dbschoolidol",
+         "relevance":null,
+         "type":"twitter"
+      },
+      {  
+         "url":"https://www.facebook.com/db0company",
+         "relevance":null,
+         "type":"facebook"
+      }
+   ]
 }
 ```
 
@@ -102,6 +111,28 @@ GET http://schoolido.lu/api/users/
   * `GET http://schoolido.lu/api/users/?ordering=-date_joined`
 
 ### Get an __account__ by id
+
+```
+GET http://schoolido.lu/api/accounts/1/
+
+{  
+   "id":1,
+   "owner":"db0",
+   "nickname":"デビ",
+   "friend_id":737445774,
+   "language":"JP",
+   "os":"Android",
+   "center":{  
+      "id":206,
+      "card":449,
+      "idolized":true,
+      "max_level":true,
+      "max_bond":true,
+      "skill":1
+   },
+   "rank":132
+}
+```
 
 ### Get the list of __accounts__
 
