@@ -35,6 +35,7 @@ GET http://schoolido.lu/api/cards/{id}/
       "summary":"A 15-year-old, first-year high school student. Shes a quiet girl who doesnt stand out much in class and loves white rice. She lacks self-esteem and is quick to give up on almost anything she does. Admiring µs, she joins the group along with Rin, her closest friend and the person shes always together with, and Maki.",
       "website_url":"http://schoolido.lu/cards/?name=Koizumi%20Hanayo",
       "wiki_url":"http://decaf.kouhi.me/lovelive/index.php?title=Koizumi%20Hanayo",
+      "wikia_url": "http://love-live.wikia.com/wiki/Koizumi_Hanayo",
       "official_url":"http://www.lovelive-anime.jp/member/member08.html",
       "chibi":"http://schoolido.lu/static/idols/chibi/Koizumi_Hanayo.png",
       "chibi_small":"http://schoolido.lu/static/idols/chibi/small_Koizumi_Hanayo.png"
