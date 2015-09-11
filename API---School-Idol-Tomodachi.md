@@ -102,7 +102,7 @@ GET http://schoolido.lu/api/users/
 
 ### Get an __account__ by id
 
-```
+```json
 GET http://schoolido.lu/api/accounts/1/
 
 {  
@@ -126,9 +126,31 @@ GET http://schoolido.lu/api/accounts/1/
 
 ### Get the list of __accounts__
 
-### Get a __user__
-### Get the list of __accounts__
-### Get an __account__
+```json
+GET http://schoolido.lu/api/accounts/
+
+{
+    "count": 25197,
+    "next": "http://schoolido.lu/api/accounts/?page=2",
+    "previous": null,
+    "results": [
+        {" See account JSON content above "}
+    ]
+}
+```
+
+#### Navigate, Search, Filter & Order
+
+* __Navigate__ through pages using the `page` parameter:
+  * `GET http://schoolido.lu/api/accounts/?page=6`
+* __Search__ using `search`:
+  * `GET http://schoolido.lu/api/accounts/?search=db0`
+  * _Will search through owners' usernames and accounts nicknames._
+* __Filter__ results using the exact values of `owner__username`, `nickname`, `language`, `center`, `rank`, `friend_id`, `language`, `os`, `center`, `minimum_rank`, `maximum_rank` or `rank`:
+  * `GET http://schoolido.lu/api/accounts/?os=iOs&minimum_rank=150&language=EN`
+* __Sort__ results by any field using `ordering`:
+  * `GET http://schoolido.lu/api/users/?ordering=-rank`
+
 ### Get the list of __cards in account__
 ### Get a __card in account__
 ### Get the list of __event participations__
