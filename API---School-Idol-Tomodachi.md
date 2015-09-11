@@ -86,17 +86,22 @@ GET http://schoolido.lu/api/users/
 
 #### Navigate, Search, Filter & Order
 
-* __Navigate__ through pages using the `page` parameter:
+* __Navigate__ through pages using the `page` parameter and the `page_size` parameter:
   * `GET http://schoolido.lu/api/users/?page=6`
+
 * __Search__ using `search`:
   * `GET http://schoolido.lu/api/users/?search=hell`
   * _Will search through usernames, descriptions, locations, links and accounts nicknames._
+
 * __Filter__ results using the exact values of `email`, `preferences__status`, `preferences__color`, `preferences__best_girl` and `preferences__location`:
   * `GET http://schoolido.lu/api/users/?preferences__color=Pure&preferences__best_girl=Koizumi%20Hanayo`
+
 * __Filter__ results using `True` or `False` for `preferences__private`:
   * `GET http://schoolido.lu/api/users/?preferences__private=True`
+
 * __Filter__ results using a username for `followed_by` or `following`:
   * `GET http://schoolido.lu/api/users/?following=db0`
+
 * __Sort__ results by `username` or `date_joined` using `ordering`:
   * `GET http://schoolido.lu/api/users/?ordering=-date_joined`
 
@@ -141,15 +146,28 @@ GET http://schoolido.lu/api/accounts/
 
 #### Navigate, Search, Filter & Order
 
-* __Navigate__ through pages using the `page` parameter:
+* __Navigate__ through pages using the `page` parameter and the `page_size` parameter:
   * `GET http://schoolido.lu/api/accounts/?page=6`
+
 * __Search__ using `search`:
   * `GET http://schoolido.lu/api/accounts/?search=db0`
-  * _Will search through owners' usernames and accounts nicknames._
-* __Filter__ results using the exact values of `owner__username`, `nickname`, `language`, `center`, `rank`, `friend_id`, `language`, `os`, `center`, `minimum_rank`, `maximum_rank` or `rank`:
+  * _Will search through owners' usernames, accounts nicknames and devices._
+
+* __Filter__ results using the exact values of `owner__username`, `nickname`, `language`, `center`,  `friend_id`, `language`, `os`, `center`, `device`, `play_with`, `accept_friend_requests`, `verified`, `minimum_rank`, `maximum_rank` or `rank`:
   * `GET http://schoolido.lu/api/accounts/?os=iOs&minimum_rank=150&language=EN`
+
+* __Filter__ results with `True` or `False` for `is_verified` (silver or gold) or `accept_friend_requests`:
+  * `GET http://schoolido.lu/api/accounts/?is_verified=True&accept_friend_requests=True`
+ 
 * __Sort__ results by any field using `ordering`:
   * `GET http://schoolido.lu/api/users/?ordering=-rank`
+
+#### Enum values
+
+* __language__: JP, EN, KR, CN, TW
+* __os__: Android, iOs
+* __play_with__: Thumbs, Fingers, Index, Hand, Other
+* __verified__: 0 (not verified), 1 (silver verified), 2 (gold verified), 3 (bronze verified)
 
 ### Get the list of __cards in account__
 ### Get a __card in account__
