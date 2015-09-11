@@ -1,6 +1,7 @@
 _[Full API Documentation](http://schoolido.lu/api/)_
 
 ### Get a card by id
+
 ```json
 GET http://schoolido.lu/api/cards/{id}/
 
@@ -119,17 +120,22 @@ GET http://schoolido.lu/api/cards/
 
 #### Navigate, Search, Filter & Order
 
-* __Navigate__ through pages using the `page` parameter:
+* __Navigate__ through pages using the `page` parameter and the `page_size` parameter:
   * `GET http://schoolido.lu/api/cards/?page=6`
+
 * __Search__ using `search`:
   * `GET http://schoolido.lu/api/cards/?search=Eli`
   * _Will search through `name`, `japanese_name`, `skill`, `japanese_skill`, `skill_details`, `japanese_skill_details`, `center_skill`, `japanese_center_skill`, `japanese_center_skill_details`, `japanese_collection`, `promo_item`, `event__english_name`, `event__japanese_name`_
+
 * __Filter__ results using the exact values of `name`, `rarity`, `attribute`, `japanese_collection`, `hp`, `skill`, `center_skill`:
   * `GET http://schoolido.lu/api/cards/?rarity=UR&attribute=Smile`
+
 * __Filter__ results using `True` or `False` for `is_promo`, `is_special` or `is_event`:
   * `GET http://schoolido.lu/api/cards/?is_event=True`
+
 * __Sort__ results by any field using `ordering`:
   * `GET http://schoolido.lu/api/cards/?ordering=name`
+
 * To get __default images__ instead of empty fields, use `imagedefault` with `True` or `False`:
 ```json
 GET http://schoolido.lu/api/cards/?ordering=name
@@ -140,6 +146,7 @@ GET http://schoolido.lu/api/cards/?ordering=name
 	    "round_card_image": "http://schoolido.lu/static/circle-Cool.png",
 ...
 ```
+
 * To fill information about the __cards owned by a user__, use `account` (otherwise the field is null):
 ```json
 GET http://schoolido.lu/api/cards/?account=1
@@ -156,6 +163,11 @@ GET http://schoolido.lu/api/cards/?account=1
             ]
 ...
 ```
+
+#### Enum values
+
+* __rarity__: N, R, SR, UR
+* __attribute__: Smile, Pure, Cool, All
 
 ### Get only card ids
 
@@ -190,10 +202,12 @@ GET http://schoolido.lu/api/events/
 
 #### Navigate, Search
 
-* __Navigate__ through pages using the `page` parameter:
+* __Navigate__ through pages using the `page` parameter and the `page_size` parameter:
   * `GET http://schoolido.lu/api/events/?page=2`
+
 * __Search__ through English or Japanese names using the `search` parameter:
   * `GET http://schoolido.lu/api/events/?search=medley`
+
 * __Sort__ results by any field using `ordering`:
   * `GET http://schoolido.lu/api/events/?ordering=english_name`
 
@@ -216,12 +230,21 @@ GET http://schoolido.lu/api/idols/
 
 * __Navigate__ through pages using the `page` parameter:
   * `GET http://schoolido.lu/api/idols/?page=2`
+
 * __Search__ using `search`:
   * `GET http://schoolido.lu/api/idols/?search=Eli`
   * _Will search through `name`, `japanese_name`, `birthday`, `measurements`, `favorite_food`, `least_favorite_food`, `hobbies`, `cv`, `cv_nickname`, `cv_twitter`, `cv_instagram`, `summary`_
+
 * __Filter__ results using the exact values of `name`, `age`, `astrological_sign`, `blood`, `attribute`, `year`:
   * `GET http://schoolido.lu/api/idols/?year=First&astrological_sign=Gemini`
+
 * __Filter__ main characters (from μ's) or not using `True` or `False` for the parameter `main`:
   * `GET http://schoolido.lu/api/idols/?main=True`
+
 * __Sort__ results by any field using `ordering`:
   * `GET http://schoolido.lu/api/idols/?ordering=birthday`
+
+#### Enum values
+
+* __year__: First, Second, Third
+* __attribute__: Smile, Pure, Cool, All
