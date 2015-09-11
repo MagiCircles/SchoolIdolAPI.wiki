@@ -155,11 +155,13 @@ GET http://schoolido.lu/api/cards/?account=1
 ...
             owned_cards: [
                 {
-                    "idolized": false,
-                    "stored": "Deck",
-                    "expiration": null,
-                    "max_level": false,
-                    "max_bond": false
+                    "id":294,
+                    "idolized":true,
+                    "stored":"Album",
+                    "expiration":null,
+                    "max_level":false,
+                    "max_bond":true,
+                    "skill":1
                 }
             ]
 ...
