@@ -105,6 +105,11 @@ GET http://schoolido.lu/api/users/
 * __Sort__ results by `username` or `date_joined` using `ordering`:
   * `GET http://schoolido.lu/api/users/?ordering=-date_joined`
 
+#### Enum values
+
+* **preferences__status**: THANKS, SUPPORTER, LOVER, AMBASSADOR, PRODUCER, DEVOTEE
+* **preferences__color**: Smile, Pure, Cool, All
+
 ### Get an __account__ by id
 
 ```json
