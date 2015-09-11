@@ -2,15 +2,13 @@
 
 If you're a developer and you would like to get the cards of the game in a convenient format, we provide a public REST API to get the cards, events, idols, and more!
 
-It returns __JSON objects__ that you can easily parse and use in your own tools or services, using any programming language or library. It enables CORS, so you can use it in Javascript as well.
-
-__We'd love to talk to you!__ If you're creating or you plan to create something that uses our API, __[contact us](http://schoolido.lu/#contactModal)__ so we can help you, give you feedback, ideas, and even promote it when you're done.
-
-_Note that since we provide this service for free, unfortunately, we cannot 100% guarantee its uptime. However, we believe our architecture is reliable enough to be used in a production environment._
+__We'd love to talk to you!__ If you're creating or you plan to create something that uses our API, __[contact us](http://schoolido.lu/#contactModal)__ so we can help you, give you feedback, ideas, and even promote it when you're ready.
 
 If you would like to get more data that is not available in the current API, [contact us](http://schoolido.lu/#contactModal) and we will see what we can do for you ;)
 
 If you would like to contribute, see [[the contribute page|Contribute]].
+
+_Note that since we provide this service for free, unfortunately, we cannot 100% guarantee its uptime. However, we believe our architecture is reliable enough to be used in a production environment._
 
 ## Methods
 
@@ -30,3 +28,13 @@ If you would like to contribute, see [[the contribute page|Contribute]].
 6. [Get a __card in account__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#get-a-card-in-account)
 7. [Get the list of __event participations__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#get-the-list-of-event-participations)
 8. [Get an __event participation__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#get-an-event-participation)
+
+## Technical Notes
+
+It returns __JSON objects__ that you can easily parse and use in your own tools or services, using any programming language or library. It enables CORS, so you can use it in Javascript as well.
+
+You can pretty much consider that __any JSON field might be null__. The site is purposely very permissive in that matter, since we might not have all the information or users might not want to fill everything.
+
+__Boolean values__ in JSON are represented using `true` and `false`, but boolean values given as parameters in your requests are expected to be `True` or `False`.
+
+Paginated objects give you the total number of elements. If you want to know the total number of pages, you can just divide it by the page size, which is 10 by default and can be specified with the `page_size` parameter.
