@@ -175,7 +175,54 @@ GET http://schoolido.lu/api/accounts/
 * __play_with__: Thumbs, Fingers, Index, Hand, Other
 * __verified__: 0 (not verified), 1 (silver verified), 2 (gold verified), 3 (bronze verified)
 
-### Get the list of __cards in account__
 ### Get a __card in account__
+
+```json
+GET http://schoolido.lu/api/ownedcards/{id}/
+
+{
+  "id": 4,
+  "owner_account": 2,
+  "card": 1,
+  "stored": "Album",
+  "idolized": true,
+  "max_level": true,
+  "max_bond": true,
+  "expiration": null,
+  "skill": 1
+}
+```
+
+### Get the list of __cards in account__
+
+```json
+GET http://schoolido.lu/api/ownedcards/
+
+{
+    "count": 25197,
+    "next": "http://schoolido.lu/api/ownedcards/?page=2",
+    "previous": null,
+    "results": [
+        {" See ownedcards JSON content above "}
+    ]
+}
+```
+#### Navigate, Search, Filter & Order
+
+* __Navigate__ through pages using the `page` parameter and the `page_size` parameter:
+  * `GET http://schoolido.lu/api/ownedcards/?page=6`
+
+* __Filter__ results using the exact values of `owner_account` (id), `card` (id), , `stored`, `skill`, `card__name`, `card__japanese_collection`, `card__rarity`, `card__attribute`, `card__hp`, `card__skill`, `card__center_skill`:
+  * `GET http://schoolido.lu/api/ownedcards/?owner_account=1&card__rarity=UR&stored=Deck`
+
+* __Filter__ results with `True` or `False` for `idolized`, `max_level`, `max_bond`, `card__is_event`, `card__japan_only`, `card__is_promo`, `card__is_special`,:
+  * `GET http://schoolido.lu/api/ownedcards/?idolized=True&card__is_event=True`
+ 
+* __Sort__ results using `ordering` with the same field name than the ones to filter:
+  * `GET http://schoolido.lu/api/ownedcards/?ordering=card`
+
+* If you need the full content of the card or the full content of the owner_account, you can ask for it with `expand_card` or `expand_owner`:
+  * `GET http://schoolido.lu/api/ownedcards/?expand_owner&expand_card`
+
 ### Get the list of __event participations__
 ### Get an __event participation__
