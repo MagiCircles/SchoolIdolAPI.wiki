@@ -38,3 +38,5 @@ You can pretty much consider that __any JSON field might be null__. The site is 
 __Boolean values__ in JSON are represented using `true` and `false`, but boolean values given as parameters in your requests are expected to be `True` or `False`.
 
 Paginated objects give you the total number of elements. If you want to know the total number of pages, you can just divide it by the page size, which is 10 by default and can be specified with the `page_size` parameter.
+
+When you use the `ordering` parameter, you can specify multiple ordering fields using commas: `?ordering=rarity,attribute`.
