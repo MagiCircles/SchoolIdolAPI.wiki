@@ -226,3 +226,6 @@ GET http://schoolido.lu/api/ownedcards/
 
 ### Get the list of __event participations__
 ### Get an __event participation__
+### Get __activities__
+
+Coming soon.
