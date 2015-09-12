@@ -109,6 +109,7 @@ GET http://schoolido.lu/api/users/
 
 * **preferences__status**: THANKS, SUPPORTER, LOVER, AMBASSADOR, PRODUCER, DEVOTEE
 * **preferences__color**: Smile, Pure, Cool, All
+* __links relevance__: null (unspecified), 0 (Never), 1 (Sometimes), 2 (Often), 3 (Every single day)
 * [Enums in account](#enum-values-1)
 
 ### Get an __account__ by id
