@@ -36,7 +36,3 @@ Transfer codes are only valid once. If you just used a transfer code, don't forg
 - We recommend you to [[take a screenshot|How to take screenshots?]] and not rewrite it to make sure you don't make a typo
 
 - See also [[How to enter a transfer code?]]
-
-#### What should I do after I enter a new transfer code?
-
-First, generate a new one and save it right away. Then go to your settings and change them to what you like. Whenever your account is transferred, your settings are reset.
