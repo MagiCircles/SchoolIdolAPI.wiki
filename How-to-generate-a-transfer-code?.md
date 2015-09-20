@@ -18,10 +18,6 @@ If you're not comfortable storing it in such a third party service, you can also
 
 Transfer codes are only valid once. If you just used a transfer code, don't forget to generate a new one right away!
 
-#### Can bad things happen if I transfer my account?
-
-If you transfer your account from an iOs to an Android or vice-versa, you might __lose your lovecas__, so make sure you transfer it to a device that has __the same operating system__ or use all your lovecas before transfering.
-
 #### How to generate a transfer code?
 
 - Open the game
@@ -40,3 +36,7 @@ If you transfer your account from an iOs to an Android or vice-versa, you might 
 - We recommend you to [[take a screenshot|How to take screenshots?]] and not rewrite it to make sure you don't make a typo
 
 - See also [[How to enter a transfer code?]]
+
+#### What should I do after I enter a new transfer code?
+
+First, generate a new one and save it right away. Then go to your settings and change them to what you like. Whenever your account is transferred, your settings are reset.
