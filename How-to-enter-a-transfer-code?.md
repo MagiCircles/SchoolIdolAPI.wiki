@@ -21,3 +21,8 @@
 - First tab "Account" (アカウント), use the button "Enter" (入力)
 
 ![](http://i.imgur.com/uHQ0FVM.png?2) ![](http://i.imgur.com/l3LzJrH.png?1)
+
+
+### What should I do after I enter a new transfer code?
+
+First, [[generate a new one|How to generate a transfer code?]] and [[save it|https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/How-to-generate-a-transfer-code%3F#where-can-i-store-my-transfer-code]] right away. Then go to your settings and change them to what you like. Whenever your account is transferred, your settings are reset.
