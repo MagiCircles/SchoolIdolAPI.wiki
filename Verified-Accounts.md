@@ -1,90 +1,12 @@
-Requirements
----
+There are 3 kinds of verifications:
 
-- Your rank is above **50**
+- ![silver](http://i.imgur.com/gKH6quR.png) Silver Verification
+ - We verify that your account (rank, cards, friend ID) is legit using screenshots.
+- ![gold](http://i.imgur.com/sc7Zh5i.png) Gold Verification
+ - We verify that your account (rank, cards, friend ID) is legit by connecting to your account in the game using your transfer code.
+- Bronze Verification
+ - We verify that your rank is legit using the friend ID search in the game.
 
-- Your account on [School Idol Tomodachi](http://schoolido.lu) is filled with at least:
- - all your **URs** (if you have any)
- - all your **SRs** (if you have any)
- - if you don't have any SRs or URs, add all your Rs
- - your **Friend ID**
- - your **Rank**
-
-- Your [School Idol Tomodachi](http://schoolido.lu) profile is not private
-
-- For Gold, we can only check JP/EN accounts on iPhone/Android
-
-Before sending your request, we highly recommend you to [[check that you entered all your cards|How to check that you entered all your cards?]].
-
-![silver](http://i.imgur.com/gKH6quR.png) Silver Verification
---
-![](http://i.imgur.com/mA3mh0G.png)
-
-- Make sure you fulfill [the requirements](#requirements)
-
-- Open the game you want to get verified
-
-- Go to "**Other**" (その他) then "**Profile**" (プロフィール) and take a **screenshot**
-
-- Go to "**Members**" (部員) then "**Member List**" (部員リスト), order by "**Rarity**" (レアリティ) and take **screenshots** of all the pages that have URs or idolized SRs
- - If you have SR/UR cards in your __album__ _(you used to have them but you sold them or used them in training)_, also take a screenshot of said cards in your album.
- - If you have SR/UR cards in your __present box__, also take a screenshot of the cards in your present box.
-
-- See _[[How to take screenshots?]]_
-
-- Send an email to verify@schoolido.lu with:
- - a link to your [School Idol Tomodachi](http://schoolido.lu) profile
- - the screenshots
- - "Silver" in the subject
-
-- No need to refresh your profile, we will tell you when you're verified!
-
-![](http://i.imgur.com/T2L8a25.png?2) ![](http://i.imgur.com/vOgXzlF.png?2)
-
-![gold](http://i.imgur.com/sc7Zh5i.png) Gold Verification
---
-![](http://i.imgur.com/4YUFGyt.png)
-
-- Make sure you fulfill [the requirements](#requirements)
-
-- Generate a **transfer code** on the game. _[[How to generate a transfer code?]]_
-
-- Send an email to verify@schoolido.lu with:
- - a link to your [School Idol Tomodachi](http://schoolido.lu) profile
- - the transfer code _(screenshot or numbers)_
- - if you play on Android or iPhone, EN or JP
- - "Gold" in the subject
-
-- No matter when you send your email, your account will be verified **anytime** when there is **no event going on**.
- - _If you don't play during an event or you don't care, we can also verify you during events. Say so in your email._
- - _If for some reason you would like to be verified at a specific time or on a specific day, please also send a request [here](doodle.com/lepage_b) with at least 3 different options._
- - _If you still play between events, we can notify you before we start the process. Ask for it in your email._
-
-- We will enter the transfer code in [one of our devices](#what-are-the-devices-you-use-to-verify-accounts) and check the info. We're not going to do anything with your LPs, lovecas, cards, or anything else :)
-
-- Then we will send you the new transfer code by email. _[[How to enter a transfer code?]]_
-
-- _**Note**: The device used to verify will not be used for anything else until you take your account back, to make sure you don't have any trouble. In consideration to others that want to be verified, **please take it back as soon as possible**!_
-
-- _**Note**: Your preferences are reset when your account is transferred:_
-![preferences](http://i.imgur.com/df7DxDj.png?2)
-
-![gold verified](http://i.imgur.com/RO48vz7.png)
-
-Bronze Verification
---
-
-_This verification only lets you change your rank above 200. It does not give you a visible sign of verification on the website, since we did not verify your cards. The only reason you would want this verification is if your rank is above 200 and you do not wish to go through Gold/Silver verification._
-
-- Make sure you fulfill [the requirements](#requirements) + your rank is above 195
-
-- Send an email to verify@schoolido.lu with:
- - a link to your [School Idol Tomodachi](http://schoolido.lu) profile
- - "Bronze" in the subject
-- We will enter your friend ID in the game and check your rank.
-- We will tell you when your account has been set as verified and you'll be able to set your rank above 200.
-
-***
 ***
 
 Frequently Asked Questions
@@ -137,6 +59,11 @@ If you don't want us to do that or if you wan't to be notified about the changes
 Verifications are done _manually_ by the staff of School Idol Tomodachi:
 - Bronze & Silver are verified by [Engil](http://schoolido.lu/user/Lamagicien/) or [Deby](http://schoolido.lu/user/db0/)
 - Gold are verified by [Deby](http://schoolido.lu/user/db0/)
+
+#### I can't select Gold or Bronze verification, why?
+
+- Gold verifications work only for accounts in the Japanese and English versions.
+- Bronze verifications are only for users with a rank above 195.
 
 #### I changed my mind, can I get [..] verification instead of [...] verification?
 
