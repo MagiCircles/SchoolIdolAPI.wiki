@@ -38,7 +38,7 @@ However, if your rank jumps too fast or you get too many URs at once, we might a
 
 #### How long does it take to be verified?
 
-It completely depends on how many people asked to be verified. We do our best to verify you as soon as possible, but we sometimes get overwhelmed with requests. If you haven't heard from us in a month, you may consider that your request got lost and we recommend you resend it.
+It completely depends on how many people asked to be verified. We do our best to verify you as soon as possible, but we sometimes get overwhelmed with requests. If you return to the page in which you sent your verification, you will see your estimated position in the queue and the estimated time it will take.
 
 #### What if I get new SRs or I rank up after I send my verification email but before I get verified?
 
