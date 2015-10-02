@@ -230,3 +230,22 @@ GET http://schoolido.lu/api/ownedcards/
 ### Get __activities__
 
 Coming soon.
+
+### Get Mobile Apps information
+
+```json
+GET http://schoolido.lu/api/app/android/
+
+{
+    "author": {
+        "username": "Arukantara",
+        "contact": "arukantara@schoolido.lu",
+        "website_url": "http://schoolido.lu/user/Arukantara/"
+    },
+    "sources": "https://github.com/SchoolIdolTomodachi/Sukutomo-Android",
+    "version": "1.0",
+    "download_link": "http://i.schoolido.lu/android/sukutomo1_0.apk",
+    "website_url": "http://schoolido.lu/android/",
+    "icon": "http://i.schoolido.lu/android/icon.png"
+}
+```
