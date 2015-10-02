@@ -28,6 +28,8 @@ _Note that since we provide this service for free, unfortunately, we cannot 100%
 6. [Get a __card in account__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#get-a-card-in-account)
 7. [Get the list of __event participations__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#get-the-list-of-event-participations)
 8. [Get an __event participation__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#get-an-event-participation)
+9. [Get __activities__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#get-activities)
+10. [Get mobile apps information](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#get-mobile-apps-information)
 
 ## Technical Notes
 
