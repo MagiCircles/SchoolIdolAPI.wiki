@@ -47,11 +47,9 @@ pip install -r requirements.txt
 python manage.py migrate
 
 # Fill database with cards
-# If you don't have a good internet connection, a lot of time and enough storage,
-# you can skip the part that import the cards images by commenting the file
-# `api/management/commands/importcards.py` from
-# `print '### Import card pictures and skills details from wikia'` to `f.close()`
-python manage.py importcards
+python manage.py importcards noimages
+# The `noimages` option will prevent downloading all the images, which may take hours.
+# You can omit this option if what you're doing requires images.
 
 # Compile localized messages
 python manage.py compilemessages
@@ -135,16 +133,24 @@ You may need to override those values:
 ```python
 # Production Basics
 SECRET_KEY = 'random generated string to change in production'
+TRANSFER_CODE_SECRET_KEY = 'random generated string used to encrypt transfer codes'
 DEBUG = False
 TEMPLATE_DEBUG = False
 ALLOWED_HOSTS = ['schoolido.lu']
 
-# Production S3
+# Production S3 (file storage)
 DEFAULT_FILE_STORAGE = 'storages.backends.s3boto.S3BotoStorage'
 AWS_ACCESS_KEY_ID = ''
 AWS_SECRET_ACCESS_KEY = ''
 AWS_STORAGE_BUCKET_NAME = 'schoolido.lu-assets'
 IMAGES_HOSTING_PATH = 'http://s3-ap-northeast-1.amazonaws.com/schoolido.lu-assets/'
+
+# Production SES (emails)
+EMAIL_BACKEND = 'django_ses.SESBackend'
+AWS_SES_REGION_NAME = 'us-east-1'
+AWS_SES_REGION_ENDPOINT = 'email.us-east-1.amazonaws.com'
+AWS_SES_RETURN_PATH = 'contact@schoolido.lu'
+AWS_PASSWORD_EMAIL = 'password@schoolido.lu'
 
 # Shrink images using tinypng API
 TINYPNG_API_KEY = ''
