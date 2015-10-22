@@ -54,12 +54,6 @@ We remove the cards you don't have and we add the cards you forgot to add - in [
 
 If you don't want us to do that or if you wan't to be notified about the changes we made, just say so in your email.
 
-#### Who's in charge of the verification?
-
-Verifications are done _manually_ by the staff of School Idol Tomodachi:
-- Bronze & Silver are verified by [Engil](http://schoolido.lu/user/Lamagicien/) or [Deby](http://schoolido.lu/user/db0/)
-- Gold are verified by [Deby](http://schoolido.lu/user/db0/)
-
 #### I can't create my account because my rank is above 200, what should I do?
 
 Create your account with a 199 rank and [click here to verify your account](http://schoolido.lu/edit/?verification#editaccounts).
