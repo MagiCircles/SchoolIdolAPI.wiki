@@ -7,7 +7,9 @@ There are 3 types of verifications:
 - Bronze Verification
  - _We verify that your rank is legit using the friend ID search in the game._
 
-To get verified, log in [School Idol Tomodachi](http://schoolido.lu/), click on your username in the navigation bar, click on "Edit your accounts", click on the account you would like to verify, select your verification type and follow the instructions.
+To get verified, log in [School Idol Tomodachi](http://schoolido.lu/), [click here](http://schoolido.lu/edit/?verification#editaccounts) then click on the account you would like to verify, select your verification type and follow the instructions.
+
+If your rank is above 200, set it at 199 before asking for your verification.
 
 ***
 
@@ -57,6 +59,10 @@ If you don't want us to do that or if you wan't to be notified about the changes
 Verifications are done _manually_ by the staff of School Idol Tomodachi:
 - Bronze & Silver are verified by [Engil](http://schoolido.lu/user/Lamagicien/) or [Deby](http://schoolido.lu/user/db0/)
 - Gold are verified by [Deby](http://schoolido.lu/user/db0/)
+
+#### I can't create my account because my rank is above 200, what should I do?
+
+Create your account with a 199 rank and [click here to verify your account](http://schoolido.lu/edit/?verification#editaccounts).
 
 #### I can't select Gold or Bronze verification, why?
 
