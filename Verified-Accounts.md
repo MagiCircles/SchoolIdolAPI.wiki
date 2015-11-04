@@ -42,9 +42,9 @@ However, if your rank jumps too fast or you get too many URs at once, we might a
 
 It completely depends on how many people asked to be verified. We do our best to verify you as soon as possible, but we sometimes get overwhelmed with requests. If you return to the page in which you sent your verification, you will see your estimated position in the queue and the estimated time it will take.
 
-#### What if I get new SRs or I rank up after I send my verification email but before I get verified?
+#### What if I get new SRs or I rank up after I send my verification request but before I get verified?
 
-No worries, we check that the extra cards were added after the date of your email and we allow a reasonable amount of extra levels.
+No worries, we check that the extra cards were added after the date of your request and we allow a reasonable amount of extra levels.
 
 However, note that doing the extra verification of cards dates take some time, so __if you don't mind sending updated screenshots, that's a big help for us__.
 
@@ -52,7 +52,7 @@ However, note that doing the extra verification of cards dates take some time, s
 
 We remove the cards you don't have and we add the cards you forgot to add - in [School Idol Tomodachi](http://schoolido.lu/), of course, not in the game.
 
-If you don't want us to do that or if you wan't to be notified about the changes we made, just say so in your email.
+If you don't want us to do that or if you wan't to be notified about the changes we made, just say so in your request message.
 
 #### I can't create my account because my rank is above 200, what should I do?
 
