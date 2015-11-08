@@ -1,10 +1,15 @@
 - If you want to show your avatar from **Twitter**, go to [your settings](http://schoolido.lu/edit/) and add your Twitter or Facebook.
 
-- If you want another avatar, go to **[Gravatar.com](https://en.gravatar.com/)** and create an account using the same email address you used to sign up, then upload your avatar.
+- If you want another avatar, go to **[Gravatar.com](https://en.gravatar.com/)** and create an account using the same email address you used to sign up, then upload your avatar. If you're having trouble settings that up, follow [the guide below](#how-to-upload-your-own-avatar).
 
-_**Note that it might take some time to update your avatar on the website.**_
+Frequent problems
+-----
 
-### How to upload your own avatar?
+- It might **take some time to update** your avatar on the website. Please be patient.
+- Only **G rated** avatars appear on the site. We have a lot of users under 18, and even under 13.
+
+How to upload your own avatar?
+----
 
 On the [Gravatar home page](http://gravatar.com/), click on the **Sign In** button at the top-right of your browser window.
 
