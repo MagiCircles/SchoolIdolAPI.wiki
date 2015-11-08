@@ -1,5 +1,61 @@
-If you want to show your avatar from **Twitter** or **Facebook**, go to [your settings](http://schoolido.lu/edit/) and add your Twitter or Facebook.
+- If you want to show your avatar from **Twitter**, go to [your settings](http://schoolido.lu/edit/) and add your Twitter or Facebook.
 
-If you want another avatar, go to [Gravatar.com](https://en.gravatar.com/) and create an account using the same email address you used to sign up, then upload your avatar.
+- If you want another avatar, go to **[Gravatar.com](https://en.gravatar.com/)** and create an account using the same email address you used to sign up, then upload your avatar.
 
-_Note that it might take some time to update your avatar on the website._
+_**Note that it might take some time to update your avatar on the website.**_
+
+### How to upload your own avatar?
+
+On the [Gravatar home page](http://gravatar.com/), click on the **Sign In** button at the top-right of your browser window.
+
+![](https://en.gravatar.com/images/support-wpccbutton.png)
+
+You'll see a sign in window that will appear and ask for your WordPress.com account information. Click **Need an account?** to register for a new account.
+
+![](https://en.gravatar.com/images/support-wpcc-login.png)
+
+Enter your email address (make sure this is correct), and select a username and a password. The system will tell you if any of the information you are entering is invalid. Click **Sign Up** to submit your registration.
+
+![](https://en.gravatar.com/images/support-wpcc-signup.png)
+
+Now, you will receive an email to confirm your address. You won't be able to use Gravatar until you click on the link in that email. The email will come from **WordPress.com**, not Gravatar. Click on the **Activate Account** button to finish the process.
+
+![](https://en.gravatar.com/images/support-wpcc-email.png)
+
+You'll be taken back to WordPress.com where you'll see a message thanking you for confirming your email and asking you if you want to head back over to Gravatar. Click the **Sign In to Gravatar** button to do that. It'll log you in to Gravatar automatically.
+
+![](https://en.gravatar.com/images/support-wpcc-confirmed.png)
+
+Once you are logged in, click on the **Add an Image** link at the top of the page.
+
+![](https://en.gravatar.com/images/support-image-source.png)
+
+It'll ask you where you'd like to source this image. Click **My computer’s hard drive**.
+
+![](https://en.gravatar.com/images/support-image-source.png)
+
+Now it'll ask you to direct the uploader to the image in question. Click **Choose File**.
+
+![](https://en.gravatar.com/images/support-image-upload.png)
+
+Locate the image on your computer and select it using the button that appears for your operating system (which will usually say **Choose** or **Open**).
+
+![](https://en.gravatar.com/images/support-local-chooser.png)
+
+You'll see the filename of the image appear in the uploader. Click **Next** to upload the image. (**NOTE**: on Internet Explorer 9 and later, the image name may disappear when you click **Next**. This is normal and in most cases the image is being uploaded. Please be patient.)
+
+![](https://en.gravatar.com/images/support-image-upload.png)
+
+Now you can crop the image to only the portion of what you uploaded. Drag the cropper handles to select the part of the image you want. All images uploaded to Gravatar **must** be cropped as a square.
+
+Once you have the crop the way you want it, click **Crop and Finish**.
+
+![](https://en.gravatar.com/images/support-image-cropper.png)
+
+Choose a rating for your image, making sure your image is appropriate to the rating. Keep in mind that [School Idol Tomodachi](http://schoolido.lu/) will _only_ display G-rated Gravatars. Click on the rating you think is appropriate for your image.
+
+![](https://en.gravatar.com/images/support-image-rating.png)
+
+Your Gravatar image can then be added to your address. We'll ask you which one it should apply to right away, or you can wait and not assign it to any of your registered emails yet.
+
+Make your selection, and then you're done! You'll be taken to the **My Gravatars** screen, where you can continue to manage the images and email addresses that are assigned to your account.
