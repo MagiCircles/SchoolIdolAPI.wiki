@@ -211,6 +211,9 @@ GET http://schoolido.lu/api/events/
 * __Search__ through English or Japanese names using the `search` parameter:
   * `GET http://schoolido.lu/api/events/?search=medley`
 
+* __Filter__ events by idol of the cards you can get using `cards__idol__name`:
+  * `GET http://schoolido.lu/api/events/?cards__idol__name=Koizumi Hanayo`
+
 * __Sort__ results by any field using `ordering`:
   * `GET http://schoolido.lu/api/events/?ordering=english_name`
 
