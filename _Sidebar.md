@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 [[List of features]]
 
 ## School Idol Tomodachi Cards
