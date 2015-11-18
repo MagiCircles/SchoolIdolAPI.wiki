@@ -17,8 +17,12 @@ _Note that since we provide this service for free, unfortunately, we cannot 100%
 2. [Get the list of __cards__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---LoveLive!-School-Idol-Festival-Game#get-the-list-of-cards)
 3. [Get only card ids](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---LoveLive!-School-Idol-Festival-Game#get-only-card-ids)
 4. [Get the list of __events__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---LoveLive!-School-Idol-Festival-Game#get-the-list-of-events)
-5. [Get the list of __idols__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---LoveLive!-School-Idol-Festival-Game#get-the-list-of-idols)
-5. [Get the list of __songs__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---LoveLive!-School-Idol-Festival-Game#get-the-list-of-songs)
+5. [Get the __latest events__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---LoveLive!-School-Idol-Festival-Game#get-the-latest-events)
+6. [Get an __event__ by Japanese name](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---LoveLive!-School-Idol-Festival-Game#get-an-event-by-japanese-name)
+7. [Get the list of __idols__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---LoveLive!-School-Idol-Festival-Game#get-the-list-of-idols)
+8. [Get an __idol__ by romaji name](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---LoveLive!-School-Idol-Festival-Game#get-an-idol-by-romaji-name)
+9. [Get the list of __songs__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---LoveLive!-School-Idol-Festival-Game#get-the-list-of-songs)
+10. [Get a __song__ by name](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---LoveLive!-School-Idol-Festival-Game#get-a-song-by-name)
 
 ###### School Idol Tomodachi Community
 1. [Get a __user__ by username](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#get-a-user-by-username)
