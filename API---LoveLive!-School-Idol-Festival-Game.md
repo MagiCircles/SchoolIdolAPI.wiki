@@ -222,6 +222,9 @@ GET http://schoolido.lu/api/events/
 - EN: `GET http://schoolido.lu/api/events/?ordering=-english_beginning&page_size=1`
 - JP: `GET http://schoolido.lu/api/events/?ordering=-beginning&page_size=1`
 
+#### Get an event by Japanese name
+
+`GET http://schoolido.lu/api/events/のぞみんのスピリチュアルライフ。/`
 
 ### Get the list of idols
 
@@ -260,3 +263,68 @@ GET http://schoolido.lu/api/idols/
 
 * __year__: First, Second, Third
 * __attribute__: Smile, Pure, Cool, All
+
+#### Get an idol by romaji name
+
+`GET http://schoolido.lu/api/idols/Ayase%20Eli/`
+
+### Get the list of songs
+
+```json
+GET http://schoolido.lu/api/songs/
+
+{  
+   "count":90,
+   "next":"http://schoolido.lu/api/songs/?ordering=easy_difficulty&page=2",
+   "previous":null,
+   "results":[  
+      {  
+         "name":"僕らのLIVE 君とのLIFE",
+         "romaji_name":"Bokura no LIVE Kimi to no LIFE",
+         "translated_name":"Our Live, Life with You",
+         "attribute":"Smile",
+         "BPM":210,
+         "time":125,
+         "event":null,
+         "rank":0,
+         "daily_rotation":null,
+         "daily_rotation_position":null,
+         "image":"http://i.schoolido.lu/songs/僕らのLIVE_君とのLIFE.jpg",
+         "easy_difficulty":1,
+         "easy_notes":95,
+         "normal_difficulty":4,
+         "normal_notes":120,
+         "hard_difficulty":6,
+         "hard_notes":181,
+         "expert_difficulty":9,
+         "expert_random_difficulty":9,
+         "expert_notes":348,
+         "available":true,
+         "itunes_id":395194013
+      },
+      ...
+   ]
+}
+```
+
+#### Navigate, Search
+
+* __Navigate__ through pages using the `page` parameter and the `page_size` parameter:
+  * `GET http://schoolido.lu/api/songs/?page=2`
+
+* __Search__ through name, romaji name or translated name using the `search` parameter:
+  * `GET http://schoolido.lu/api/songs/?search=life`
+
+* __Filter__ results using the exact values of `attribute`, `event` (use Japanese name), `rank`, `daily_rotation`, `daily_rotation_position`:
+  * `GET http://schoolido.lu/api/songs/?attribute=Smile&event=なりたい私に`
+  * `GET http://schoolido.lu/api/songs/?daily_rotation=A&daily_rotation_position=2`
+
+* __Filter__ results using `True` or `False` for `is_event`, `available`, `is_daily_rotation`:
+  * `GET http://schoolido.lu/api/songs/?is_event=True`
+
+* __Sort__ results by any field using `ordering`:
+  * `GET http://schoolido.lu/api/songs/?ordering=time`
+
+#### Get a song by name
+
+`GET http://schoolido.lu/api/songs/乙女式れんあい塾/`
