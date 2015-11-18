@@ -217,7 +217,7 @@ GET http://schoolido.lu/api/events/
 * __Sort__ results by any field using `ordering`:
   * `GET http://schoolido.lu/api/events/?ordering=english_name`
 
-#### Get the latest event
+#### Get the latest events
 
 - EN: `GET http://schoolido.lu/api/events/?ordering=-english_beginning&page_size=1`
 - JP: `GET http://schoolido.lu/api/events/?ordering=-beginning&page_size=1`
