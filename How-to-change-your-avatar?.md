@@ -8,6 +8,10 @@ Frequent problems
 - It might **take some time to update** your avatar on the website. Please be patient.
 - Only **G rated** avatars appear on the site. We have a lot of users under 18, and even under 13.
 
+###### Why using Gravatar and not uploading pictures directly on the site?
+
+We use an external service to host avatars because handling and storing users-uploaded files adds a layer of security that we don't want to deal with and adds a significant cost ([learn more about our budget](http://schoolido.lu/about/#donate)). Gravatar is a free service and is very easy to use.
+
 How to upload your own avatar?
 ----
 
