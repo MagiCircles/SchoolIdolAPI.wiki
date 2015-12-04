@@ -1,4 +1,4 @@
-- If you want to show your avatar from **Twitter**, go to [your settings](http://schoolido.lu/edit/) and add your Twitter or Facebook.
+- If you want to show your avatar from **Twitter**, go to [your settings](http://schoolido.lu/edit/) and add your Twitter.
 
 - If you want another avatar, go to **[Gravatar.com](https://en.gravatar.com/)** and create an account using the same email address you used to sign up, then upload your avatar. If you're having trouble settings that up, follow [the guide below](#how-to-upload-your-own-avatar).
 
