@@ -22,6 +22,10 @@
 - [[How to get a verified account?|Verified Accounts]]
 - [[Can someone steal my game account using the information on my profile page?]]
 
+## School Idol Tomodachi Events
+
+- [[How to save your event scores?]]
+
 ## School Idol Festival, the game
 
 - [[How to get promo cards?]]
