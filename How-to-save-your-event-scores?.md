@@ -17,3 +17,12 @@ __*Note*__: If you can't see the form or the button, the reasons might be becaus
 - You need to be logged in
 - You need to have an account in a language that had this event
 - You can only save scores __after__ the end of the event
+
+Where can I see all my previous event scores?
+==
+
+- Go to your profile (click on your username on the top bar then on "Profile")
+- Scroll to the account you're interested in
+- Click the "Events" tab
+
+![](http://i.imgur.com/XZhIPTu.png)
