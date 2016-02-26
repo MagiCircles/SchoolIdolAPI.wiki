@@ -99,29 +99,6 @@ Compile all languages
 python manage.py compilemessages
 ```
 
-##### Update the cards & events from the internet
-
-```shell
-python manage.py importcards
-```
-
-Extra command line arguments:
-- `redownload` will download the images for the cards, even when they already have been downloaded
-- `delete` will remove all information about `cards` and `events` in the database
-- `local` will consider you already have the `*.html` files with information at the root of the repo and will not download them from the internet (good for testing & development)
-
-##### Fill the database with users' location
-
-To show locations on the map at `/map/` (http://schoolido.lu/map/)
-
-```shell
-python manage.py latlong
-```
-
-Extra command line arguments:
-- `reload` will force reload all the locations in the database, even the ones already in. This is not recommended since OpenStreetMap has service restrictions.
-
-
 #### Configure
 
 To use your own configuration values, create a file `schoolidolapi/local_settings.py` and never commit it to the repo.
@@ -190,4 +167,99 @@ LOGGING = {
         },
     },
 }
+```
+
+
+# Commands
+
+### Commands to import games data from various websites
+
+See all the sources used here: http://schoolido.lu/about/
+
+Command line arguments available in almost all import scripts:
+
+- `local` Use local files instead of dowloading web pages (for development only)
+- `redownload` Will download the images (or details pages such as idols descriptions), even when they already have been downloaded and set in the database
+- `noimages` Do not download the images
+
+##### Initial basic import
+
+```shell
+python manage.py importcards
+```
+
+Extra command line arguments:
+- `delete` Delete all cards, idols, songs and events
+
+    import_en_events
+    import_icons
+    import_idols
+    import_jp_events
+    import_songs
+    import_transparent
+    import_transparent_images
+    import_video_stories
+    import_wikia
+    importbasics
+    importcards
+    importcards_japanese
+    importcardstats
+    importcontest
+    importvotes
+    latlong
+    migrate_activities
+    migratelinks
+    update_cached_objects
+    verifyuser
+
+### Commands related to the site itself
+
+##### Fill the database with users' location
+
+To show locations on the map at `/map/` (http://schoolido.lu/map/)
+
+```shell
+python manage.py latlong
+```
+
+Extra command line arguments:
+- `reload` will force reload all the locations in the database, even the ones already in. This is not recommended since OpenStreetMap has service restrictions.
+
+##### Delete a user
+
+Will delete a user, their accounts, the owned cards of their accounts, their activities, their event participations, and everything else associated with that user.
+
+```shell
+python manage.py deleteuser
+```
+
+##### Generate cached data to use in the website
+
+###### Database cache
+
+```shell
+python manage.py update_cached_objects
+```
+
+- Update total number of cards owner and people who have the card in their wishlist inside each card object
+- Update ranking positions of each card compared to each others (best of each attribute)
+
+###### Settings cache
+
+```shell
+python manage.py generate_settings
+```
+
+- Total donators, current contest, ages of users, cards statistics
+
+###### In production, should be in a crontab together:
+
+```
+python manage.py update_cached_objects && python manage.py generate_settings
+```
+
+##### Get the list of usernames for a given email address
+
+```shell
+python manage.py getusername deby@schoolido.lu
 ```
