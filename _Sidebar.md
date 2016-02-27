@@ -28,6 +28,7 @@
 
 ## School Idol Festival, the game
 
+- [[How to recover my lost account?|LLSIF Lost Account]]
 - [[How to get promo cards?]]
 - [[How to generate a transfer code?]]
 - [[How to enter a transfer code?]]
