@@ -14,7 +14,7 @@ Note that you can also link your account to Google+ or Game Center, which will a
 
 ![save code in school idol tomodachi](http://i.imgur.com/1nwUpBE.png)
 
-If you're not comfortable storing it in such a third party service, you can also store it in Dropbox, Google Drive or any other butt service. You may also keep it in a local storage (computer, phone) or have it on paper (in your wallet for instance).
+If you're not comfortable storing it there, you can also store it in Dropbox, Google Drive or any other cloud service. You may also keep it in a local storage (computer, phone) or have it on paper (in your wallet for instance).
 
 #### Will it be valid forever?
 
