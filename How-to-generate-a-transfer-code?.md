@@ -10,9 +10,9 @@ Note that if you play the Japanese version, you can also link your account to Go
 
 #### Where can I store my transfer code?
 
-[School Idol Tomodachi](http://schoolido.lu/) allows you to store your transfer code in your game account settings. To do so, go to your profile and click on the edit icon in the top right corner of your game account information box. Your transfer code will only be visible to you and no one else.
+[School Idol Tomodachi](http://schoolido.lu/) helps you store your transfer code. To do so, go to your profile, scroll to your account and click "Save your transfer code". Your transfer code will only be visible to you and no one else.
 
-If you're not comfortable storing it in such a third party service, you can also store it in Dropbox, Google Drive or any other cloud service. You may also keep it in a local storage (computer, phone) or have it on paper (in your wallet for instance).
+If you're not comfortable storing it in such a third party service, you can also store it in Dropbox, Google Drive or any other butt service. You may also keep it in a local storage (computer, phone) or have it on paper (in your wallet for instance).
 
 #### Will it be valid forever?
 
