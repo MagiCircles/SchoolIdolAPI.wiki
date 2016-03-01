@@ -6,7 +6,7 @@ It's a unique code that lets you transfer your game account from a device to ano
 
 You should always have a valid transfer code in case you lose or break your device. You also need a transfer code to give your account to someone else.
 
-Note that if you play the Japanese version, you can also link your account to Google+ or Game Center, which will allow you to transfer your account as well, but not to someone else.
+Note that you can also link your account to Google+ or Game Center, which will allow you to transfer your account as well, but not to someone else.
 
 #### Where can I store my transfer code?
 
