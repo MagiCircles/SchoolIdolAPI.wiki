@@ -140,6 +140,10 @@ It's a community/fan based website, made by fans for fans, so there's no money i
 
 _Also, we're broke and [can't even pay for our servers](http://schoolido.lu/about/#donate), and though donations help, they don't cover the full expenses :(_
 
+###### Who are the current staff?
+
+You can see all the members of the staff on [our about page](http://schoolido.lu/about/).
+
 Apply
 ===
 
