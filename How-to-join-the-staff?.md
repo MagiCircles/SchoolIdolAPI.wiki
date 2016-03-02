@@ -14,9 +14,8 @@ Open Staff Positions
 - Good English writing skills (mostly informal/friendly, but spell/grammar checked)
 - Positivity, optimism: the community is full of love and joy and we want to keep it that way, so that's a big part of the staff's jobs!
 
-![Community Managers](http://i.imgur.com/bLePvzY.png)
-
 ## Community Managers
+![Community Managers](http://i.imgur.com/bLePvzY.png)
 
 ##### __Twitter Community manager__ [2 needed]
 
@@ -50,9 +49,8 @@ Requirements:
 - Graphic design software (Photoshop, Gimp, Paint.NET, Pixlr or you name it)
 - Work fast (some things need to be announced within the next hour!) - but don't worry, we'll do our best to ask you most images in advance
 
-![Verifications](http://i.imgur.com/y6GVDYG.png)
-
 ## Verifications
+![Verifications](http://i.imgur.com/y6GVDYG.png)
 
 ##### ![silver](http://i.imgur.com/gKH6quR.png?1) __Silver Verifications__ [1 needed]
 
@@ -76,9 +74,8 @@ Give an epic little gold star to School Idol Tomodachi community members. Enter 
 Requirements:
  - At least one actual device (Android or iOs) with SIF installed in JP or EN without any active account (only used for verifications, not to play)
 
-![Moderation](http://i.imgur.com/WiZEtpY.png)
-
 ## Moderation
+![Moderation](http://i.imgur.com/WiZEtpY.png)
 
 ##### __Active Moderator__ [5 needed]
 
@@ -97,9 +94,8 @@ Requirements:
 - An active account in the game to check ranks and event participations
 - An account on Disqus
 
-![More](http://i.imgur.com/CCS8Gyp.png)
-
 ## More
+![More](http://i.imgur.com/CCS8Gyp.png)
 
 ##### __Database Maintainer__ [2 needed]
 
