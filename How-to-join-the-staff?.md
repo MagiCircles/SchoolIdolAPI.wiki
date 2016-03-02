@@ -8,12 +8,13 @@ Open Staff Positions
 - Previous experience as an admin, moderator or middleman in the LLSIF community or similar
 - A good knowledge of LLSIF and the collections of cards
 - A bit of time to spend being a staff every week
-- A Twitter that accepts direct messages, a Facebook messenger or an email address that you read on a daily basis
+- A Twitter that accepts direct messages, a Facebook messenger or an email address that **you read on a daily basis**
+- A serious sense of responsibility: never leave for weeks without telling us
 - A profile on School Idol Tomodachi
 - Good English writing skills (mostly informal/friendly, but spell/grammar checked)
 - Positivity, optimism: the community is full of love and joy and we want to keep it that way, so that's a big part of the staff's jobs!
 
-## Community
+## Community Managers
 
 ##### __Twitter Community manager__ [2 needed]
 
@@ -52,6 +53,7 @@ Requirements:
 Allow our high ranked players to set their rank above 200 and join the leaderboard without getting a visible sign of verification. Enter their friend ID in your own game account to check if the account exists and the rank is correct.
 
 Requirements:
+ - Must also take care of either Silver verifications or Gold verifications
  - An active account on SIF in your device to be able to enter friend IDs in game
 
 ##### ![gold](http://i.imgur.com/sc7Zh5i.png?1) __Gold Verifications__ [1 needed]
@@ -72,7 +74,7 @@ Requirements:
 Requirements:
 - Lots of time and patience
 
-##### __Passive Moderator__ [1 needed]
+##### __Decisive Moderator__ [1 needed]
 
 Go through the list of things reported by community members or Active Moderators, contact members for proof when necessary and accept or reject reports. Read moderated comments and delete spam or negative comments.
 
@@ -87,6 +89,22 @@ F.A.Q
 
 Yes, that's actually what most staff do!
 
+###### Is this a paid job?
+
+It's a community/fan based website, made by fans for fans, so there's no money involved for any member of the staff.
+
+_Also, we're broke and [can't even pay for our servers](http://schoolido.lu/about/#donate), and though donations help, they don't cover the full expenses :(_
+
 Apply
 ===
 
+Send us an [email](mailto:contact@schoolido.lu), a [DM on Twitter](http://twitter.com/schoolidolu) or a [private message on Facebook](http://facebook.com/db0company/) with the following info:
+
+```
+Username on School Idol Tomodachi: 
+Timezone: 
+How active can you be as a staff?: 
+References: 
+```
+
+**References** is the most important part of your application, so make sure you right lots about you. What are your previous/current experiences as an admin, moderator or middleman in the LLSIF community or similar? Provide links supporting your experiences. Anything else that proves you are trustworthy should be here as well.
