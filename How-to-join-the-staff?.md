@@ -22,6 +22,7 @@ Keep yourself updated with the latest LLSIF news and post tweets on our Twitter 
 
 Requirements:
 - Be a very active Twitter user with strong knowledge of communication on Twitter
+- Graphic design skills appreciated (see [Graphic Designer](#graphic-designer-1-needed))
 
 ##### __Tumblr Community manager__ [1 needed]
 
@@ -33,11 +34,19 @@ Requirements:
 
 ##### __External Community manager__ [1 needed]
 
-- Post news about School Idol Tomodachi on various other communities ([[see Community manager detailed roles|Community Manager]]):
+- Post news about School Idol Tomodachi on various other communities ([[see Community manager detailed roles|Community Manager]]). Shouldn't be more than 1-2 per week!
+
  - [LLSIF subreddit](http://reddit.com/r/SchoolIdolFestival/)
  - [Facebook group](https://www.facebook.com/groups/293090280852174/)
+ - [Otonokizaka Forum](http://otonokizaka.org/)
 
-Shouldn't be more than 1-2 per week!
+##### __Graphic Designer__ [1 needed]
+
+Design banners and various images asked by the Community Managers above.
+
+Requirements:
+- Graphic design software (Photoshop, Gimp, Paint.NET, Pixlr or you name it)
+- Work fast (some things need to be announced within the next hour!) - but don't worry, we'll do our best to ask you most images in advance
 
 ## Verifications
 
@@ -82,6 +91,38 @@ Requirements:
 - An active account in the game to check ranks and event participations
 - An account on Disqus
 
+## More
+
+##### __Database Maintainer__ [2 needed]
+
+Keep cards/songs/events/idols data up to date on various external resources to update the School Idol Tomodachi database.
+
+Requirements:
+- Access to large LLSIF database (whale account or game decrypter)
+- An account on [LL Wikia](love-live.wikia.com/wiki/Main_Page), [LLSIF Wiki](http://decaf.kouhi.me/lovelive/index.php?title=Main_Page), [Japanese Wiki](http://www59.atwiki.jp/lovelive-sif/contributor) (optional), [Google Drive](https://www.google.com/drive/)
+
+##### __Translator__ [∞ needed]
+
+Translate the website and the mobile app in other languages than English.
+
+Requirements:
+- Native or excellent speaker of another language than English
+- Good writing skills in that language, informal/friendly tone, grammar/spell check
+
+##### __Developer__ [∞ needed]
+
+- Create your own tools/pages
+- And/or fix bugs, implement features asked by the community
+
+Requirements:
+- Know a web or mobile programming language/framework
+- Preferably Python/Django for the backend and JQuery for the front-end, but we accept everything
+
+##### __Community Artist__ [∞ needed]
+
+- Draw chibi characters for the idols [example](schoolido.lu/idols/)
+- And/or draw comics, fun story, fun images related to what's happening in LLSIF or School Idol Tomodachi
+
 F.A.Q
 ===
 
@@ -103,6 +144,7 @@ Send us an [email](mailto:contact@schoolido.lu), a [DM on Twitter](http://twitte
 ```
 Username on School Idol Tomodachi: 
 Timezone: 
+Roles wanted: 
 How active can you be as a staff?: 
 References: 
 ```
