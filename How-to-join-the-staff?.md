@@ -17,50 +17,22 @@ Open Staff Positions
 
 ##### __Twitter Community manager__ [2 needed]
 
-Our Twitter account: [@schoolidolu](http://twitter.com/schoolidolu)
-
-- Post 1-3 tweets every day:
- - news about the game (JP or EN) [example](https://twitter.com/schoolidolu/status/654643521819832320) [example](https://twitter.com/schoolidolu/status/649113416854999040)
- - new playable songs in game (new release or Expert available) [example](https://twitter.com/schoolidolu/status/695560255296638976)
- - Clean UR pairs [example](https://twitter.com/schoolidolu/status/682162334824034309)
- - LL community news [example](https://twitter.com/schoolidolu/status/697525021988810752)
- - reminders at the middle and before the end of events [example](https://twitter.com/schoolidolu/status/698986198660993024)
- - reminders throughout and before the end of the School Idol Tomodachi Special Contest [example](https://twitter.com/schoolidolu/status/698250379969093632)
- - reminders to enter event participations at the end of events [example](https://twitter.com/schoolidolu/status/667926114514268160)
- - release of singles, special IRL events, birthdays of seiyuus [example](https://twitter.com/ll_wikia/status/635828924556054532)
- - tips to improve your experience with School Idol Tomodachi [example](https://twitter.com/schoolidolu/status/690545114528235520)
- - tips on how to play LLSIF
- - links to interesting activities [example](https://twitter.com/schoolidolu/status/696279409112829952)
- - results of the special contests [example](https://twitter.com/schoolidolu/status/676098626767208449)
-
-- Retweet sometimes:
- - Remarkable community members [example](https://twitter.com/YoannGoW/status/680527774193467392)
- - Our friends: [LL English](https://twitter.com/LLSIF_english), [Kach Again](https://twitter.com/kachagain), [LL Wikia](https://twitter.com/ll_wikia), [LLUpdates](https://twitter.com/LLUpdates), [ErynCerise](https://twitter.com/eryncerise)
-
-- Read the [LLSIF subreddit](http://reddit.com/r/SchoolIdolFestival/), [Facebook group](https://www.facebook.com/groups/293090280852174/), [Tumblr LLSIF hashtag](https://www.tumblr.com/search/LLSIF), in game news and [School Idol Tomodachi activities](http://schoolido.lu/) every single day to never miss anything
-
-- Follow a bunch of official accounts on Twitter: [Bushiroad](https://twitter.com/bushiroad), [Bushiroad Global](https://twitter.com/BushiroadGlobal), [Klab games](https://twitter.com/klabgames), [LoveLive Staff](https://twitter.com/LoveLive_staff), [LoveLive SIF](https://twitter.com/lovelive_SIF)
-
-- Stalk the #LLSIF and #LoveLive hashtags, and "School Idol Tomodachi" "schoolidolu" and "school idol tomo" keywords in Tweetdeck
- - Reply to all questions related to School Idol Tomodachi (addressed to @schoolidolu **or not**)
- - Reply to questions related to LLSIF (only when addressed to @schoolidolu directly)
- - Reply, comment, say something nice to random people who talk about School Idol Tomodachi
+Keep yourself updated with the latest LLSIF news and post tweets on our Twitter account: [@schoolidolu](http://twitter.com/schoolidolu). Read the full role description [[here|Community Manager]].
 
 Requirements:
-- Be an active Twitter user
+- Be a very active Twitter user with strong knowledge of communication on Twitter
 
 ##### __Tumblr Community manager__ [1 needed]
 
-Our Tumblr blog: [sukutomo](http://sukutomo.tumblr.com/)
-
-See details of the role for Twitter community managers and replace "tweet" by "post on Tumblr" and "retweet" by "repost" :)
+Keep yourself updated with the latest LLSIF news and post on our Tumblr: [sukutomo](http://sukutomo.tumblr.com/). Read the full role description [[here|Community Manager]].
 
 Requirements:
-- Be an active Tumblr user
+- Be an active Tumblr user with strong knowledge of communication on Tumblr
+- Strong knowledge of the Tumblr community (kind of people, latest trends)
 
 ##### __External Community manager__ [1 needed]
 
-- Post news about School Idol Tomodachi on various other communities ([see news content example above](#twitter-community-manager-2-needed)):
+- Post news about School Idol Tomodachi on various other communities ([[see Community manager detailed roles|Community Manager]]):
  - [LLSIF subreddit](http://reddit.com/r/SchoolIdolFestival/)
  - [Facebook group](https://www.facebook.com/groups/293090280852174/)
 
