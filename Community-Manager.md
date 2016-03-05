@@ -38,3 +38,56 @@ Twitter
 - Always post happy, optimistic messages. Nothing negative or agressive. Avoid sarcasm at all cost since most of our users are not native speakers.
 - When something is only valid for a certain version of the game, start your tweet with either the US flag (EN version) or Japanese flag (JP version)
 - Try to post tweets with images most of the time (less than 1/10 tweet should be without images, not including replies)
+
+Tumblr
+==
+
+![Tumblr](http://i.imgur.com/DVqXPFA.png)
+
+_Examples are on Twitter because the Tumblr is fairly new_
+
+- Post 1-3 tumblr posts every day:
+ - news about the game (JP or EN) [example](https://twitter.com/schoolidolu/status/654643521819832320) [example](https://twitter.com/schoolidolu/status/649113416854999040)
+ - new playable songs in game (new release or Expert available) [example](https://twitter.com/schoolidolu/status/695560255296638976)
+ - Clean UR pairs [example](https://twitter.com/schoolidolu/status/682162334824034309)
+ - LL community news [example](https://twitter.com/schoolidolu/status/697525021988810752)
+ - reminders at the middle and before the end of events [example](https://twitter.com/schoolidolu/status/698986198660993024)
+ - reminders throughout and before the end of the School Idol Tomodachi Special Contest [example](https://twitter.com/schoolidolu/status/698250379969093632)
+ - reminders to enter event participations at the end of events [example](https://twitter.com/schoolidolu/status/667926114514268160)
+ - release of singles, special IRL events, birthdays of seiyuus [example](https://twitter.com/ll_wikia/status/635828924556054532)
+ - tips to improve your experience with School Idol Tomodachi [example](https://twitter.com/schoolidolu/status/690545114528235520)
+ - tips on how to play LLSIF
+ - links to interesting activities [example](https://twitter.com/schoolidolu/status/696279409112829952)
+ - results of the special contests [example](https://twitter.com/schoolidolu/status/676098626767208449)
+
+- Repost sometimes:
+ - Remarkable community members [example](https://twitter.com/YoannGoW/status/680527774193467392)
+ - http://loveliive.tumblr.com/
+ - http://lovelivecommunity.tumblr.com/
+
+- Tumblr to follow
+ - http://lovelive-headcanons.tumblr.com/
+ - http://ask-school-idols.tumblr.com/
+ - http://lovelive-cards.tumblr.com/
+ - http://faitodayozine.tumblr.com/
+ - http://nice-lovelive-art.tumblr.com/
+
+- Read the [LLSIF subreddit](http://reddit.com/r/SchoolIdolFestival/), [Facebook group](https://www.facebook.com/groups/293090280852174/), [Tumblr LLSIF hashtag](https://www.tumblr.com/search/LLSIF), in game news and [School Idol Tomodachi activities](http://schoolido.lu/) every single day to never miss anything
+
+- On Twitter, follow a bunch of official accounts (that's where they publish most news): [Bushiroad](https://twitter.com/bushiroad), [Bushiroad Global](https://twitter.com/BushiroadGlobal), [Klab games](https://twitter.com/klabgames), [LoveLive Staff](https://twitter.com/LoveLive_staff), [LoveLive SIF](https://twitter.com/lovelive_SIF)
+
+- Stalk the #LLSIF, #School Idol Tomodachi and #LoveLive hashtags, and terms "School Idol Tomodachi" and "schoolidolu" keywords in Tumblr
+ - https://www.tumblr.com/tagged/school-idol-tomodachi
+ - Reply to all questions related to School Idol Tomodachi (addressed to our tumblr **or not**)
+ - Reply to questions related to LLSIF (only when addressed to our tumblr directly)
+ - Like or reply to say something nice to random people who talk about School Idol Tomodachi
+ - Do not ignore messages not in English, just use Google Translate and reply in English (or their language if you know it)
+
+#### Communication style
+
+- Grammar check and spell-check every single thing you post
+- Make sure you include the hashtags `School Idol Tomodachi, `sukutomo`, `School Idol Contest`, `School Idol Festival`, `LLSIF`, `LoveLive`, `スクフェス` and the name of the girls when appropriate
+- Link to our website whenever you can
+- Always post happy, optimistic messages. Nothing negative or agressive. Avoid sarcasm at all cost since most of our users are not native speakers.
+- When something is only valid for a certain version of the game, start your post with either "Japanese version:" or "English version:"
+- Try to post images posts most of the time (less than 3/10 posts should be without images, including replies)
