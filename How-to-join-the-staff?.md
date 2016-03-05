@@ -41,13 +41,20 @@ Requirements:
  - [Facebook group](https://www.facebook.com/groups/293090280852174/)
  - [Otonokizaka Forum](http://otonokizaka.org/)
 
-##### __Graphic Designer__ [1 needed]
+##### __Graphic Designer__ [3 needed]
 
 Design banners and various images asked by the Community Managers above.
 
 Requirements:
 - Graphic design software (Photoshop, Gimp, Paint.NET, Pixlr or you name it)
 - Work fast (some things need to be announced within the next hour!) - but don't worry, we'll do our best to ask you most images in advance
+
+##### __Japanese speaker__ [3 needed]
+
+Language barrier leads the site to lots of lost opportunities, so we need you to interact with the Japanese members of the community and help the site grow in Japan by translating our community posts, contest names/banners, and contact Japanese communities to start partnerships and help fulfill their needs as well.
+
+Requirements:
+- Speak and write in Japanese at a friendly yet grown-up level
 
 ## Verifications
 ![Verifications](http://i.imgur.com/y6GVDYG.png)
