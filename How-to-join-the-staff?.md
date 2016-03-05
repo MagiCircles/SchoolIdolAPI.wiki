@@ -19,7 +19,7 @@ Open Staff Positions
 
 ##### __Twitter Community manager__ [2 needed]
 
-Keep yourself updated with the latest LLSIF news and post tweets on our Twitter account: [@schoolidolu](http://twitter.com/schoolidolu). Read the full role description [[here|Community Manager]].
+Keep yourself updated with the latest LLSIF news and post tweets on our Twitter account: [@schoolidolu](http://twitter.com/schoolidolu). Read the full role description [here](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/Community-Manager#twitter).
 
 Requirements:
 - Be a very active Twitter user with strong knowledge of communication on Twitter
@@ -27,7 +27,7 @@ Requirements:
 
 ##### __Tumblr Community manager__ [1 needed]
 
-Keep yourself updated with the latest LLSIF news and post on our Tumblr: [sukutomo](http://sukutomo.tumblr.com/). Read the full role description [[here|Community Manager]].
+Keep yourself updated with the latest LLSIF news and post on our Tumblr: [sukutomo](http://sukutomo.tumblr.com/). Read the full role description [here](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/Community-Manager#tumblr).
 
 Requirements:
 - Be an active Tumblr user with strong knowledge of communication on Tumblr
