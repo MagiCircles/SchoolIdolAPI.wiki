@@ -59,14 +59,14 @@ Requirements:
 ## Verifications
 ![Verifications](http://i.imgur.com/y6GVDYG.png)
 
-##### ![silver](http://i.imgur.com/gKH6quR.png?1) __Silver Verifications__ [1 needed]
+##### ![silver](http://i.imgur.com/gKH6quR.png?1) __Silver Verifications__ [0 needed]
 
 Give a cute little silver star to School Idol Tomodachi community members. Compare in-game screenshots with a School Idol Tomodachi account and add/remove cards if necessary.
 
 Requirements:
 - A large screen (> 1200px)
 
-##### __Bronze Verifications__ [1 needed]
+##### __Bronze Verifications__ [0 needed]
 
 Allow our high ranked players to set their rank above 200 and join the leaderboard without getting a visible sign of verification. Enter their friend ID in your own game account to check if the account exists and the rank is correct.
 
@@ -74,7 +74,7 @@ Requirements:
  - Must also take care of either Silver verifications or Gold verifications
  - An active account on SIF in your device to be able to enter friend IDs in game
 
-##### ![gold](http://i.imgur.com/sc7Zh5i.png?1) __Gold Verifications__ [1 needed]
+##### ![gold](http://i.imgur.com/sc7Zh5i.png?1) __Gold Verifications__ [0 needed]
 
 Give an epic little gold star to School Idol Tomodachi community members. Enter their transfer code to check their rank, friend ID and cards, add/remove cards (in School Idol Tomodachi) if necessary, generate and send them a new transfer code.
 
