@@ -17,7 +17,7 @@ Open Staff Positions
 ## Community Managers
 ![Community Managers](http://i.imgur.com/bLePvzY.png)
 
-##### __Twitter Community manager__ [2 needed]
+##### __Twitter Community manager__ [1 needed]
 
 Keep yourself updated with the latest LLSIF news and post tweets on our Twitter account: [@schoolidolu](http://twitter.com/schoolidolu). Read the full role description [here](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/Community-Manager#twitter).
 
