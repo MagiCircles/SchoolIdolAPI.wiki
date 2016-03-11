@@ -37,7 +37,8 @@ Requirements:
 
 - Can be a graphic editing or a fan-art drawing
 - Minimum width 900px, minimum height 600px
-- The contest question must be vertically in the middle of the picture (only that part is visible on the homepage). It must be the exact same question (copy-paste it, don't re-write it)
+- The contest question must be vertically exactly in the middle of the picture (only that part is visible on the homepage). It must be the exact same question (copy-paste it, don't re-write it)
+- If the question doesn't look very nice in the middle of the image, you can submit two banners: one for the homepage (LLSIF event banners format is perfect [example](http://i.schoolido.lu/events/Screenshot_20160304-123304.png)) and one for the rest
 - "School Idol Tomodachi Special Contest" must also be written somewhere
 - Don't use fan-arts you don't own! Use official artworks or your own
 - You may write your name on the banner if you want to, as long as it doesn't take more than 5% of the banner
