@@ -23,7 +23,7 @@ Requirements:
 
 How?
 
-- Once you're done drawing the chibi character, DM us the picture on [Twitter](http://twitter.com/schoolidolu/), PM me the picture on [Facebook](http://facebook.com/db0company/) or send me an [email](mailto:deby@schoolido.lu) with the picture.
+- Once you're done drawing the chibi character, DM us the picture on [Twitter](http://twitter.com/schoolidolu/), PM me the picture on [Facebook](http://facebook.com/db0company/), PM me the hosted picture on [Reddit](https://www.reddit.com/user/db0company) or send me an [email](mailto:deby@schoolido.lu) with the picture.
 - You can send multiple drawings if you want, there's no limit.
 
 Submit a Special Contest banner
@@ -44,7 +44,7 @@ Requirements:
 
 How?
 
-- DM us on [Twitter](http://twitter.com/schoolidolu/), PM me on [Facebook](http://facebook.com/db0company/) or send me an [email](mailto:deby@schoolido.lu).
+- DM us on [Twitter](http://twitter.com/schoolidolu/), PM me on [Facebook](http://facebook.com/db0company/), PM me on [Reddit](https://www.reddit.com/user/db0company) or send me an [email](mailto:deby@schoolido.lu).
 - I'll ask you a few questions to see if I can find an upcoming Special Contest you might be interested in, and you tell me if you want to make the banner.
 - You have until one day before the event starts to send me the banner.
 - You can do multiple banners if you want, there's no limit.
