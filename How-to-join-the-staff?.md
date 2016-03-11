@@ -134,6 +134,10 @@ Requirements:
 - Draw chibi characters for the idols [example](schoolido.lu/idols/)
 - And/or draw comics, fun story, fun images related to what's happening in LLSIF or School Idol Tomodachi
 
+_Note: You don't have to submit the form below if you want to join the Community Artists.__
+
+[[Read all the details to submit your artworks|Graphic Designers & Community Artists]]
+
 F.A.Q
 ===
 
