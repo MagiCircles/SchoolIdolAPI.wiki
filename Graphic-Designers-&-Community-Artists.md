@@ -49,3 +49,7 @@ How?
 - I'll ask you a few questions to see if I can find an upcoming Special Contest you might be interested in, and you tell me if you want to make the banner.
 - You have until one day before the event starts to send me the banner.
 - You can do multiple banners if you want, there's no limit.
+
+***
+
+If you're interested in making lots of artworks for us, you can also join the staff team. [Learn more](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/How-to-join-the-staff%3F#graphic-designer-3-needed).
