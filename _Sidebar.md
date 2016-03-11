@@ -39,7 +39,9 @@
 ## Help us!
 
 - Do you speak another language? [[Translate the website]]
-- Help us find the videos of side stories in JP: [Edit the Google Spreadsheet](https://docs.google.com/spreadsheets/d/1AlLTBEuxEBXSVcxE6PpyE8ZcjWfvAQQCsgnKQyFQlPY/edit#gid=0)
+- Are you a graphic designer or an artist? [[Submit your artwork|Graphic Designers & Community Artists]]
+- Extra time to spare? [[Join the staff team!|How to join the staff?]] _(Community Managers, Moderators, Verifications, Japanese speakers, Database maintainers, and more)_
+- Want to help us pay for the servers that host the site? [Donate](http://schoolido.lu/about/#donate)
 
 ## Developers
 
