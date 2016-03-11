@@ -1,3 +1,5 @@
+![Artists wanted](http://i.imgur.com/CvfKr1y.png)
+
 Anyone can submit an artwork anytime, all levels accepted.
 
 Submit a chibi character
