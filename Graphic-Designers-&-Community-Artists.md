@@ -41,6 +41,7 @@ Requirements:
 - "School Idol Tomodachi Special Contest" must also be written somewhere
 - Don't use fan-arts you don't own! Use official artworks or your own
 - You may write your name on the banner if you want to, as long as it doesn't take more than 5% of the banner
+- Need inspiration? [Check out the previous banners](http://schoolido.lu/contest/results/)
 
 How?
 
