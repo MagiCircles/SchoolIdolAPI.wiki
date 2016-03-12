@@ -46,4 +46,4 @@ __Boolean values__ in JSON are represented using `true` and `false`, but boolean
 
 Paginated objects give you the total number of elements. If you want to know the total number of pages, you can just divide it by the page size, which is 10 by default and can be specified with the `page_size` parameter.
 
-When you use the `ordering` parameter, you can specify multiple ordering fields using commas: `?ordering=rarity,attribute`, and you can reverse the order using `-`: `?ordering=-rarity`.
+When you use the `ordering` parameter, you can specify multiple ordering fields using commas: `?ordering=rarity,attribute`, and you can reverse the order using `-`: `?ordering=-rarity`. Some endpoints also allow you to randomize the results with `?ordering=random`.
