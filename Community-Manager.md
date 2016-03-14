@@ -8,7 +8,7 @@ Twitter
  - LL community news [example](https://twitter.com/schoolidolu/status/697525021988810752)
  - reminders at the middle and before the end of events [example](https://twitter.com/schoolidolu/status/698986198660993024)
  - reminders throughout and before the end of the School Idol Tomodachi Special Contest [example](https://twitter.com/schoolidolu/status/698250379969093632)
- - reminders to enter event participations at the end of events [example](https://twitter.com/schoolidolu/status/667926114514268160)
+ - reminders to enter event participations at the end of events [example](https://twitter.com/schoolidolu/status/647808471304417281)
  - release of singles, special IRL events, birthdays of seiyuus [example](https://twitter.com/ll_wikia/status/635828924556054532)
  - tips to improve your experience with School Idol Tomodachi [example](https://twitter.com/schoolidolu/status/690545114528235520)
  - tips on how to play LLSIF
