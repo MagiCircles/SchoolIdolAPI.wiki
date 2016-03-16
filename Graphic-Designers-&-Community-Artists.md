@@ -44,6 +44,7 @@ Requirements:
 - Don't use fan-arts you don't own! Use official artworks or your own
 - You may write your name on the banner if you want to, as long as it doesn't take more than 5% of the banner
 - Need inspiration? [Check out the previous banners](http://schoolido.lu/contest/results/)
+- Though we used to do it in the past, don't write the dates on the banner, as they might change and it would be annoying to edit the picture.
 - We give you a deadline to submit the banner, but it's better if you send it as early as possible :)
 
 How?
