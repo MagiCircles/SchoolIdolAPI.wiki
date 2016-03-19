@@ -166,7 +166,7 @@ python manage.py add_permission db0 VERIFICATION_1
 ##### Revoke staff permission of a user
 
 ```shell
-python manage.py add_permission db0 VERIFICATION_1
+python manage.py revoke_permission db0 VERIFICATION_1
 ```
 
 ##### Change a user's password
