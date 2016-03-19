@@ -221,6 +221,7 @@ python manage.py import_jp_events
 python manage.py import_en_events
 ```
 
+- Will set cards as worldwide available if they appear in the list of cards
 - Will import English events with their beginning, end, t1 points + rank, t2 points + rank
 - __Note__: English banners currently can't be imported from any known website and are uploaded manually in production
 - __Note__: English and Japanese events info are stored in the same event object
