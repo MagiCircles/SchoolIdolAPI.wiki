@@ -78,14 +78,32 @@ python manage.py import_songs
 - Will import song images
 - __Local file__: `songs.html`
 
-##### Import not documented
-   
--     import_icons
--     import_transparent
--     import_transparent_images
--     import_video_stories
--     import_wikia
--     importcards_japanese
+##### Import video stories
+
+```shell
+python manage.py import_video_stories
+```
+
+- Will insert the YouTube links for JP/EN videos from [this document](https://docs.google.com/spreadsheets/d/1AlLTBEuxEBXSVcxE6PpyE8ZcjWfvAQQCsgnKQyFQlPY/edit)
+- __Local file__: `videos.csv`
+
+##### Import skills and card images from Wikia
+
+```shell
+python manage.py import_wikia
+```
+
+- Will import the skill details and the card images from [Wikia list of cards](http://love-live.wikia.com/wiki/Love_Live!_School_Idol_Festival_Card_List)
+- __Local file__: `wikia.html`
+
+##### Import Japanese information for cards
+
+```shell
+python manage.py importcards_japanese
+```
+
+- Will import the Japanese translations of the skill name, skill detail and the collection.
+- __Local file__: `jpcards.html`
 
 ### Commands related to the site itself
 
@@ -125,7 +143,7 @@ python manage.py update_cached_objects
 python manage.py generate_settings
 ```
 
-- Total donators, current contest, ages of users, cards statistics
+- Total donators, current contests, ages of users, cards statistics
 
 ###### In production, should be in a crontab together:
 
@@ -139,10 +157,42 @@ python manage.py update_cached_objects && python manage.py generate_settings
 python manage.py getusername deby@schoolido.lu
 ```
 
-##### Commands not documented
+##### Add staff permission to a user
 
--     importcontest
--     importvotes
--     migrate_activities
--     migratelinks
--     verifyuser
+```shell
+python manage.py add_permission db0 VERIFICATION_1
+```
+
+##### Revoke staff permission of a user
+
+```shell
+python manage.py add_permission db0 VERIFICATION_1
+```
+
+##### Change a user's password
+
+```shell
+python manage.py changepassword db0
+```
+
+Will check if a transfer code is stored for that user and will not allow you to change it if there's at least one.
+
+If you still wish to change the password, add a `force` argument after the username. The transfer codes saved will be deleted.
+
+##### Generate release dates
+
+```shell
+python manage.py generate_release_dates
+```
+
+Promo cards don't have a release date in the wiki, so this script fills the missing release date by assuming it's the same than the previous card that has a release date.
+
+##### Use the images of the songs & cards from the production website
+
+If what you plan to do with the website doesn't require working with images, you can tell your instance to use the URLs from the production website. This way, you can have a good looking testing environment without having to download all the images (which takes hours).
+
+To do so, [[create a local settings file|Django Configuration]] and add `IMAGES_HOSTING_PATH = 'http://i.schoolido.lu/'`, then run this script to tell your database that you have the images:
+
+```shell
+python manage.py quickupdate
+```
