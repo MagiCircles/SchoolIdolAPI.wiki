@@ -110,6 +110,6 @@ It shows a higher level of trust. But it's mostly the pretty gold star.
 
 #### How can I make sure I can really trust you?
 
-We already verified [a lot of accounts](http://schoolido.lu/users/?term=&ordering=-accounts_set__verified), and all those happy players got back their accounts very quickly without losing anything.
+We already verified [a lot of accounts](http://schoolido.lu/users/?search=&verified=2&reverse_order=on), and all those happy players got back their accounts very quickly without losing anything.
 
 _If you prefer not to trust us, that's OK. We totally understand. You can go for the Silver Verification! (or no verification at all)_
