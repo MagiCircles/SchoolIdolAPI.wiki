@@ -86,7 +86,7 @@ _Examples are on Twitter because the Tumblr is fairly new_
 #### Communication style
 
 - Grammar check and spell-check every single thing you post
-- Make sure you include the hashtags `School Idol Tomodachi, `sukutomo`, `School Idol Contest`, `School Idol Festival`, `LLSIF`, `LoveLive`, `スクフェス` and the name of the girls when appropriate
+- Make sure you include the hashtags `School Idol Tomodachi`, `sukutomo`, `School Idol Contest`, `School Idol Festival`, `LLSIF`, `LoveLive`, `スクフェス` and the name of the girls when appropriate
 - Link to our website whenever you can
 - Always post happy, optimistic messages. Nothing negative or agressive. Avoid sarcasm at all cost since most of our users are not native speakers.
 - When something is only valid for a certain version of the game, start your post with either "Japanese version:" or "English version:"
