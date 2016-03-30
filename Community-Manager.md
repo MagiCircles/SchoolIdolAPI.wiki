@@ -44,9 +44,7 @@ Tumblr
 
 ![Tumblr](http://i.imgur.com/DVqXPFA.png)
 
-_Examples are on Twitter because the Tumblr is fairly new_
-
-- Post 1-3 tumblr posts every day:
+- Post 1-3 tumblr posts every day, following the Tweets on @schoolidolu:
  - news about the game (JP or EN) [example](https://twitter.com/schoolidolu/status/654643521819832320) [example](https://twitter.com/schoolidolu/status/649113416854999040)
  - new playable songs in game (new release or Expert available) [example](https://twitter.com/schoolidolu/status/695560255296638976)
  - Clean UR pairs [example](https://twitter.com/schoolidolu/status/682162334824034309)
@@ -59,6 +57,8 @@ _Examples are on Twitter because the Tumblr is fairly new_
  - tips on how to play LLSIF
  - links to interesting activities [example](https://twitter.com/schoolidolu/status/696279409112829952)
  - results of the special contests [example](https://twitter.com/schoolidolu/status/676098626767208449)
+
+--> Copy-paste and the tweets + write your own content if you want
 
 - Repost sometimes:
  - Remarkable community members [example](https://twitter.com/YoannGoW/status/680527774193467392)
