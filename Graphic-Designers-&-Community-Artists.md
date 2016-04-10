@@ -1,6 +1,6 @@
 ![Artists wanted](http://i.imgur.com/CvfKr1y.png)
 
-Anyone can submit an artwork anytime, all levels accepted.
+Anyone can submit an artwork anytime, all levels accepted. There's no competition: if you submit something that follows the requirements, it will be used.
 
 Submit a chibi character
 ==
