@@ -6,100 +6,65 @@ _[Full API Documentation](http://schoolido.lu/api/)_
 GET http://schoolido.lu/api/cards/{id}/
 
 {
-   "id":136,
-   "name":"Koizumi Hanayo",
-   "japanese_name":"小泉花陽",
-   "idol":{
-      "name":"Koizumi Hanayo",
-      "japanese_name":"小泉花陽",
-      "main":true,
-      "age":15,
-      "birthday":"01-17",
-      "astrological_sign":"Capricorn",
-      "blood":"B",
-      "height":156,
-      "measurements":"B82 / W60 / H83",
-      "favorite_food":"White rice",
-      "least_favorite_food":"None",
-      "hobbies":null,
-      "attribute":"Pure",
-      "year":"First",
-      "sub_unit":"Printemps",
-      "cv":{
-         "url":"http://myanimelist.net/people/17209/Yurika_Kubo",
-         "twitter":"shi_ka_co",
-         "nickname":"Shikaco",
-         "name":"Kubo Yurika",
-         "instagram":"shi_ka_co"
-      },
-      "summary":"A 15-year-old, first-year high school student. Shes a quiet girl who doesnt stand out much in class and loves white rice. She lacks self-esteem and is quick to give up on almost anything she does. Admiring µs, she joins the group along with Rin, her closest friend and the person shes always together with, and Maki.",
-      "website_url":"http://schoolido.lu/cards/?name=Koizumi%20Hanayo",
-      "wiki_url":"http://decaf.kouhi.me/lovelive/index.php?title=Koizumi%20Hanayo",
-      "wikia_url": "http://love-live.wikia.com/wiki/Koizumi_Hanayo",
-      "official_url":"http://www.lovelive-anime.jp/member/member08.html",
-      "chibi":"http://schoolido.lu/static/idols/chibi/Koizumi_Hanayo.png",
-      "chibi_small":"http://schoolido.lu/static/idols/chibi/small_Koizumi_Hanayo.png"
-   },
-   "japanese_collection":"動物編",
-   "rarity":"SR",
-   "attribute":"Pure",
-   "japanese_attribute":"ピュア",
-   "is_promo":false,
-   "promo_item":null,
-   "release_date":"2013-08-20",
-   "japan_only":false,
-   "event":{
-      "japanese_name":"初めましてのHappy tune",
-      "romaji_name":"Happy tune",
-      "english_name":"My First Happy Tune",
-      "image":"http://i.schoolido.lu/events/初めましてのHappy_tune.jpg",
-      "beginning":"2013-08-20T16:00:00+09:00",
-      "end":"2013-08-31T15:00:00+09:00",
-      "english_beginning":"2014-08-20T11:00:00Z",
-      "english_end":"2014-09-01T10:00:00Z",
-      "japan_current":false,
-      "world_current":false,
-      "cards":[
-         135,
-         136
-      ],
-      "japanese_t1_points":41281,
-      "japanese_t1_rank":1200,
-      "japanese_t2_points":27461,
-      "japanese_t2_rank":6000,
-      "english_t1_points":36150,
-      "english_t1_rank":200,
-      "english_t2_points":26524,
-      "english_t2_rank":1000,
-      "note":"First event with EX/4X event song"
-   },
-   "is_special":false,
-   "hp":3,
-   "minimum_statistics_smile":2850,
-   "minimum_statistics_pure":3450,
-   "minimum_statistics_cool":2660,
-   "non_idolized_maximum_statistics_smile":3680,
-   "non_idolized_maximum_statistics_pure":4280,
-   "non_idolized_maximum_statistics_cool":3490,
-   "idolized_maximum_statistics_smile":3960,
-   "idolized_maximum_statistics_pure":4560,
-   "idolized_maximum_statistics_cool":3770,
-   "skill":"Score Up",
-   "japanese_skill":"不思議なシンパシー",
-   "skill_details":"For every 33 perfects, there is a 36% chance of increasing players score by 625 points. (Level 1)",
-   "japanese_skill_details":"PERFECTを33回達成するごとに36%の確率でスコアが625増える",
-   "center_skill":"Pure Heart",
-   "japanese_center_skill":"ピュアハート",
-   "japanese_center_skill_details":"ピュアPがUPする(+6%)",
-   "card_image":"http://i.schoolido.lu/cards/136Hanayo.png",
-   "card_idolized_image":"http://i.schoolido.lu/cards/136idolizedHanayo.png",
-   "round_card_image":"http://i.schoolido.lu/cards/136round.jpg",
-   "video_story":"http://www.youtube.com/watch?v=lfjXR2rfn-Q",
-   "japanese_video_story":null,
-   "website_url":"http://schoolido.lu/cards/136/",
-   "non_idolized_max_level":60,
-   "idolized_max_level":80,
-   "owned_cards":null
+    "id":136,
+    "idol":{
+        "school":"Otonokizaka Academy",
+        "name":"Koizumi Hanayo",
+        "note":"To get the full idol object, use the parameter \"expand_idol\"",
+        "year":"First",
+        "main_unit":"μ's",
+        "japanese_name":"小泉 花陽",
+        "sub_unit":"Printemps"
+    },
+    "japanese_collection":"動物編",
+    "translated_collection":"Animal",
+    "rarity":"SR",
+    "attribute":"Pure",
+    "japanese_attribute":"ピュア",
+    "is_promo":false,
+    "promo_item":null,
+    "promo_link":null,
+    "release_date":"2013-08-20",
+    "japan_only":false,
+    "event":{
+        "note":"To get the full event object, use the parameter \"expand_event\"",
+        "image":"http://i.schoolido.lu/events/初めましてのHappy_tune.jpg",
+        "japanese_name":"初めましてのHappy tune",
+        "english_name":"My First Happy Tune"
+    },
+    "is_special":false,
+    "hp":3,
+    "minimum_statistics_smile":2850,
+    "minimum_statistics_pure":3450,
+    "minimum_statistics_cool":2660,
+    "non_idolized_maximum_statistics_smile":3680,
+    "non_idolized_maximum_statistics_pure":4280,
+    "non_idolized_maximum_statistics_cool":3490,
+    "idolized_maximum_statistics_smile":3960,
+    "idolized_maximum_statistics_pure":4560,
+    "idolized_maximum_statistics_cool":3770,
+    "skill":"Score Up",
+    "japanese_skill":"不思議なシンパシー",
+    "skill_details":null,
+    "japanese_skill_details":"PERFECTを33回達成するごとに36%の確率でスコアが625増える",
+    "center_skill":"Pure Heart",
+    "center_skill_details":"Pure increases (+6%)",
+    "japanese_center_skill":"Pure Heart",
+    "japanese_center_skill_details":"ピュア increases (+6%)",
+    "card_image":"http://i.schoolido.lu/cards/136Hanayo.png",
+    "card_idolized_image":"http://i.schoolido.lu/cards/136idolizedHanayo.png",
+    "round_card_image":"http://i.schoolido.lu/cards/136RoundHanayo.png",
+    "round_card_idolized_image":"http://i.schoolido.lu/cards/136RoundIdolizedHanayo.png",
+    "video_story":"http://www.youtube.com/watch?v=lfjXR2rfn-Q",
+    "japanese_video_story":null,
+    "website_url":"http://schoolido.lu/cards/136/SR-Koizumi-Hanayo-Animal-event-Pure/",
+    "non_idolized_max_level":60,
+    "idolized_max_level":80,
+    "owned_cards":null,
+    "transparent_image":"http://i.schoolido.lu/cards/transparent/136Transparent.png",
+    "transparent_idolized_image":"http://i.schoolido.lu/cards/transparent/136idolizedTransparent.png",
+    "clean_ur":null,
+    "clean_ur_idolized":null
 }
 ```
 
@@ -137,35 +102,6 @@ GET http://schoolido.lu/api/cards/
 * __Sort__ results by any field using `ordering`:
   * `GET http://schoolido.lu/api/cards/?ordering=name`
 
-* To get __default images__ instead of empty fields, use `imagedefault` with `True` or `False`:
-```json
-GET http://schoolido.lu/api/cards/?ordering=name
-
-...
-	    "card_image": "http://schoolido.lu/static/default-Cool.png",
-	    "card_idolized_image": "http://schoolido.lu/static/default-Cool.png",
-	    "round_card_image": "http://schoolido.lu/static/circle-Cool.png",
-...
-```
-
-* To fill information about the __cards owned by a user__, use `account` (otherwise the field is null):
-```json
-GET http://schoolido.lu/api/cards/?account=1
-
-...
-            owned_cards: [
-                {
-                    "id":294,
-                    "idolized":true,
-                    "stored":"Album",
-                    "expiration":null,
-                    "max_level":false,
-                    "max_bond":true,
-                    "skill":1
-                }
-            ]
-...
-```
 
 #### Enum values
 
