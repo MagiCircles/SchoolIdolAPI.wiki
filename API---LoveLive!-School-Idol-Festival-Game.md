@@ -319,6 +319,49 @@ GET http://schoolido.lu/api/songs/
 * Event is `null` when it's not an event song, and will contain a string if it is. To get the full event object, use `expand_event`:
  * `GET http://schoolido.lu/api/songs/?is_event=True&expand_event`
 
+* If you want to use the `itunes_id` to allow your users to listen to a preview of the song, you can use [the iTunes API]. Here's a simple example using jQuery:
+
+```html
+<audio controls="">
+  <source src="" type="audio/mp4">
+    Your browser does not support the audio element.
+</audio>
+<br>
+<img src="">
+<a href="" target="_blank">
+  <img src="http://i.schoolido.lu/static/get_itunes.svg" alt="Get it on iTunes">
+</a>
+```
+
+```javascript
+var itunes_id = 395194013;
+$.ajax({
+    "url": 'https://itunes.apple.com/lookup',
+    "dataType": "jsonp",
+    "data": {
+        "id": itunes_id,
+       	"country": "JP",
+    },
+    "error": function (jqXHR, textStatus, message) {
+        alert('Oops!');
+    },
+    "success": function (data, textStatus, jqXHR) {
+        if (data['results'].length == 0) {
+            alert('Oops!');
+        } else {
+            song = data['results'][0];
+            $('img').first().prop('src', song['artworkUrl60']);
+            $('a').prop('href', song['trackViewUrl'] + '&at=1001l8e6');
+            $('audio source').prop('src', song['previewUrl'])
+            $('audio')[0].load();
+            $('audio')[0].play();
+        }
+    }
+});
+```
+
+[Try it on JSFiddle](https://jsfiddle.net/vuw1z7o8/)
+
 #### Get a song by name
 
 `GET http://schoolido.lu/api/songs/乙女式れんあい塾/`
