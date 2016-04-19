@@ -6,67 +6,12 @@ _[Full API Documentation](http://schoolido.lu/api/)_
 GET http://schoolido.lu/api/users/{username}/
 
 {  
-   "username":"db0",
-   "date_joined":"2015-02-05T05:16:54.953324Z",
-   "accounts":[  
-      {  
-         "id":1,
-         "owner":"db0",
-         "nickname":"デビ",
-         "friend_id":737445774,
-         "language":"JP",
-         "os":"Android",
-         "center":{  
-            "id":206,
-            "card":449,
-            "idolized":true,
-            "max_level":true,
-            "max_bond":true,
-            "skill":1
-         },
-         "rank":132
-      },
-      {  
-         "id":2,
-         "owner":"db0",
-         "nickname":"db0",
-         "friend_id":571873126,
-         "language":"EN",
-         "os":"Android",
-         "center":{  
-            "id":85,
-            "card":136,
-            "idolized":true,
-            "max_level":true,
-            "max_bond":true,
-            "skill":1
-         },
-         "rank":115
-      }
-   ],
-   "preferences":{  
-      "color":"Pure",
-      "description":"Hi there!",
-      "best_girl":"Koizumi Hanayo",
-      "location":"San Francisco, CA",
-      "latitude":37.7792768,
-      "longitude":-122.4192704,
-      "private":true,
-      "status":"THANKS",
-      "avatar":"http://www.gravatar.com/avatar/8e731f8661ed8a4549e5445ccffe388a?s=200&d=http%3A%2F%2Fschoolido.lu%2Favatar%2Ftwitter%2Fdbschoolidol"
-   },
-   "links":[
-      {  
-         "url":"http://twitter.com/dbschoolidol",
-         "relevance":null,
-         "type":"twitter"
-      },
-      {  
-         "url":"https://www.facebook.com/db0company",
-         "relevance":null,
-         "type":"facebook"
-      }
-   ]
+    "username":"db0",
+    "date_joined":"2015-02-05T05:16:54Z",
+    "accounts":null,
+    "preferences":null,
+    "links":null,
+    "website_url":"http://schoolido.lu/user/db0/"
 }
 ```
 
@@ -105,6 +50,45 @@ GET http://schoolido.lu/api/users/
 * __Sort__ results by `username` or `date_joined` using `ordering`:
   * `GET http://schoolido.lu/api/users/?ordering=-date_joined`
 
+* To get the accounts (slower), use the parameter `expand_accounts`:
+  * `GET http://schoolido.lu/api/users/?expand_accounts` ([see account object in account endpoint](#get-an-account-by-id))
+
+* To get the preferences (slower), use the parameter `expand_preferences`:
+  * `GET http://schoolido.lu/api/users/?expand_preferences`
+
+```json
+    ...
+    "preferences":{  
+        "color":"Pure",
+        "description":"Hi there! Check out [my personal website](http://db0.company/)~",
+        "best_girl":"Koizumi Hanayo",
+        "location":"San Francisco, CA",
+        "latitude":37.7792768,
+        "longitude":-122.4192704,
+        "private":false,
+        "status":null,
+        "avatar":"http://www.gravatar.com/avatar/8e731f8661ed8a4549e5445ccffe388a?s=200&d=http%3A%2F%2Fschoolido.lu%2Favatar%2Ftwitter%2Fdbschoolidol"
+    },
+   ...
+```
+
+* To get the links (slower), use the parameter `expand_links`:
+  * `GET http://schoolido.lu/api/users/?expand_links`
+
+```json
+    ...
+    "links":[
+        {  
+            "type":"twitter",
+            "value":"dbschoolidol",
+            "relevance":null,
+            "url":"http://twitter.com/dbschoolidol"
+        },
+        ...
+    ],
+    ...
+```
+
 #### Enum values
 
 * **preferences__status**: THANKS, SUPPORTER, LOVER, AMBASSADOR, PRODUCER, DEVOTEE
@@ -118,21 +102,31 @@ GET http://schoolido.lu/api/users/
 GET http://schoolido.lu/api/accounts/1/
 
 {  
-   "id":1,
-   "owner":"db0",
-   "nickname":"デビ",
-   "friend_id":737445774,
-   "language":"JP",
-   "os":"Android",
-   "center":{  
-      "id":206,
-      "card":449,
-      "idolized":true,
-      "max_level":true,
-      "max_bond":true,
-      "skill":1
-   },
-   "rank":132
+    "id":1,
+    "owner":"db0",
+    "nickname":"デビ",
+    "friend_id":737445774,
+    "language":"JP",
+    "center":{  
+        "card_text":"#449 Koizumi Hanayo SR",
+        "attribute":"Smile",
+        "id":206,
+        "card":449,
+        "round_image":"http://i.schoolido.lu/cards/449RoundIdolizedHanayo.png"
+    },
+    "starter":{  
+        "card_text":"#35 Koizumi Hanayo R",
+        "attribute":"Smile",
+        "id":35,
+        "round_image":"http://i.schoolido.lu/cards/35RoundHanayo.png"
+    },
+    "rank":165,
+    "os":"Android",
+    "device":"Nexus 6P",
+    "play_with":"Thumbs",
+    "accept_friend_requests":false,
+    "verified":2,
+    "website_url":"http://schoolido.lu/user/db0/#1"
 }
 ```
 
@@ -167,7 +161,10 @@ GET http://schoolido.lu/api/accounts/
   * `GET http://schoolido.lu/api/accounts/?is_verified=True&accept_friend_requests=True`
  
 * __Sort__ results by any field using `ordering`:
-  * `GET http://schoolido.lu/api/users/?ordering=-rank`
+  * `GET http://schoolido.lu/api/accounts/?ordering=-rank`
+
+* To get the owners (slower), use the parameter `expand_owner`:
+  * `GET http://schoolido.lu/api/accounts/?expand_owner` ([see user object in user endpoint](#get-a-user-by-username))
 
 #### Enum values
 
