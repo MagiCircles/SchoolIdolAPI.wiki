@@ -319,7 +319,7 @@ GET http://schoolido.lu/api/songs/
 * Event is `null` when it's not an event song, and will contain a string if it is. To get the full event object, use `expand_event`:
  * `GET http://schoolido.lu/api/songs/?is_event=True&expand_event`
 
-* If you want to use the `itunes_id` to allow your users to listen to a preview of the song, you can use [the iTunes API]. Here's a simple example using jQuery:
+* If you want to use the `itunes_id` to allow your users to listen to a preview of the song, you can use [the iTunes API](https://affiliate.itunes.apple.com/resources/documentation/itunes-store-web-service-search-api/). Here's a simple example using jQuery:
 
 ```html
 <audio controls="">
