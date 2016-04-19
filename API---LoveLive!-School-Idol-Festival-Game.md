@@ -158,6 +158,7 @@ GET http://schoolido.lu/api/events/
             "english_t2_rank":1000,
             "note":null
         },
+        ...
     ]
 }
 ```
