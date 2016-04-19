@@ -99,7 +99,7 @@ GET http://schoolido.lu/api/users/
 ### Get an __account__ by id
 
 ```json
-GET http://schoolido.lu/api/accounts/1/
+GET http://schoolido.lu/api/accounts/{id}/
 
 {  
     "id":1,
