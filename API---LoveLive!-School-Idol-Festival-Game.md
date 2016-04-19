@@ -5,12 +5,12 @@ _[Full API Documentation](http://schoolido.lu/api/)_
 ```json
 GET http://schoolido.lu/api/cards/{id}/
 
-{
+{  
     "id":136,
-    "idol":{
+    "idol":{  
         "school":"Otonokizaka Academy",
         "name":"Koizumi Hanayo",
-        "note":"To get the full idol object, use the parameter \"expand_idol\"",
+        "note":null,
         "year":"First",
         "main_unit":"μ's",
         "japanese_name":"小泉 花陽",
@@ -26,8 +26,8 @@ GET http://schoolido.lu/api/cards/{id}/
     "promo_link":null,
     "release_date":"2013-08-20",
     "japan_only":false,
-    "event":{
-        "note":"To get the full event object, use the parameter \"expand_event\"",
+    "event":{  
+        "note":null,
         "image":"http://i.schoolido.lu/events/初めましてのHappy_tune.jpg",
         "japanese_name":"初めましてのHappy tune",
         "english_name":"My First Happy Tune"
@@ -45,12 +45,12 @@ GET http://schoolido.lu/api/cards/{id}/
     "idolized_maximum_statistics_cool":3770,
     "skill":"Score Up",
     "japanese_skill":"不思議なシンパシー",
-    "skill_details":null,
+    "skill_details":"For every 33 perfects, there is a 36% chance of increasing players score by 625 points. (Level 1)",
     "japanese_skill_details":"PERFECTを33回達成するごとに36%の確率でスコアが625増える",
     "center_skill":"Pure Heart",
     "center_skill_details":"Pure increases (+6%)",
     "japanese_center_skill":"Pure Heart",
-    "japanese_center_skill_details":"ピュア increases (+6%)",
+    "japanese_center_skill_details":"ピュアPがUPする(+6%)",
     "card_image":"http://i.schoolido.lu/cards/136Hanayo.png",
     "card_idolized_image":"http://i.schoolido.lu/cards/136idolizedHanayo.png",
     "round_card_image":"http://i.schoolido.lu/cards/136RoundHanayo.png",
@@ -60,7 +60,6 @@ GET http://schoolido.lu/api/cards/{id}/
     "website_url":"http://schoolido.lu/cards/136/SR-Koizumi-Hanayo-Animal-event-Pure/",
     "non_idolized_max_level":60,
     "idolized_max_level":80,
-    "owned_cards":null,
     "transparent_image":"http://i.schoolido.lu/cards/transparent/136Transparent.png",
     "transparent_idolized_image":"http://i.schoolido.lu/cards/transparent/136idolizedTransparent.png",
     "clean_ur":null,
@@ -102,6 +101,9 @@ GET http://schoolido.lu/api/cards/
 * __Sort__ results by any field using `ordering`:
   * `GET http://schoolido.lu/api/cards/?ordering=name`
 
+* If you need the full content of the idol or the full content of the event, you can ask for it with `expand_idol` or `expand_event`:
+ * `GET http://schoolido.lu/api/cards/?expand_idol`
+
 
 #### Enum values
 
@@ -129,12 +131,33 @@ All search, filter and order parameters of the regular card endpoint work here a
 ```json
 GET http://schoolido.lu/api/events/
 
-{
-    "count": 43,
-    "next": "http://schoolido.lu/api/events/?page=2",
-    "previous": null,
-    "results": [
-        {" See events JSON content above, inside the card "}
+{  
+    "count":72,
+    "next":"http://schoolido.lu/api/events/?page=2",
+    "previous":null,
+    "results":[
+        {  
+            "japanese_name":"なりたい私に",
+            "romaji_name":"Naritai Watashi ni",
+            "english_name":"The Best Version of Me",
+            "image":"http://i.schoolido.lu/events/なりたい私に.jpg",
+            "english_image":"http://i.schoolido.lu/events/EN/TheBestVersionOfMe_EventBanner_1.png",
+            "beginning":"2013-06-12T16:00:00+09:00",
+            "end":"2013-06-24T15:00:00+09:00",
+            "english_beginning":"2014-07-04T11:00:00Z",
+            "english_end":"2014-07-15T10:00:00Z",
+            "japan_current":false,
+            "world_current":false,
+            "japanese_t1_points":47472,
+            "japanese_t1_rank":1000,
+            "japanese_t2_points":31330,
+            "japanese_t2_rank":5000,
+            "english_t1_points":35212,
+            "english_t1_rank":200,
+            "english_t2_points":25793,
+            "english_t2_rank":1000,
+            "note":null
+        },
     ]
 }
 ```
@@ -167,12 +190,43 @@ GET http://schoolido.lu/api/events/
 ```json
 GET http://schoolido.lu/api/idols/
 
-{
-    "count": 78,
-    "next": "http://schoolido.lu/api/idols/?page=2",
-    "previous": null,
-    "results": [
-        {" See idols JSON content above, inside the card "}
+{  
+    "count":90,
+    "next":"http://schoolido.lu/api/idols/?page=2",
+    "previous":null,
+    "results":[  
+        {  
+            "name":"Ayase Eli",
+            "japanese_name":"絢瀬 絵里",
+            "main":true,
+            "age":17,
+            "birthday":"10-21",
+            "astrological_sign":"Libra",
+            "blood":"B",
+            "height":162,
+            "measurements":"B88 / W60 / H84",
+            "favorite_food":"Chocolate",
+            "least_favorite_food":"Dried plums, seaweed",
+            "hobbies":"Making Quilts and Accessories",
+            "attribute":"Cool",
+            "year":"Third",
+            "sub_unit":"Bibi",
+            "cv":{  
+                "url":"http://myanimelist.net/people/1592/Yoshino_Nanjo",
+                "twitter":"nanjolno",
+                "nickname":"Nanjolno",
+                "name":"Nanjou Yoshino",
+                "instagram":"nanjolno"
+            },
+            "summary":"A 17-year-old, third-year high school student and the student council president. She is one-quarter Russian. With a sharp mind and superb athletic abilities, she does everything thrown at her flawlessly. Popular throughout the school and having a strong sense of responsibility, she performs her duties as the student council president well.",
+            "website_url":"http://schoolido.lu/idol/Ayase%20Eli/",
+            "wiki_url":"http://decaf.kouhi.me/lovelive/index.php?title=Ayase%20Eli",
+            "wikia_url":"http://love-live.wikia.com/wiki/Ayase_Eli",
+            "official_url":"http://www.lovelive-anime.jp/otonokizaka/member/member02.html",
+            "chibi":"http://schoolido.lu/static/idols/chibi/Ayase_Eli.png",
+            "chibi_small":"http://schoolido.lu/static/idols/chibi/small_Ayase_Eli.png"
+        },
+        ...
     ]
 }
 ```
@@ -260,6 +314,9 @@ GET http://schoolido.lu/api/songs/
 
 * __Sort__ results by any field using `ordering`:
   * `GET http://schoolido.lu/api/songs/?ordering=time`
+
+* Event is `null` when it's not an event song, and will contain a string if it is. To get the full event object, use `expand_event`:
+ * `GET http://schoolido.lu/api/songs/?is_event=True&expand_event`
 
 #### Get a song by name
 
