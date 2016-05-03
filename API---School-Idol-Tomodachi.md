@@ -12,6 +12,7 @@ GET http://schoolido.lu/api/users/{username}/
     "preferences":null,
     "links":null,
     "website_url":"http://schoolido.lu/user/db0/"
+    "is_following": null,
 }
 ```
 
@@ -88,6 +89,16 @@ GET http://schoolido.lu/api/users/
     ],
     ...
 ```
+
+* To know whether or not the authenticated user follows the user, use the parameter `expand_is_following`:
+  * `GET http://schoolido.lu/api/users/?expand_is_following`
+
+```json
+    ...
+    "is_following":true,
+    ...
+```
+
 
 #### Enum values
 
