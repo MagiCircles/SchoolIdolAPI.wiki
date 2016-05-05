@@ -36,6 +36,12 @@ _Note that since we provide this service for free, unfortunately, we cannot 100%
 9. [Get __activities__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#get-activities)
 10. [Get mobile apps information](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#get-mobile-apps-information)
 
+###### School Idol Tomodachi Authenticated methods
+
+1. Authenticate
+2. Get the authenticated user
+3. Add / Edit / Delete your owned cards
+
 ## Technical Notes
 
 It returns __JSON objects__ that you can easily parse and use in your own tools or services, using any programming language or library. It enables CORS, so you can use it in Javascript as well.
