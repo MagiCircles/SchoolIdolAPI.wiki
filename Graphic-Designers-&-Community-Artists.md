@@ -38,7 +38,7 @@ Requirements:
 - Can be a graphic editing or a fan-art drawing
 - Minimum width 900px, minimum height 600px.  But the higher the quality the better!
 - The contest question must be vertically exactly in the middle of the picture (only that part is visible on the homepage). [See this](http://i.imgur.com/Icdi7o5.png)
-- If the question doesn't look very nice in the middle of the image, you can submit two banners: one for the homepage and one for the rest (example: [homepage banner](https://i.imgur.com/sZO3jzI.png) + [banner](https://i.imgur.com/BR3X6Z0.png))
+- If the question doesn't look very nice in the middle of the image, you can submit two banners: one for the homepage and one for the rest (example: [homepage banner](https://i.imgur.com/sZO3jzI.png) ~1700x500 + [banner](https://i.imgur.com/BR3X6Z0.png) ~900x600)
 - It must be the **exact same question** (copy-paste it, don't re-write it)
 - "School Idol Tomodachi Special Contest" must also be written somewhere
 - Don't use fan-arts you don't own! Use official artworks or your own
