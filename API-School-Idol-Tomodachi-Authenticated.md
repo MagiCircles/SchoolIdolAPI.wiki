@@ -1,9 +1,9 @@
 Get your access
 ===
 
-If you wish to go further with the API and modify the data in the database, you will need to be authenticated. We use [OAuth2](http://oauth.net/2/).
+If you wish to go further with the API and modify the data in the database, you will need to allow your user to authenticate.
 
-To authenticate a user, you will need a registered application on our website. Send us an [email](mailto:contact@schoolido.lu), a [DM on Twitter](http://twitter.com/schoolidolu) or a [private message on Facebook](http://facebook.com/db0company/) with the following info:
+To do that, you will need a registered application on our website. Send us an [email](mailto:contact@schoolido.lu), a [DM on Twitter](http://twitter.com/schoolidolu) or a [private message on Facebook](http://facebook.com/db0company/) with the following info:
 
 ```
 Username on School Idol Tomodachi: 
@@ -14,7 +14,7 @@ App description:
 Why do you need authentication?: 
 Redirect URIs: 
 App technologies: 
-Client side / Server side?: 
+Is the authentication client side or server side?: 
 ```
 
 Example:
@@ -34,10 +34,14 @@ _Notes:_
 - _You can provide multiple URIs if needed._
 - _Your app name may contain spaces and special ASCII characters (no emojis or other weird characters)_
 
-We will take the time to talk to you and send you an OAuth client and secret. We can also help you get started and reply to any question you might have.
+We will take the time to talk to you and send you your access information. We will also help you get started and reply to any question you might have. We will also help you optimize your requests to the API to make sure you get what you want the most efficient way.
 
 Authentication
 ===
+
+We use [OAuth2](http://oauth.net/2/).
+
+OAuth2 allows you to GET / POST / PATCH / DELETE data on the behalf of a user using tokens. The scenario to get tokens is not as simple as just a username and password, but it allows us to provide this service without allowing third parties to have access to users' passwords, which would be a big security issue.
 
 - By default, the grant type is going to be an **authorization code**: [Follow the scenario](#authorization-code)
 
