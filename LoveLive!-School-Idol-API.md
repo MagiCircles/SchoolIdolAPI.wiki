@@ -38,9 +38,9 @@ _Note that since we provide this service for free, unfortunately, we cannot 100%
 
 ###### School Idol Tomodachi Authenticated methods
 
-1. Authenticate
-2. Get the authenticated user
-3. Add / Edit / Delete your owned cards
+1. [Get your access and authenticate](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-School-Idol-Tomodachi-Authenticated#get-your-access)
+2. Get the authenticated user _coming soon_
+3. Add / Edit / Delete your owned cards _coming soon_
 
 ## Technical Notes
 
