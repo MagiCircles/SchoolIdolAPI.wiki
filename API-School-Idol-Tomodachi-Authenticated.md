@@ -1,7 +1,7 @@
-If you wish to go further with the API and modify the data in the database, you will need to be authenticated. We use [OAuth2](http://oauth.net/2/).
-
-Authentication
+Get your access
 ===
+
+If you wish to go further with the API and modify the data in the database, you will need to be authenticated. We use [OAuth2](http://oauth.net/2/).
 
 To authenticate a user, you will need a registered application on our website. Send us an [email](mailto:contact@schoolido.lu), a [DM on Twitter](http://twitter.com/schoolidolu) or a [private message on Facebook](http://facebook.com/db0company/) with the following info:
 
@@ -36,7 +36,8 @@ _Notes:_
 
 We will take the time to talk to you and send you an OAuth client and secret. We can also help you get started and reply to any question you might have.
 
-### Available Grant types & Scenari
+Authentication
+===
 
 - By default, the grant type is going to be an **authorization code**: [Follow the scenario](#authorization-code)
 
@@ -112,7 +113,7 @@ Notes
 Methods
 ===
 
-Methods are added when people ask for them, so if there's something that you can do on the site but not with the API, just contact us (see [Authentication](#Authentication)) and we'll add it.
+Methods are added when people ask for them, so if there's something that you can do on the site but not with the API, just contact us (see [Authentication](#get-your-access)) and we'll add it.
 
 `POST /api/ownedcards/` Add a card to your collection
 
