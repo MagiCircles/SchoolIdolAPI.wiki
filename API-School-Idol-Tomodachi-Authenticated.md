@@ -3,11 +3,104 @@ If you wish to go further with the API and modify the data in the database, you 
 Authentication
 ===
 
-[Contact us](http://schoolido.lu/about/) with the details of how you would like to use our API and we will send you a Cliend ID and a Client Secret, which are required to authenticate to the API.
+To authenticate a user, you will need a registered application on our website. Send us an [email](mailto:contact@schoolido.lu), a [DM on Twitter](http://twitter.com/schoolidolu) or a [private message on Facebook](http://facebook.com/db0company/) with the following info:
 
-Grant type is going to be `authorization-code`. Staff members may get a `password` grant type.
+```
+Username on School Idol Tomodachi: 
+Twitter handle: 
+Best way to contact you: 
+Name of your app: 
+App description: 
+Why do you need authentication?: 
+Redirect URIs: 
+App technologies: 
+Client side / Server side?: 
+```
 
-A sample web app will be published soon. Just keep in mind that implementing an OAuth scenario yourself is generally not a good idea, so you should search for nice OAuth client libraries that will do the job for you.
+Example:
+```
+Username on School Idol Tomodachi: db0
+Twitter handle: @dbschoolidol
+Best way to contact you: Twitter DMs
+Name of your app: MySuperApp
+App description: A website that shows one different random card from LLSIF everyday
+Why do you need authentication?: I want to add a button to add the cards to wish list on School Idol Tomodachi
+Redirect URIs: http://mysuperapp.com/oauthredirect/
+App technologies: RoR for backend + Angular JS for frontend
+Client side / Server side?: Everything is going to be done server side in Ruby on Rails
+```
+
+_Notes:_ 
+- _You can provide multiple URIs if needed._
+- _Your app name may contain spaces and special ASCII characters (no emojis or other weird characters)_
+
+We will take the time to talk to you and send you an OAuth client and secret. We can also help you get started and reply to any question you might have.
+
+### Available Grant types & Scenari
+
+- By default, the grant type is going to be an **authorization code**: [Follow the scenario](#authorization-code)
+
+- If your application runs client-side (javascript, native software or mobile apps), the grant type is going to be a **token**: [Follow the scenario](#token)
+
+#### Authorization code
+
+- Link to `https://schoolido.lu/o/authorize/?response_type=code&client_id=YOUR_CLIENT_ID&redirect_uri=YOUR_REDIRECT_URI`
+
+- The user will have to login or create an account (if not logged in), then authorize your application: ![screenshot of the authorization page](http://i.imgur.com/JbYdQbw.png)
+
+- The user will then be redirected to your redirect URI with a GET parameter `code`. Example `http://mysuperapp.com/oauthredirect/?code=1234`
+
+- Perform a `POST` request to `https://schoolido.lu/o/token/` with the following POST data:
+```
+grant_type=authorization_code
+&code=CODE_YOU_JUST_GOT_IN_GET_PARAMETERS
+&redirect_uri=YOUR_REDIRECT_URI
+&client_id=YOUR_CLIENT_ID
+&client_secret=YOUR_CLIENT_SECRET
+```
+
+- The response will be a JSON object that contains the following data:
+```json
+{
+  "access_token": "x1V38GSike9MA3vZSpzCrV63D0fAud",
+  "token_type": "Bearer",
+  "expires_in": 36000,
+  "refresh_token": "yaCa9QgoQOlzN09pRRp2i8S8hTrBBi",
+  "scope": "read write"
+}
+```
+
+- To make authenticated requests to the API, add the following HTTP header: `Authorization: Bearer ACCESS_TOKEN`
+
+#### Token
+
+- Link to `https://schoolido.lu/o/authorize/?response_type=token&client_id=YOUR_CLIENT_ID&redirect_uri=YOUR_REDIRECT_URI`
+
+- The user will have to login or create an account (if not logged in), then authorize your application: ![screenshot of the authorization page](http://i.imgur.com/JbYdQbw.png)
+
+- The user will then be redirected to your redirect URI with a fragment (also known as "named anchor", corresponds to the part of the URL after a "#") that contains the following data:
+```
+access_token=Hg5rpgUumzoWAJhaFUkEtdl4YqgcoQ
+&token_type=Bearer
+&state=
+&expires_in=36000
+&scope=read+write
+```
+
+- To make authenticated requests to the API, add the following HTTP header: `Authorization: Bearer ACCESS_TOKEN`
+
+### Token expiration & refresh token
+
+After the number of seconds in `expires_in` passed, your access token will not be valid anymore. To get a new token without asking the user to accept again, you can use the refresh token.
+
+to do i have no idea how  this works
+
+##### Sample apps
+
+- [Python (simple Django website)](https://github.com/SchoolIdolTomodachi/SchoolIdolAPIOAuthExample/tree/master/Python)
+- [PHP](https://github.com/SchoolIdolTomodachi/SchoolIdolAPIOAuthExample/tree/master/PHP)
+
+Keep in mind that implementing an OAuth scenario yourself is generally not a good idea, so you should search for nice OAuth client libraries that will do the job for you.
 
 Notes
 ===
@@ -15,18 +108,21 @@ Notes
 - Only supports basic key/value data formatting or multi-part when uploading images.
 - To send a boolean, use `True` or `False`.
 - Dates are formatted like this: `YYYY-MM-DDThh:mm[:ss[.uuuuuu]][+HH:MM|-HH:MM|Z]` example: `2015-02-15T08:00`
-- Some fields are required to create, some are not. Some fields are editable, some are not. This document isn't going to exhaustively list these because it would be a pain to maintain, so just test all the fields \o/
 
-Regular user
+Methods
 ===
 
-Methods are added when people ask for them, so if there's something that you can do on the site but not with the API, just [contact us](http://schoolido.lu/about/) and we'll add it.
+Methods are added when people ask for them, so if there's something that you can do on the site but not with the API, just contact us (see [Authentication](#Authentication)) and we'll add it.
 
 `POST /api/ownedcards/` Add a card to your collection
 
+to do documentation
+
 `PATCH/DELETE /api/ownedcards/{id}/` Edit/Remove an existing card from your collection
 
-Staff
+to do documentation
+
+Staff only methods
 ===
 
 ###### Cards
