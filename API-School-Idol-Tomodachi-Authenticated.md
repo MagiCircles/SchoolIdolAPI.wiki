@@ -95,7 +95,7 @@ After the number of seconds in `expires_in` passed, your access token will not b
 
 to do i have no idea how  this works
 
-##### Sample apps
+### Sample apps
 
 - [Python (simple Django website)](https://github.com/SchoolIdolTomodachi/SchoolIdolAPIOAuthExample/tree/master/Python)
 - [PHP](https://github.com/SchoolIdolTomodachi/SchoolIdolAPIOAuthExample/tree/master/PHP)
