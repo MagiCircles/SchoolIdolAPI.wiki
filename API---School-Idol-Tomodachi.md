@@ -221,7 +221,7 @@ GET http://schoolido.lu/api/ownedcards/
 * __Navigate__ through pages using the `page` parameter and the `page_size` parameter:
   * `GET http://schoolido.lu/api/ownedcards/?page=6`
 
-* __Filter__ results using the exact values of `owner_account` (id), `card` (id), , `stored`, `skill`, `card__name`, `card__japanese_collection`, `card__rarity`, `card__attribute`, `card__hp`, `card__skill`, `card__center_skill`:
+* __Filter__ results using the exact values of `owner_account` (id), `card` (id), , `stored`, `skill`, `card__name`, `card__japanese_collection`, `card__rarity`, `card__attribute`, `card__hp`, `card__skill`, `card__center_skill`, `minimum_skill`, `maximum_skill`:
   * `GET http://schoolido.lu/api/ownedcards/?owner_account=1&card__rarity=UR&stored=Deck`
 
 * __Filter__ results with `True` or `False` for `idolized`, `max_level`, `max_bond`, `card__is_event`, `card__japan_only`, `card__is_promo`, `card__is_special`,:
