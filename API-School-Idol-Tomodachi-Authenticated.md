@@ -1,3 +1,5 @@
+_[Full API Documentation](http://schoolido.lu/api/)_
+
 Get your access
 ===
 
