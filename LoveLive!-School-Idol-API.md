@@ -80,3 +80,13 @@ If you want to follow every single thing about the development behind the API an
  - You should do something like: get all the owned cards with the parameter `expand_card`
 
 - If there's anything you're not sure about, or if you just want to know if everything is fine before publishing your code, talk to me! I'll always take the time to help.
+
+## Apps that use this API
+
+| App | Author |
+|-----|--------|
+| [School Idol Tomodachi Team Builder](https://www.reddit.com/r/SchoolIdolFestival/comments/47vdzx/school_idol_tomodachi_team_builder/) | [765PRO](http://schoolido.lu/user/765PRO/) |
+| [Sukutomo Android app](http://schoolido.lu/android/) | [Arukantara](http://schoolido.lu/user/Arukantara/) |
+| [Sukutomo iOs app](https://github.com/SchoolIdolTomodachi/Sukutomo-iOs) _coming soon_ | [db0](http://schoolido.lu/user/db0/) |
+| [SIF Cards Tier List](http://sif.artonico.com/) | [artonico](http://schoolido.lu/user/artonico/) |
+| [LoveLive+ Android app](https://github.com/Kevin170113664/lovelive_rock) | [Kevin170113664](https://twitter.com/Kevin170113664/) |
