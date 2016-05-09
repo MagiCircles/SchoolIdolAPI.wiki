@@ -67,6 +67,8 @@ GET http://schoolido.lu/api/cards/{id}/
 }
 ```
 
+`expand_*` parameters described below will also work here.
+
 ### Get the list of cards
 
 ```json
@@ -365,3 +367,5 @@ $.ajax({
 #### Get a song by name
 
 `GET http://schoolido.lu/api/songs/乙女式れんあい塾/`
+
+`expand_*` parameters described above will also work here.
