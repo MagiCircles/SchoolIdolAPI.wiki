@@ -121,13 +121,54 @@ Methods
 
 Methods are added when people ask for them, so if there's something that you can do on the site but not with the API, just contact us (see [Authentication](#get-your-access)) and we'll add it.
 
-`POST /api/ownedcards/` Add a card to your collection
+### Add a __card in account__
 
-to do documentation
+```json
+POST http://schoolido.lu/api/ownedcards/
+```
 
-`PATCH/DELETE /api/ownedcards/{id}/` Edit/Remove an existing card from your collection
+###### POST parameters
 
-to do documentation
+| Name | Value | Default value |
+|------|-------|---------------|
+| `owner_account` | id of the account | *Required* |
+| `card` | id of the card | *Required* |
+| `stored` | [stored enum](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#enum-values-2) | Deck |
+| `idolized` | bool | False |
+| `max_level` | bool | False |
+| `max_bond` | bool | False | 
+| `skill` | skill level between 1 and 8 | 1 |
+| `expiration` | date time when a card in the present box expires | null |
+
+**Response:** Owned card object. See [Get a card in account](#get-a-card-in-account)
+
+### Edit a __card in account__
+
+```json
+PATCH http://schoolido.lu/api/ownedcards/{owned card id}/
+```
+
+See POST parameters in [Add a card in account](#add-a-card-in-account), except `owner_account` and `card` that are not editable.
+
+**Response:** Owned card object. See [Get a card in account](#get-a-card-in-account)
+
+### Delete a __card in account__
+
+```json
+DELETE http://schoolido.lu/api/ownedcards/{owned card id}/
+```
+
+On success, you'll receive a `204 NO CONTENT` response with an empty body.
+
+#### Note regarding cards in accounts
+
+- A promo card will always be idolized
+- A special card will never be idolized
+- Non idolized cards will never be max bonded or max leveled
+- Cards in album will always have a skill level 1
+
+The owned card objects will always respect these rules. Attempting to change one of these behaviors will not work, but you will not receive an error. Therefore, it's recommended to update your full objects when you receive a response (and not just what you edited) to make sure it really corresponds to what's in database.
+
 
 Staff only methods
 ===
