@@ -148,7 +148,7 @@ POST http://schoolido.lu/api/ownedcards/
 | `skill` | skill level between 1 and 8 | 1 |
 | `expiration` | date time when a card in the present box expires | null |
 
-**Response:** Owned card object. See [Get a card in account](#get-a-card-in-account)
+**Response:** Owned card object. See [Get a card in account](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#get-a-card-in-account)
 
 ### Edit a __card in account__
 
@@ -166,7 +166,7 @@ See POST parameters in [Add a card in account](#add-a-card-in-account), except `
 DELETE http://schoolido.lu/api/ownedcards/{owned card id}/
 ```
 
-On success, you'll receive a `204 NO CONTENT` response with an empty body.
+**Response:** `204 NO CONTENT` with an empty body.
 
 #### Note regarding cards in accounts
 
@@ -176,7 +176,6 @@ On success, you'll receive a `204 NO CONTENT` response with an empty body.
 - Cards in album will always have a skill level 1
 
 The owned card objects will always respect these rules. Attempting to change one of these behaviors will not work, but you will not receive an error. Therefore, it's recommended to update your full objects when you receive a response (and not just what you edited) to make sure it really corresponds to what's in database.
-
 
 Staff only methods
 ===
