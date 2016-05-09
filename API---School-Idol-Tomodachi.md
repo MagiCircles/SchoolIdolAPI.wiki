@@ -233,6 +233,10 @@ GET http://schoolido.lu/api/ownedcards/
 * If you need the full content of the card or the full content of the owner_account, you can ask for it with `expand_card` or `expand_owner`:
   * `GET http://schoolido.lu/api/ownedcards/?expand_owner&expand_card`
 
+#### Enum values
+
+* **stored**: Deck, Album, Box, Favorite
+
 ### Get the list of __event participations__
 ### Get an __event participation__
 ### Get __activities__
