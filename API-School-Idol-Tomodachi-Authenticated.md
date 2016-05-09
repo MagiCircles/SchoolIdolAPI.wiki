@@ -121,6 +121,14 @@ Methods
 
 Methods are added when people ask for them, so if there's something that you can do on the site but not with the API, just contact us (see [Authentication](#get-your-access)) and we'll add it.
 
+### Get the authenticated user
+
+```json
+GET http://schoolido.lu/api/users/me/
+```
+
+Parameters and response similar to [Get a user by username](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#get-a-user-by-username).
+
 ### Add a __card in account__
 
 ```json
