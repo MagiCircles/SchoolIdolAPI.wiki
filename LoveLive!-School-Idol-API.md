@@ -56,6 +56,15 @@ Paginated objects give you the total number of elements. If you want to know the
 
 When you use the `ordering` parameter, you can specify multiple ordering fields using commas: `?ordering=rarity,attribute`, and you can reverse the order using `-`: `?ordering=-rarity`. Some endpoints also allow you to randomize the results with `?ordering=random`.
 
+## API Updates
+
+- On Twitter: [@schoolidolapi](https://twitter.com/schoolidolapi)
+- Mailing list: [schoolidolapi@googlegroups.com](https://groups.google.com/forum/#!forum/schoolidolapi/join)
+
+Both get the exact same updates every time something changes on the API. I reply to replies/DMs/emails on both.
+
+If you want to follow every single thing about the development behind the API and [School Idol Tomodachi](http://schoolido.lu/), you can also follow [the GitHub repository](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/) to see all the commits. I also keep [the bug tracker](https://waffle.io/schoolidoltomodachi/schoolidolapi) updated with the upcoming features and bugs.
+
 ## General advice when using the API
 
 - Add slashes `/` at the end of all your API calls to avoid a redirection every time
