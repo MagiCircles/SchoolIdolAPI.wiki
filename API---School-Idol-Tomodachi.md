@@ -16,6 +16,8 @@ GET http://schoolido.lu/api/users/{username}/
 }
 ```
 
+`expand_*` parameters described below will also work here.
+
 ### Get the list of __users__
 ```json
 GET http://schoolido.lu/api/users/
