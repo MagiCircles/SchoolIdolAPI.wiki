@@ -39,8 +39,10 @@ _Note that since we provide this service for free, unfortunately, we cannot 100%
 ###### School Idol Tomodachi Authenticated methods
 
 1. [Get your access and authenticate](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-School-Idol-Tomodachi-Authenticated#get-your-access)
-2. Get the authenticated user _coming soon_
-3. Add / Edit / Delete your owned cards _coming soon_
+2. [Get the __authenticated user__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-School-Idol-Tomodachi-Authenticated#get-the-authenticated-user)
+3. [Add a __card in account__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-School-Idol-Tomodachi-Authenticated#add-a-card-in-account)
+4. [Edit a __card in account__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-School-Idol-Tomodachi-Authenticated#edit-a-card-in-account)
+5. [Delete a __card in account__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-School-Idol-Tomodachi-Authenticated#delete-a-card-in-account)
 
 ## Technical Notes
 
