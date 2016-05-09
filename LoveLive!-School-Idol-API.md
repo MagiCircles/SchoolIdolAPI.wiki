@@ -55,3 +55,19 @@ __Boolean values__ in JSON are represented using `true` and `false`, but boolean
 Paginated objects give you the total number of elements. If you want to know the total number of pages, you can just divide it by the page size, which is 10 by default and can be specified with the `page_size` parameter.
 
 When you use the `ordering` parameter, you can specify multiple ordering fields using commas: `?ordering=rarity,attribute`, and you can reverse the order using `-`: `?ordering=-rarity`. Some endpoints also allow you to randomize the results with `?ordering=random`.
+
+## General advice when using the API
+
+- Add slashes `/` at the end of all your API calls to avoid a redirection every time
+
+- Don't ask to expand data if you don't need it, it makes everything much slower
+
+- Don't ask for a big `page_size` hoping you'll get all you need. Big pages take a lot of time to generate and the server just kinds of stops to generate your page which makes the site very slow for everybody else. Instead, get pages one at a time and try to find a number of elements per page that suits your needs.
+
+- If you have to get a very long long list of elements and then manually search through it in your code, you're doing it wrong. We provide lots of filters, so use them! If you need to filter/search through something very specific and can't find how to do it, contact me, I might update the API for you.
+
+- In general, if you have to do a `for` or a `while` in which you get data from the API (except for pagination), you're doing it wrong. There's probably a way to get the data you need without spamming with queries (and you'll just get kicked out at some point). Example:
+ - If you do something like: 1/ get all the owned cards in the API 2/ for each owned card, get the card in the API
+ - You should do something like: get all the owned cards with the parameter `expand_card`
+
+- If there's anything you're not sure about, or if you just want to know if everything is fine before publishing your code, talk to me! I'll always take the time to help.
