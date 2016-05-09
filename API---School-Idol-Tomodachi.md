@@ -143,6 +143,8 @@ GET http://schoolido.lu/api/accounts/{id}/
 }
 ```
 
+`expand_*` parameters described below will also work here.
+
 ### Get the list of __accounts__
 
 ```json
@@ -204,6 +206,8 @@ GET http://schoolido.lu/api/ownedcards/{id}/
 }
 ```
 
+`expand_*` parameters described below will also work here.
+
 ### Get the list of __cards in account__
 
 ```json
@@ -218,6 +222,7 @@ GET http://schoolido.lu/api/ownedcards/
     ]
 }
 ```
+
 #### Navigate, Search, Filter & Order
 
 * __Navigate__ through pages using the `page` parameter and the `page_size` parameter:
