@@ -6,17 +6,9 @@ If you wish to contribute but you don't know what to do, feel free to [browse ta
 
 <small>Main contributors are [db0](http://github.com/db0company/) and [Lamagicien](http://github.com/Engil/).</small>
 
-## School Idol Contest
-
-### Repository
-
-[SchoolIdolTomodachi/SchoolIdolContest](https://github.com/SchoolIdolTomodachi/SchoolIdolContest)
-
-### Contributors Guide
-
-See [School Idol Contest repo README](https://github.com/SchoolIdolTomodachi/SchoolIdolContest#readme)
-
 ## School Idol Tomodachi Website & API
+
+   and contest
 
 ### Repository
 
@@ -109,3 +101,14 @@ python manage.py compilemessages
 - More commands available to manage your instance of the website: [[Django Commands]]
 - Configure your instance of the website: [[Django Configuration]]
 
+
+
+## School Idol Trivia
+
+### Repository
+
+[SchoolIdolTomodachi/lltrivia](https://github.com/SchoolIdolTomodachi/lltrivia/)
+
+### Contributors Guide
+
+See [School Idol Trivia repo README](https://github.com/SchoolIdolTomodachi/lltrivia/#readme)
