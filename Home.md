@@ -39,6 +39,8 @@
 - [[How to install Japanese apps?]]
 - [[How to contact KLab?]]
 
+## [[Contact us]]
+
 ## Help us!
 
 - Do you speak another language? [[Translate the website]]
