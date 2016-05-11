@@ -5,7 +5,7 @@ Get your access
 
 If you wish to go further with the API and modify the data in the database, you will need to allow your user to authenticate.
 
-To do that, you will need a registered application on our website. Send us an [email](mailto:contact@schoolido.lu), a [DM on Twitter](http://twitter.com/schoolidolu) or a [private message on Facebook](http://facebook.com/db0company/) with the following info:
+To do that, you will need a registered application on our website. [[Contact us]] with the following info:
 
 ```
 Username on School Idol Tomodachi: 
@@ -119,7 +119,7 @@ Notes
 Methods
 ===
 
-Methods are added when people ask for them, so if there's something that you can do on the site but not with the API, just contact us (see [Authentication](#get-your-access)) and we'll add it.
+Methods are added when people ask for them, so if there's something that you can do on the site but not with the API, just [[Contact us]] and we'll add it.
 
 ### Get the authenticated user
 
