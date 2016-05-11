@@ -1,0 +1,102 @@
+### Repository
+
+[SchoolIdolTomodachi/SchoolIdolAPI](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI)
+
+This repository contains the sources of:
+- [School Idol Tomodachi website](http://schoolido.lu/)
+- [School Idol API](http://schoolido.lu/api/)
+- [School Idol Contest](http://schoolido.lu/contest/)
+
+_See [[the contributors guide|Contribute]] for the other projects._
+
+### Contributors Guide
+#### Install the 1st time
+
+```shell
+# Install pre-requirements
+# Debian, Ubuntu, and variants
+apt-get install libpython-dev libffi-dev python-virtualenv libmysqlclient-dev nodejs
+# Arch
+pacman -S libffi python-virtualenv libmysqlclient nodejs
+
+# Clone the repo
+git clone https://github.com/SchoolIdolTomodachi/SchoolIdolAPI.git
+cd SchoolIdolAPI
+
+# Create a virtualenv to isolate the package dependencies locally
+virtualenv env
+source env/bin/activate
+
+# Install packages, no need to be root
+pip install -r requirements.txt
+
+# Create tables, initialize database
+python manage.py migrate
+
+# Fill database with cards
+python manage.py importcards noimages
+# The `noimages` option will prevent downloading all the images, which may take hours.
+# You can omit this option if what you're doing requires images.
+
+# Compile localized messages
+python manage.py compilemessages
+
+# Download front-end dependencies
+npm install -g bower less
+bower install
+
+# Compile LESS to CSS
+lessc -x web/static/less/style.less web/static/css/style.css
+
+# Launch the server
+python manage.py runserver
+
+# Then open your browser to http://localhost:8000 to see the website
+```
+
+#### Anytime
+
+##### Reactivate the environment
+```shell
+source env/bin/activate
+```
+
+##### Launch the server
+
+```shell
+python manage.py runserver
+```
+If you want it to be externally visible, add an extra argument `0.0.0.0:8000`.
+
+No need to restart it to see your modifications, the server reloads itself automatically.
+
+##### Whenever you change the models
+
+```shell
+python manage.py makemigrations
+python manage.py migrate
+```
+
+##### Whenever you add messages that should be translated
+
+Generate terms:
+```shell
+python manage.py makemessages -l ja --ignore=env/* --ignore=schoolidolapi/settings.py --ignore=api/models_languages.py --ignore=web/templates/registration/*
+```
+
+Then go to [POEditor](https://poeditor.com/projects/view?id=29518) and import the tems. When the new terms are translated in all languages, generate the new files and put them in the repo. Either manually or using the [POEditor integration](https://poeditor.com/github/projects).
+
+Compile all languages
+```shell
+python manage.py compilemessages
+```
+
+#### Create your own page
+
+_guide coming soon_
+
+#### Go further
+
+- More commands available to manage your instance of the website: [[Django Commands]]
+- Configure your instance of the website: [[Django Configuration]]
+
