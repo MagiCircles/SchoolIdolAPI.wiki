@@ -35,3 +35,7 @@ Only one transfer code can be stored per account. If you re-fill the form to sav
 5 - **You saved it before September 4th and didn't log in the website between September 4th and November 5th.**
 
 After multiple warnings by email and on all our social medias, we deleted the unencrypted transfer codes for security reasons. We have a local copy somewhere safe, so [contact us](mailto:contact@schoolido.lu) to get it back.
+
+## Lost your account for good?
+
+Follow [this guide](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/LLSIF-Lost-Account) to recover your account.
