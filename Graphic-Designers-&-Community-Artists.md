@@ -23,7 +23,7 @@ Requirements:
 
 How?
 
-- Once you're done drawing the chibi character, DM us the picture on [Twitter](http://twitter.com/schoolidolu/), PM me the picture on [Facebook](http://facebook.com/db0company/), PM me the hosted picture on [Reddit](https://www.reddit.com/user/db0company) or send me an [email](mailto:deby@schoolido.lu) with the picture.
+- Once you're done drawing the chibi character, [[Contact us]] to send us the picture.
 - You can send multiple drawings if you want, there's no limit.
 
 Submit a Special Contest banner
@@ -49,11 +49,11 @@ Requirements:
 
 How?
 
-- DM us on [Twitter](http://twitter.com/schoolidolu/), PM me on [Facebook](http://facebook.com/db0company/), PM me on [Reddit](https://www.reddit.com/user/db0company) or send me an [email](mailto:deby@schoolido.lu).
+- [[Contact us]] before starting.
 - I'll ask you a few questions to see if I can find an upcoming Special Contest you might be interested in, and you tell me if you want to make the banner.
 - You have until one day before the event starts to send me the banner.
 - You can do multiple banners if you want, there's no limit.
 
 ***
 
-If you're interested in making lots of artworks for us, you can also join the staff team. [Learn more](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/How-to-join-the-staff%3F#graphic-designer-3-needed).
+If you're interested in making lots of artworks for us, you can also join the **staff team**. We have a Twitter private group in which artists talk together and admins ask when they need something done for the site. [[Contact us]] with your Twitter username and we will add you!
