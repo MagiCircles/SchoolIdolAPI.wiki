@@ -11,7 +11,7 @@ This repository contains the sources of:
 
 _See [[the contributors guide|Contribute]] for the other projects._
 
-## Contributors Guide
+## Getting started
 
 #### Install the 1st time
 
