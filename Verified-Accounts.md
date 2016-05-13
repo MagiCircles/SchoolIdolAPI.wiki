@@ -52,7 +52,7 @@ However, note that doing the extra verification of cards dates take some time, s
 
 We remove the cards you don't have and we add the cards you forgot to add - in [School Idol Tomodachi](http://schoolido.lu/), of course, not in the game.
 
-If you don't want us to do that or if you wan't to be notified about the changes we made, just say so in your request message.
+If you don't want us to do that or if you want to be notified about the changes we made, just say so in your request message.
 
 #### I can't create my account because my rank is above 200, what should I do?
 
