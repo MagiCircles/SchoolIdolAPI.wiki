@@ -10,6 +10,18 @@ If you would like to contribute, see [[the contribute page|Contribute]].
 
 _Note that since we provide this service for free, unfortunately, we cannot 100% guarantee its uptime. However, we believe our architecture is reliable enough to be used in a production environment._
 
+## Technical Notes
+
+It returns __JSON objects__ that you can easily parse and use in your own tools or services, using any programming language or library. It enables CORS, so you can use it in Javascript as well.
+
+You can pretty much consider that __any JSON field might be null__. The site is purposely very permissive in that matter, since we might not have all the information or users might not want to fill everything.
+
+__Boolean values__ in JSON are represented using `true` and `false`, but boolean values given as parameters in your requests are expected to be `True` or `False`.
+
+Paginated objects give you the total number of elements. If you want to know the total number of pages, you can just divide it by the page size, which is 10 by default and can be specified with the `page_size` parameter.
+
+When you use the `ordering` parameter, you can specify multiple ordering fields using commas: `?ordering=rarity,attribute`, and you can reverse the order using `-`: `?ordering=-rarity`. Some endpoints also allow you to randomize the results with `?ordering=random`.
+
 ## Methods
 
 ###### School Idol Festival Game
@@ -43,18 +55,6 @@ _Note that since we provide this service for free, unfortunately, we cannot 100%
 3. [Add a __card in account__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-School-Idol-Tomodachi-Authenticated#add-a-card-in-account)
 4. [Edit a __card in account__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-School-Idol-Tomodachi-Authenticated#edit-a-card-in-account)
 5. [Delete a __card in account__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-School-Idol-Tomodachi-Authenticated#delete-a-card-in-account)
-
-## Technical Notes
-
-It returns __JSON objects__ that you can easily parse and use in your own tools or services, using any programming language or library. It enables CORS, so you can use it in Javascript as well.
-
-You can pretty much consider that __any JSON field might be null__. The site is purposely very permissive in that matter, since we might not have all the information or users might not want to fill everything.
-
-__Boolean values__ in JSON are represented using `true` and `false`, but boolean values given as parameters in your requests are expected to be `True` or `False`.
-
-Paginated objects give you the total number of elements. If you want to know the total number of pages, you can just divide it by the page size, which is 10 by default and can be specified with the `page_size` parameter.
-
-When you use the `ordering` parameter, you can specify multiple ordering fields using commas: `?ordering=rarity,attribute`, and you can reverse the order using `-`: `?ordering=-rarity`. Some endpoints also allow you to randomize the results with `?ordering=random`.
 
 ## API Updates
 
