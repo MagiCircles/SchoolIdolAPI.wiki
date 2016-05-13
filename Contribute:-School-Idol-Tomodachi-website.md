@@ -95,7 +95,37 @@ python manage.py compilemessages
 
 #### Create your own page
 
-_guide coming soon_
+Want to provide a LP manager, a random idol of the day, a custom card game, an event manager, a cards generator, ...? We accept anything related to LoveLive! that corresponds to what people would expect in our website :)
+
+It's very easy to create your own page, and don't forget that you can [[Contact us]] and we will always be happy to help you and talk to you about your ideas or how you can help~
+
+_In this example let's say we can't to create a page that shows all the URs. That's dumb, it's just an example._
+
+1. Open the file `web/urls.py` and add the URL of your page
+
+```python
+    url(r'^listofurs[/]+$', views.listofurs, name='listofurs')
+```
+
+2. Open the file `web/views.py` and scroll to the end of the file. Create a new function that will handle the logic and database interactions of your new page.
+
+```python
+def listofurs(request):
+    return render(request, 'listofurs.html')
+```
+
+3. Create a new file `web/templates/listofurs.html`:
+
+```html
+{% extends "base.html" %}
+{% load i18n %}
+
+{% block title %}{% trans 'List of URs' %}{% endblock %}
+
+{% block content %}
+<p>Hello world</p>
+{% endblock %}
+```
 
 #### Go further
 
