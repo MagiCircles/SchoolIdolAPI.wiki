@@ -7,8 +7,6 @@
 - [[How to add cards?]]
 - [[How to edit a card?]]
 - [[How to delete a card?]]
-- [[Add/Edit cards doesn't work on iOs?]]
-- [[How to hide the search side bar on the cards page?]]
 - [[Why my cards are not automatically imported?]]
 
 ## School Idol Tomodachi Profile
