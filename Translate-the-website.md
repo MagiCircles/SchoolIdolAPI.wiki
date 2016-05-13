@@ -17,4 +17,4 @@ Thank you so much for your help!
 
 - For the terms you don't have to translate, thought it will work if you leave the field empty, we recommend you to rewrite the term in English. This way, you'll know which terms you still have to translate.
 
-The website is not updated automatically. Once you think you're done with a translation, or if you just want to check how it looks like before finishing the translation, ask an admin to update the translation.
+**The website is not updated automatically.** Once you think you're done with a translation, or if you just want to check how it looks like before finishing the translation, **ask an admin to update the translation**.
