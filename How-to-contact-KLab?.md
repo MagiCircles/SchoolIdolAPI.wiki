@@ -1,6 +1,8 @@
 * [In Game](#in-game) (highly recommended)
 * [By email](#by-email)
 
+_See also [[How to recover my lost account?]]_
+
 ##### _Note_
 
 - _If you contact the support about the Japanese version, your message **must** be in Japanese._
