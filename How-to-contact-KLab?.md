@@ -1,7 +1,7 @@
 * [In Game](#in-game) (highly recommended)
 * [By email](#by-email)
 
-_See also [[How to recover my lost account?]]_
+_See also [[How to recover my lost account?|LLSIF Lost Account]]_
 
 ##### _Note_
 
