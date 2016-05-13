@@ -31,10 +31,14 @@ Transfer codes are only valid once. If you just used a transfer code, don't forg
 
 ![](http://i.imgur.com/0IE2esD.png?2) ![](http://i.imgur.com/ikFHri6.png?1)
 
-- "OK"
+- English version: tap "OK" to get your code
 
-![](http://i.imgur.com/oWTZ5sQ.png?1) ![](http://i.imgur.com/BY70HhA.png?1)
+![](http://i.imgur.com/BY70HhA.png?1)
 
-- We recommend you to [[take a screenshot|How to take screenshots?]] and not rewrite it to make sure you don't make a typo
+- Japanese version: the code will be visible right away. To close the window, click the blue button. If you click the pink one, it will generate a new code and the previous one will be invalid!
+
+![](http://i.imgur.com/NOAMSUa.png)
+
+- We recommend you to [[take a screenshot|How to take screenshots?]] to make sure you don't make a typo
 
 - See also [[How to enter a transfer code?]]
