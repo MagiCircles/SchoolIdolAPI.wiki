@@ -5,7 +5,7 @@ There are 3 types of verifications:
 - **![gold](http://i.imgur.com/sc7Zh5i.png?1) Gold Verification**
  - _We verify that your account (rank, cards, friend ID) is legit by connecting to your account in the game using your transfer code._
 - Bronze Verification
- - _We verify that your rank is legit using the friend ID search in the game._
+ - _We verify that your rank is legit using the friend ID search in the game + a screenshot of your profile._
 
 To get verified, log in [School Idol Tomodachi](http://schoolido.lu/), [click here](http://schoolido.lu/edit/?verification#editaccounts) then click on the account you would like to verify, select your verification type and follow the instructions.
 
