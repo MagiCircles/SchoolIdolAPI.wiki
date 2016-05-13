@@ -11,7 +11,8 @@ This repository contains the sources of:
 
 _See [[the contributors guide|Contribute]] for the other projects._
 
-### Contributors Guide
+## Contributors Guide
+
 #### Install the 1st time
 
 ```shell
@@ -93,7 +94,7 @@ Compile all languages
 python manage.py compilemessages
 ```
 
-#### Create your own page
+## Create your own page
 
 Want to provide a LP manager, a random idol of the day, a custom card game, an event manager, a cards generator, ...? We accept anything related to LoveLive! that corresponds to what people would expect in our website :)
 
