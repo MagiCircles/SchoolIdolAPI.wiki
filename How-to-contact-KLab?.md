@@ -40,7 +40,9 @@ In Game
 By email
 ==
 
-* Send an email to info-schoolfesta@klab.com
+* Send an email to:
+ - English: info-schoolfesta@klab.com
+ - Japanese: info-lovelive@klab.com
 
 * Include as much information as you can in your email:
  - your friend ID
