@@ -180,7 +180,7 @@ POST http://schoolido.lu/api/users/{username}/follow/
 {"follow": "followed"}
 ```
 
-### Delete a __card in account__
+### __Unfollow__ a user
 
 ```json
 DELETE http://schoolido.lu/api/users/{username}/follow/
