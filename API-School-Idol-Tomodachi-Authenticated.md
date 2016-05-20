@@ -168,6 +168,30 @@ DELETE http://schoolido.lu/api/ownedcards/{owned card id}/
 
 **Response:** `204 NO CONTENT` with an empty body.
 
+### __Follow__ a user
+
+```json
+POST http://schoolido.lu/api/users/{username}/follow/
+```
+
+**Response:** 
+
+```json
+{"follow": "followed"}
+```
+
+### Delete a __card in account__
+
+```json
+DELETE http://schoolido.lu/api/users/{username}/follow/
+```
+
+**Response:** 
+
+```json
+{"follow": "unfollowed"}
+```
+
 #### Note regarding cards in accounts
 
 - A promo card will always be idolized
