@@ -55,8 +55,8 @@ When you use the `ordering` parameter, you can specify multiple ordering fields 
 3. [Add a __card in account__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-School-Idol-Tomodachi-Authenticated#add-a-card-in-account)
 4. [Edit a __card in account__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-School-Idol-Tomodachi-Authenticated#edit-a-card-in-account)
 5. [Delete a __card in account__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-School-Idol-Tomodachi-Authenticated#delete-a-card-in-account)
-6. [Follow a user](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-School-Idol-Tomodachi-Authenticated#follow-a-user)
-7. [Unfollow a user](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-School-Idol-Tomodachi-Authenticated#unfollow-a-user)
+6. [__Follow__ a user](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-School-Idol-Tomodachi-Authenticated#follow-a-user)
+7. [__Unfollow__ a user](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-School-Idol-Tomodachi-Authenticated#unfollow-a-user)
 
 ## API Updates
 
