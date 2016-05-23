@@ -1,10 +1,10 @@
 Thank you so much for your help!
 
-- Send us an email to contact@schoolido.lu to tell us you want to help, and the language you can speak.
-- We will add you to our tool called POEditor.
-- You will receive an email from POEditor and will have to click on the link.
-- The tool is very easy to use!
-- If you have any question, feel free to ask.
+
+### [Click here to join the group of translators](https://poeditor.com/join/project/ca890c15853fe918a19276e0a5120a2c)
+
+- We use a tool called POEditor. It's very easy to use!
+- If you have any question, feel free to ask. [[Contact us]].
 
 - You can get more info about the context in the comments and ask questions in the comments as well:
 ![poeditor comments](http://i.imgur.com/Qwrs2xG.png)
