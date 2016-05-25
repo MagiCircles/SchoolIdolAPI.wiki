@@ -36,4 +36,7 @@ _Any of these mistakes might make the site unusable in your language._
 
 - Use the same punctuation (if there's no `.` at the end, don't add one, if there's one, don't forget it).
 
+Update the site
+---
+
 **The website is not updated automatically.** Once you think you're done with a translation, or if you just want to check how it looks like before finishing the translation, **ask an admin to update the translation**.
