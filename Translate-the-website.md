@@ -17,4 +17,10 @@ Thank you so much for your help!
 
 - For the terms you don't have to translate, thought it will work if you leave the field empty, we recommend you to rewrite the term in English. This way, you'll know which terms you still have to translate.
 
+- Be very careful with the special syntaxes `%(length)s`. You have to write the same word between parentheses, and don't forget the `%` and `s` at the end.
+
+- When there are multiple tabs, fill the different tabs depending on the grammar that corresponds to that number. Make sure always include the same `%(length)s` (see previous statement).
+
+- Don't add extra spaces or carriage return at the end or beginning of the sentences.
+
 **The website is not updated automatically.** Once you think you're done with a translation, or if you just want to check how it looks like before finishing the translation, **ask an admin to update the translation**.
