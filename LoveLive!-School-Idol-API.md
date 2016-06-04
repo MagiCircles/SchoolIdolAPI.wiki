@@ -14,7 +14,7 @@ _Note that since we provide this service for free, unfortunately, we cannot 100%
 
 It returns __JSON objects__ that you can easily parse and use in your own tools or services, using any programming language or library. It enables CORS, so you can use it in Javascript as well.
 
-You can pretty much consider that __any JSON field might be null__. The site is purposely very permissive in that matter, since we might not have all the information or users might not want to fill everything.
+You can pretty much consider that __any JSON field might be null__. The site is purposely very permissive in that matter, since we might not have all the information or users might not want to fill everything. We recommend you to make sure that your service works no matter what's missing.
 
 __Boolean values__ in JSON are represented using `true` and `false`, but boolean values given as parameters in your requests are expected to be `True` or `False`.
 
