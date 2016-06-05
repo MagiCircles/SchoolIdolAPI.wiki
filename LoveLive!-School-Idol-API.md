@@ -44,7 +44,7 @@ When you use the `ordering` parameter, you can specify multiple ordering fields 
 1. **[[Events|API Events]]**
  1. [Objects](https://github.com/SchoolEventTomodachi/SchoolEventAPI/wiki/API-Events#objects)
  1. [Get the list of events](https://github.com/SchoolEventTomodachi/SchoolEventAPI/wiki/API-Events#get-the-list-of-events)
- 1. [Get an event by Japanese name](https://github.com/SchoolEventTomodachi/SchoolEventAPI/wiki/API-Events#get-an-event-by-japanese-name)
+ 1. [Get an event by Japanese name](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Events#get-an-event-by-japanese-name)
 1. **[[Songs|API Songs]]**
  1. [Objects](https://github.com/SchoolSongTomodachi/SchoolSongAPI/wiki/API-Songs#objects)
  1. [Get the list of songs](https://github.com/SchoolSongTomodachi/SchoolSongAPI/wiki/API-Songs#get-the-list-of-songs)
