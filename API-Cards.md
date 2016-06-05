@@ -17,7 +17,7 @@ Objects
 | `is_promo` | Boolean | false | |
 | `promo_item` | String | "limited ed. S1 BD vol. 1" | |
 | `promo_link` | URL | "http://www.cdjapan.co.jp/aff/click.cgi/PytJTGW7Lok/5590/A364348/product%2FBCXA-890" | |
-| `release_date` | [Date](to do link) | "2013-08-20" | |
+| `release_date` | Date `yyyy-MM-dd` | "2013-08-20" | |
 | `japan_only` | Boolean | false | |
 | `event` | [Mini event object](#mini-event-object) | | To get the full [Event Object](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Events/#objects), use the parameter `expand_event` (much slower) |
 | `is_special` | Boolean | false | |
