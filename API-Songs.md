@@ -65,7 +65,7 @@ GET http://schoolido.lu/api/songs/
 |------|------|
 | `expand_event` | Will return the full [Event object](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Events#objects) in the `event` field. Much slower. |
 
-#### Get an song by name
+#### Get a song by name
 
 ```json
 GET http://schoolido.lu/api/songs/{name}/
