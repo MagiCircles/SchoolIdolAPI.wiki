@@ -65,7 +65,11 @@ When you use the `ordering` parameter, you can specify multiple ordering fields 
 
 Both get the exact same updates every time something changes on the API. I reply to replies/DMs/emails on both.
 
+_If you use the API, please follow one of them to make sure your service doesn't break when we change something._
+
 If you want to follow every single thing about the development behind the API and [School Idol Tomodachi](http://schoolido.lu/), you can also follow [the GitHub repository](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/) to see all the commits. I also keep [the bug tracker](https://waffle.io/schoolidoltomodachi/schoolidolapi) updated with the upcoming features and bugs.
+
+See also: [[API Changelog]]
 
 ## General advice when using the API
 
