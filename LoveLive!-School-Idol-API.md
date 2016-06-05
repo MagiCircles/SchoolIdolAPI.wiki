@@ -31,16 +31,26 @@ When you use the `ordering` parameter, you can specify multiple ordering fields 
 ## Endpoints & Methods
 
 ###### School Idol Festival Game
-1. [Get a __card__ by id](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---LoveLive!-School-Idol-Festival-Game#get-a-card-by-id)
-2. [Get the list of __cards__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---LoveLive!-School-Idol-Festival-Game#get-the-list-of-cards)
-3. [Get only card ids](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---LoveLive!-School-Idol-Festival-Game#get-only-card-ids)
-4. [Get the list of __events__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---LoveLive!-School-Idol-Festival-Game#get-the-list-of-events)
-5. [Get the __latest events__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---LoveLive!-School-Idol-Festival-Game#get-the-latest-events)
-6. [Get an __event__ by Japanese name](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---LoveLive!-School-Idol-Festival-Game#get-an-event-by-japanese-name)
-7. [Get the list of __idols__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---LoveLive!-School-Idol-Festival-Game#get-the-list-of-idols)
-8. [Get an __idol__ by romaji name](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---LoveLive!-School-Idol-Festival-Game#get-an-idol-by-romaji-name)
-9. [Get the list of __songs__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---LoveLive!-School-Idol-Festival-Game#get-the-list-of-songs)
-10. [Get a __song__ by name](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---LoveLive!-School-Idol-Festival-Game#get-a-song-by-name)
+
+1. **[[Cards|API Cards]]**
+ 1. [Objects](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Cards#objects)
+ 1. [Get the list of cards](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Cards#get-the-list-of-cards)
+ 1. [Get a card by id](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Cards#get-a-card-by-id)
+ 1. [Get only card ids](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Cards#get-only-card-ids)
+1. **[[Idols|API Idols]]**
+ 1. [Objects](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Idols#objects)
+ 1. [Get the list of idols](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Idols#get-the-list-of-idols)
+ 1. [Get an idol by name](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Idols#get-an-idol-by-name)
+1. **[[Events|API Events]]**
+ 1. [Objects](https://github.com/SchoolEventTomodachi/SchoolEventAPI/wiki/API-Events#objects)
+ 1. [Get the list of events](https://github.com/SchoolEventTomodachi/SchoolEventAPI/wiki/API-Events#get-the-list-of-events)
+ 1. [Get an event by Japanese name](https://github.com/SchoolEventTomodachi/SchoolEventAPI/wiki/API-Events#get-an-event-by-japanese-name)
+1. **[[Songs|API Songs]]**
+ 1. [Objects](https://github.com/SchoolSongTomodachi/SchoolSongAPI/wiki/API-Songs#objects)
+ 1. [Get the list of songs](https://github.com/SchoolSongTomodachi/SchoolSongAPI/wiki/API-Songs#get-the-list-of-songs)
+ 1. [Get a song by name](https://github.com/SchoolSongTomodachi/SchoolSongAPI/wiki/API-Songs#get-a-song-by-name)
+ 1. [Use itunes ID to play a preview of the songs](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Songs#use-itunes-id-to-play-a-preview-of-the-songs)
+1. **[[Cached data|API Cached data]]**
 
 ###### School Idol Tomodachi Community
 1. [Get a __user__ by username](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#get-a-user-by-username)
