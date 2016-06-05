@@ -137,8 +137,8 @@ GET http://schoolido.lu/api/cards/
 
 | Name | Note |
 |------|------|
-| `expand_idol` | Will return the full [Idol object] in the idol field. Much slower. |
-| `expand_event` | Will return the full [Idol object] in the idol field. Much slower. |
+| `expand_idol` | Will return the full [Idol object](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Idols#objects) in the idol field. Much slower. |
+| `expand_event` | Will return the full [Event object](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Events#objects) in the event field. Much slower. |
 
 ### Get a card by id
 
