@@ -61,7 +61,7 @@ See [[API Cached data]]
 #### Get an event by Japanese name
 
 ```json
-GET http://schoolido.lu/api/{japanese_name}/
+GET http://schoolido.lu/api/events/{japanese_name}/
 ```
 
 ###### Response
