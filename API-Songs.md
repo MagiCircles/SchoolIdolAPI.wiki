@@ -42,7 +42,7 @@ GET http://schoolido.lu/api/songs/
 
 ###### Response
 
-[Paginated](https://github.com/SchoolsongTomodachi/SchoolsongAPI/wiki/LoveLive!-School-song-API#paginated) array of [Song object](#objects)
+[Paginated](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/LoveLive!-School-Idol-API#paginated) array of [Song object](#objects)
 
 ###### Optional parameters for filtering
 
