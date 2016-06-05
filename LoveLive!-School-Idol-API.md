@@ -42,13 +42,13 @@ When you use the `ordering` parameter, you can specify multiple ordering fields 
  1. [Get the list of idols](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Idols#get-the-list-of-idols)
  1. [Get an idol by name](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Idols#get-an-idol-by-name)
 1. **[[Events|API Events]]**
- 1. [Objects](https://github.com/SchoolEventTomodachi/SchoolEventAPI/wiki/API-Events#objects)
- 1. [Get the list of events](https://github.com/SchoolEventTomodachi/SchoolEventAPI/wiki/API-Events#get-the-list-of-events)
+ 1. [Objects](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Events#objects)
+ 1. [Get the list of events](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Events#get-the-list-of-events)
  1. [Get an event by Japanese name](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Events#get-an-event-by-japanese-name)
 1. **[[Songs|API Songs]]**
- 1. [Objects](https://github.com/SchoolSongTomodachi/SchoolSongAPI/wiki/API-Songs#objects)
- 1. [Get the list of songs](https://github.com/SchoolSongTomodachi/SchoolSongAPI/wiki/API-Songs#get-the-list-of-songs)
- 1. [Get a song by name](https://github.com/SchoolSongTomodachi/SchoolSongAPI/wiki/API-Songs#get-a-song-by-name)
+ 1. [Objects](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Songs#objects)
+ 1. [Get the list of songs](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Songs#get-the-list-of-songs)
+ 1. [Get a song by name](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Songs#get-a-song-by-name)
  1. [Use itunes ID to play a preview of the songs](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Songs#use-itunes-id-to-play-a-preview-of-the-songs)
 1. **[[Cached data|API Cached data]]**
 
