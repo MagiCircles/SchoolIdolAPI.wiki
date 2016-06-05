@@ -16,7 +16,7 @@ It returns __JSON objects__ that you can easily parse and use in your own tools 
 
 The guaranteed JSON fields are marked with :white_check_mark:. You can consider that __any other field might be null__. The site is purposely very permissive in that matter, since we might not have all the information or users might not want to fill everything. We recommend you to make sure that your service works no matter what's missing.
 
-Paginated endpoints give you the total number of elements in `count`. If you want to know the total number of pages, you can just divide it by the page size, which is 10 by default and can be specified with the `page_size` parameter.
+<a name="paginated"></a>Paginated endpoints give you the total number of elements in `count`. If you want to know the total number of pages, you can just divide it by the page size, which is 10 by default and can be specified with the `page_size` parameter.
 
 When you use the `ordering` parameter, you can specify multiple ordering fields using commas: `?ordering=rarity,attribute`, and you can reverse the order using `-`: `?ordering=-rarity`. Most endpoints allow to order by any field. Some endpoints also allow you to randomize the results with `?ordering=random`.
 
@@ -26,7 +26,7 @@ When you use the `ordering` parameter, you can specify multiple ordering fields 
 - `URL` are strings that always start with `http://`
 - `Date` may be formatted differently, see each field and parameter individually.
 - __Boolean values__ in JSON are represented using `true` and `false`, but boolean values given as parameters in your requests are expected to be `True` or `False`.
-- `Localized string` will return different strings depending on the HTTP header `Accept-Language`. The list of accepted languages is [here](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/blob/master/schoolidolapi/settings.py#L111).
+- `Localized string` will return different strings depending on the HTTP header `Accept-Language`. The list of accepted languages is [here](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/blob/master/schoolidolapi/settings.py#L111). Default language is `en`.
 
 ## Endpoints & Methods
 
