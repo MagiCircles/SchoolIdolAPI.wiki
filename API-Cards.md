@@ -120,7 +120,7 @@ GET http://schoolido.lu/api/cards/
 |------|-------|------|
 | `search` | Free search term, break terms with spaces. | Will search through `name`, `japanese_name`, `skill`, `japanese_skill`, `skill_details`, `japanese_skill_details`, `center_skill`, `japanese_center_skill`, `japanese_center_skill_details`, `japanese_collection`, `promo_item`, `event__english_name`, `event__japanese_name` |
 | `name` | Exact value | |
-| `rarity` | Exact value | |
+| `rarity` | Exact value | Allow multiple values separated with a comma: `SR,UR` |
 | `attribute` | Exact value | |
 | `japanese_collection` | Exact value | |
 | `hp` | Exact value | |
