@@ -27,7 +27,7 @@ Methods
 ### Get the list of owned cards
 
 ```json
-GET http://schoolido.lu/api/owned cards/
+GET http://schoolido.lu/api/ownedcards/
 ```
 
 ###### Response
