@@ -135,7 +135,7 @@ POST http://schoolido.lu/api/activities/{id}/like/
 ###### Response
 
 ```json
-{'like': 'liked'}
+{"like": "liked"}
 ```
 
 If the activity has already been liked, it will not do anything but still return the same response.
@@ -153,7 +153,7 @@ DELETE http://schoolido.lu/api/activities/{id}/like/
 ###### Response
 
 ```json
-{'like': 'unliked'}
+{"like": "unliked"}
 ```
 
 If the activity has not been liked, it will not do anything but still return the same response.
