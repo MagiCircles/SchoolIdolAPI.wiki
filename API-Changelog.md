@@ -45,7 +45,7 @@ New **fields** in cards objects:
 - `clean_ur`
 - `clean_ur_idolized`
 - `skill_up_cards`
-- `ur_pair`
+- `ur_pair` (expandable)
 - `total_owners`
 - `total_wishlist`
 - `ranking_attribute`
