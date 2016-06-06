@@ -1,4 +1,6 @@
-_[Full API Documentation](http://schoolido.lu/api/)_
+![School Idol API - Authentication endpoint](http://i.imgur.com/Hoq43To.png)
+
+### See also: _[Full API Documentation](http://schoolido.lu/api/)_
 
 Get your access
 ===
@@ -49,7 +51,7 @@ OAuth2 allows you to GET / POST / PATCH / DELETE data on the behalf of a user us
 
 - If your application runs client-side (javascript, native software or mobile apps), the grant type is going to be a **token**: [Follow the scenario](#token)
 
-#### Authorization code
+## Authorization code
 
 - Link to `https://schoolido.lu/o/authorize/?response_type=code&client_id=YOUR_CLIENT_ID&redirect_uri=YOUR_REDIRECT_URI`
 
@@ -79,7 +81,21 @@ grant_type=authorization_code
 
 - To make authenticated requests to the API, add the following HTTP header: `Authorization: Bearer ACCESS_TOKEN`
 
-#### Token
+###### Token expiration & refresh token
+
+After the number of seconds in `expires_in` passed, your access token will not be valid anymore. To get a new token without asking the user to accept again, you can use the refresh token that you got the first time you authenticated.
+
+- Perform a `POST` request to `https://schoolido.lu/o/token/` with the following POST data:
+```
+grant_type=refresh_token
+&code=YOUR_REFRESH_TOKEN
+&client_id=YOUR_CLIENT_ID
+&client_secret=YOUR_CLIENT_SECRET
+```
+
+- The response will be a JSON object similar to the one you got the first time you authenticated. It will contain a new refresh token that you can use in the future, and the refresh token you just used will become invalid.
+
+## Token
 
 - Link to `https://schoolido.lu/o/authorize/?response_type=token&client_id=YOUR_CLIENT_ID&redirect_uri=YOUR_REDIRECT_URI`
 
@@ -96,13 +112,7 @@ access_token=Hg5rpgUumzoWAJhaFUkEtdl4YqgcoQ
 
 - To make authenticated requests to the API, add the following HTTP header: `Authorization: Bearer ACCESS_TOKEN`
 
-### Token expiration & refresh token
-
-After the number of seconds in `expires_in` passed, your access token will not be valid anymore. To get a new token without asking the user to accept again, you can use the refresh token.
-
-to do i have no idea how  this works
-
-### Sample apps
+## Sample apps
 
 - [Python (simple Django website)](https://github.com/SchoolIdolTomodachi/SchoolIdolAPIOAuthExample/tree/master/Python)
 - [PHP](https://github.com/SchoolIdolTomodachi/SchoolIdolAPIOAuthExample/tree/master/PHP)
@@ -121,95 +131,12 @@ Methods
 
 Methods are added when people ask for them, so if there's something that you can do on the site but not with the API, just [[Contact us]] and we'll add it.
 
-### Get the authenticated user
-
-```json
-GET http://schoolido.lu/api/users/me/
-```
-
-Parameters and response similar to [Get a user by username](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#get-a-user-by-username).
-
-### Add a __card in account__
-
-```json
-POST http://schoolido.lu/api/ownedcards/
-```
-
-###### POST parameters
-
-| Name | Value | Default value |
-|------|-------|---------------|
-| `owner_account` | id of the account | *Required* |
-| `card` | id of the card | *Required* |
-| `stored` | [stored enum](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#enum-values-2) | Deck |
-| `idolized` | bool | False |
-| `max_level` | bool | False |
-| `max_bond` | bool | False | 
-| `skill` | skill level between 1 and 8 | 1 |
-| `expiration` | date time when a card in the present box expires | null |
-
-**Response:** Owned card object. See [Get a card in account](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#get-a-card-in-account)
-
-### Edit a __card in account__
-
-```json
-PATCH http://schoolido.lu/api/ownedcards/{owned card id}/
-```
-
-See POST parameters in [Add a card in account](#add-a-card-in-account), except `owner_account` and `card` that are not editable.
-
-**Response:** Owned card object. See [Get a card in account](#get-a-card-in-account)
-
-### Delete a __card in account__
-
-```json
-DELETE http://schoolido.lu/api/ownedcards/{owned card id}/
-```
-
-**Response:** `204 NO CONTENT` with an empty body.
-
-### __Follow__ a user
-
-```json
-POST http://schoolido.lu/api/users/{username}/follow/
-```
-
-**Response:** 
-
-```json
-{"follow": "followed"}
-```
-
-### __Unfollow__ a user
-
-```json
-DELETE http://schoolido.lu/api/users/{username}/follow/
-```
-
-**Response:** 
-
-```json
-{"follow": "unfollowed"}
-```
-
-#### Note regarding cards in accounts
-
-- A promo card will always be idolized
-- A special card will never be idolized
-- Non idolized cards will never be max bonded or max leveled
-- Cards in album will always have a skill level 1
-
-The owned card objects will always respect these rules. Attempting to change one of these behaviors will not work, but you will not receive an error. Therefore, it's recommended to update your full objects when you receive a response (and not just what you edited) to make sure it really corresponds to what's in database.
-
-Staff only methods
-===
-
-###### Cards
-
-`POST /api/cards/` Create a new card
-
-`PATCH/DELETE /api/cards/{id}/` Edit/Remove an existing card
-
-- You may upload images using a multi-part form-data.
-- To set the idol, specify the English name of the idol: `idol=Kousaka Honoka`. Idol is not removable in a card object.
-- To set the event, specify the Japanese name of the event: `event=Score Match Round 2`. To unset the event, specify `event=None`
+1. **[[Users|API Users]]**
+ 1. [Get the authenticated user](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Users/#get-the-authenticated-user)
+ 1. [Follow a user](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Users/#follow-a-user)
+ 1. [Unfollow a user](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Users/#unfollow-a-user)
+1. **[[Owned Cards| API Owned Cards]]**
+ 1. [Note regarding adding/editing owned cards](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards/#note-regarding-adding-editing-owned-cards)
+ 1. [Add an owned card](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards/#add-an-owned-card)
+ 1. [Edit an owned card](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards/#edit-an-owned-card)
+ 1. [Delete an owned card](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards/#delete-an-owned-card)
