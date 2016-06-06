@@ -1,0 +1,81 @@
+![School Idol API - Owned cards endpoint](http://i.imgur.com/WHBXzTS.png)
+
+### See also: _[Full API Documentation](http://schoolido.lu/api/)_
+
+Objects
+-------
+
+| Name | Type | Example | Note |
+|------|------|---------|------|
+| :white_check_mark: `id` | Int | 1 | |
+| :white_check_mark: `owner_account` | String | 1 | ID of the account in which this card is stored. Get the full [Account object](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Accounts#objects) with `expand_owner`. Much slower. |
+| :white_check_mark: `card` | Int | 530 | ID of the card. Get the full [Card object](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Cards#objects) with `expand_card`. Much slower. |
+| :white_check_mark: `stored` | [Stored choices](#choices) | "Deck" | |
+| :white_check_mark: `idolized` | Boolean | true | |
+| :white_check_mark: `max_level` | Boolean | false | |
+| :white_check_mark: `max_bond` | Boolean | true | |
+| `expiration` | Date `yyyy-MM-dd'T'HH:mm:ssZZZZZ` | "2015-02-15T08:00:00Z" | Expiration of cards in the present box. UTC time zone. |
+| :white_check_mark: `skill` | Int | 8 | Default: 1. Max: 8. |
+
+##### Choices
+
+- __stored__: `Deck`, `Album`, `Box`, `Favorite`
+
+Methods
+-------
+
+### Get the list of owned cards
+
+```json
+GET http://schoolido.lu/api/owned cards/
+```
+
+###### Response
+
+[Paginated](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/LoveLive!-School-Idol-API#paginated) array of [Owned card object](#objects)
+
+###### Optional parameters for filtering
+
+| Name | Value | Note |
+|------|-------|------|
+| `owner_account` | Exact value | ID of the account in which the cards are stored |
+| `card` | Exact value | ID of the card |
+| `idolized` | Exact value | |
+| `stored` | Exact value | |
+| `max_level` | Exact value | |
+| `max_bond` | Exact value | |
+| `skill` | Exact value | Integer 1-8 |
+| `card__name` | Exact value | Name of the idol in the card |
+| `card__japanese_collection` | Exact value | |
+| `card__rarity` | Exact value | |
+| `card__attribute` | Exact value | |
+| `card__is_promo` | `True` or `False` | |
+| `card__is_special` | `True` or `False` | |
+| `card__japan_only` | `True` or `False` | |
+| `card__hp` | Exact value | |
+| `card__skill` | Exact value | `skill` field of the card |
+| `card__center_skill` | Exact value | |
+| `minimum_skill` | Int | |
+| `maximum_skill` | Int | |
+| `card__is_event` | `True` or `False` |
+
+###### Optional parameters to get more data
+
+| Name | Note |
+|------|------|
+| `expand_card` | Will return the full [Card object](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Cards#objects) in the `card` field. Much slower. |
+| `expand_owner` | Will return the full [Account object](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Accounts#objects) in the `owner_account` field. Much slower. |
+
+### Get an owned card by id
+
+```json
+GET http://schoolido.lu/api/ownedcards/{id}/
+```
+
+###### Response
+
+[Owned card object](#objects)
+
+###### Parameters
+
+See [Get the list of owned cards](#get-the-list-of-owned-cards).
