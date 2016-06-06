@@ -47,7 +47,7 @@ GET http://schoolido.lu/api/ownedcards/
 | `skill` | Exact value | Integer 1-8 |
 | `card__name` | Exact value | Name of the idol in the card |
 | `card__japanese_collection` | Exact value | |
-| `card__rarity` | Exact value | |
+| `card__rarity` | Exact value | Allow multiple values separated with a comma: `SR,UR` |
 | `card__attribute` | Exact value | |
 | `card__is_promo` | `True` or `False` | |
 | `card__is_special` | `True` or `False` | |
