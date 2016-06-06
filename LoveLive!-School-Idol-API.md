@@ -53,16 +53,18 @@ When you use the `ordering` parameter, you can specify multiple ordering fields 
 1. **[[Cached data|API Cached data]]**
 
 ###### School Idol Tomodachi Community
-1. [Get a __user__ by username](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#get-a-user-by-username)
-2. [Get the list of __users__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#get-the-list-of-users)
-3. [Get an __account__ by id](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#get-an-account-by-id)
-4. [Get the list of __accounts__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#get-the-list-of-accounts)
-5. [Get the list of __cards in account__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#get-the-list-of-cards-in-accounts)
-6. [Get a __card in account__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#get-a-card-in-account)
-7. [Get the list of __event participations__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#get-the-list-of-event-participations)
-8. [Get an __event participation__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#get-an-event-participation)
-9. [Get __activities__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#get-activities)
-10. [Get mobile apps information](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#get-mobile-apps-information)
+1. **[[Users|API Users]]**
+ 1. [Objects](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Users#objects)
+ 1. [Get the list of users](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Users#get-the-list-of-users)
+ 1. [Get a user by username](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Users#get-a-user-by-username)
+1. **[[Accounts|API Accounts]]**
+ 1. [Objects](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Accounts#objects)
+ 1. [Get the list of accounts](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Accounts#get-the-list-of-accounts)
+ 1. [Get an account by id](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Accounts#get-an-account-by-id)
+1. **[[Owned Cards|API Owned Cards]]**
+ 1. [Objects](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards#objects)
+ 1. [Get the list of owned cards](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards#get-the-list-of-owned-cards)
+ 1. [Get an owned card by id](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards#get-an-owned-card-by-id)
 
 ###### School Idol Tomodachi Authenticated methods
 
