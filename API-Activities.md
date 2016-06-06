@@ -66,7 +66,7 @@ GET http://schoolido.lu/api/activities/
 | Name | Value | Note |
 |------|-------|------|
 | `message_type` | [Message type choices](#choices) | |
-| `account` | Exact value | ID of the account |
+| `account` | Exact value | ID of the account. Allow multiple values separated with a comma: `1,2` |
 | `card` | Exact value | ID of the card (not owned card) |
 | `followed_by` | Exact value | Will return the activities of all the players that the player specified in `followed_by` follows. |
 
