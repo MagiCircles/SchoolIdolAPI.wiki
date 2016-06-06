@@ -106,16 +106,16 @@ POST http://schoolido.lu/api/ownedcards/
 
 ###### POST parameters
 
-| Name | Value | Default value |
-|------|-------|---------------|
-| `owner_account` | id of the account | *Required* |
-| `card` | id of the card | *Required* |
-| `stored` | [stored enum](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#enum-values-2) | Deck |
-| `idolized` | bool | False |
-| `max_level` | bool | False |
-| `max_bond` | bool | False | 
-| `skill` | skill level between 1 and 8 | 1 |
-| `expiration` | date time when a card in the present box expires | null |
+| Name | Value | Note | Default value |
+|------|-------|------|---------------|
+| `owner_account` | Exact value | id of the account | *Required* |
+| `card` | Exact value | id of the card | *Required* |
+| `stored` | Exact value | [Stored choices](#choices) | "Deck" |
+| `idolized` | `True` or `False` | | "False" |
+| `max_level` | `True` or `False` | | "False" |
+| `max_bond` | `True` or `False` | | "False" | 
+| `skill` | Exact value | Skill level between 1 and 8 | 1 |
+| `expiration` | Exact value | Date time when a card in the present box expires | null |
 
 ### Edit an owned card
 
@@ -131,12 +131,12 @@ PATCH http://schoolido.lu/api/ownedcards/{owned card id}/
 
 | Name | Value | Default value |
 |------|-------|---------------|
-| `stored` | [stored enum](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#enum-values-2) | Deck |
-| `idolized` | bool | False |
-| `max_level` | bool | False |
-| `max_bond` | bool | False | 
-| `skill` | skill level between 1 and 8 | 1 |
-| `expiration` | date time when a card in the present box expires | null |
+| `stored` | Exact value | [Stored choices](#choices) | "Deck" |
+| `idolized` | `True` or `False` | | "False" |
+| `max_level` | `True` or `False` | | "False" |
+| `max_bond` | `True` or `False` | | "False" | 
+| `skill` | Exact value | Skill level between 1 and 8 | 1 |
+| `expiration` | Exact value | Date time when a card in the present box expires | null |
 
 ### Delete an owned card
 
