@@ -1,3 +1,5 @@
+This endpoint returns a bunch of info that the server has in cache. It's much faster than any other API endpoint because it doesn't need to call the database.
+
 ## Objects
 
 | Name | Type | Example |
