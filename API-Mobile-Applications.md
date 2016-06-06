@@ -1,3 +1,7 @@
+![School Idol API - Authentication endpoint](http://i.imgur.com/NEQetvC.png)
+
+### See also: _[Full API Documentation](http://schoolido.lu/api/)_
+
 This endpoint returns a bunch of info that the server has in cache. It's much faster than any other API endpoint because it doesn't need to call the database.
 
 ## Objects
