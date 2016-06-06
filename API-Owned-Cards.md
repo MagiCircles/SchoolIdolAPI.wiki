@@ -129,14 +129,14 @@ PATCH http://schoolido.lu/api/ownedcards/{owned card id}/
 
 ###### POST parameters
 
-| Name | Value | Default value |
-|------|-------|---------------|
-| `stored` | Exact value | [Stored choices](#choices) | "Deck" |
-| `idolized` | `True` or `False` | | "False" |
-| `max_level` | `True` or `False` | | "False" |
-| `max_bond` | `True` or `False` | | "False" | 
-| `skill` | Exact value | Skill level between 1 and 8 | 1 |
-| `expiration` | Exact value | Date time when a card in the present box expires | null |
+| Name | Value | Note |
+|------|-------|------|
+| `stored` | Exact value | [Stored choices](#choices) |
+| `idolized` | `True` or `False` | |
+| `max_level` | `True` or `False` | |
+| `max_bond` | `True` or `False` | |
+| `skill` | Exact value | Skill level between 1 and 8 |
+| `expiration` | Exact value | Date time when a card in the present box expires |
 
 ### Delete an owned card
 
