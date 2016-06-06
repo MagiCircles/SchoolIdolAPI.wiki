@@ -186,7 +186,7 @@ If you need something else, just [[tell me|Contact us]]!
 
 #### Discuss this update
 
-Tell us what you think, if you have any problem or if you need something else on [Twitter](), [Reddit](https://www.reddit.com/r/SchoolIdolFestival/comments/4mux5r/school_idol_api_big_update_authentication/) or [School Idol Tomodachi](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Changelog).
+Tell us what you think, if you have any problem or if you need something else on [Twitter](https://twitter.com/schoolidolapi/status/739910137452711936), [Reddit](https://www.reddit.com/r/SchoolIdolFestival/comments/4mux5r/school_idol_api_big_update_authentication/) or [School Idol Tomodachi](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Changelog).
 
 ***
 
