@@ -46,7 +46,7 @@ The link types can be:
 
 ##### Choices
 
-- __stored__: `Deck`, `Album`, `Box`, `Favorite`
+- __message type__: `Added a card`, `Idolized a card`, `Rank Up`, `Ranked in event`, `Verified`, `Trivia`, `Custom`
 
 Methods
 -------
