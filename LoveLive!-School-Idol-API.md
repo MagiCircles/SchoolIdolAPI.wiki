@@ -57,6 +57,9 @@ When you use the `ordering` parameter, you can specify multiple ordering fields 
  1. [Objects](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Users#objects)
  1. [Get the list of users](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Users#get-the-list-of-users)
  1. [Get a user by username](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Users#get-a-user-by-username)
+ 1. [Get the authenticated user](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Users/#get-the-authenticated-user)
+ 1. [Follow a user](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Users/#follow-a-user)
+ 1. [Unfollow a user](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Users/#unfollow-a-user)
 1. **[[Accounts|API Accounts]]**
  1. [Objects](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Accounts#objects)
  1. [Get the list of accounts](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Accounts#get-the-list-of-accounts)
@@ -65,6 +68,10 @@ When you use the `ordering` parameter, you can specify multiple ordering fields 
  1. [Objects](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards#objects)
  1. [Get the list of owned cards](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards#get-the-list-of-owned-cards)
  1. [Get an owned card by id](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards#get-an-owned-card-by-id)
+ 1. [Add an owned card](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards/#add-an-owned-card)
+ 1. [Edit an owned card](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards/#edit-an-owned-card)
+ 1. [Note regarding adding/editing owned cards](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards/#note-regarding-adding-editing-owned-cards)
+ 1. [Delete an owned card](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards/#delete-an-owned-card)
 1. **[[Activities|API Activities]]**
  1. [Objects](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Activities#objects)
  1. [Get the list of activities](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Activities#get-the-list-of-activities)
@@ -73,15 +80,10 @@ When you use the `ordering` parameter, you can specify multiple ordering fields 
  1. [Objects](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Mobile-Applications#objects)
  1. [Get Android app information](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Mobile-Applications#get-android-app-information)
 
-###### School Idol Tomodachi Authenticated methods
+###### Authentication
 
-1. [Get your access and authenticate](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-School-Idol-Tomodachi-Authenticated#get-your-access)
-2. [Get the __authenticated user__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-School-Idol-Tomodachi-Authenticated#get-the-authenticated-user)
-3. [Add a __card in account__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-School-Idol-Tomodachi-Authenticated#add-a-card-in-account)
-4. [Edit a __card in account__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-School-Idol-Tomodachi-Authenticated#edit-a-card-in-account)
-5. [Delete a __card in account__](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-School-Idol-Tomodachi-Authenticated#delete-a-card-in-account)
-6. [__Follow__ a user](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-School-Idol-Tomodachi-Authenticated#follow-a-user)
-7. [__Unfollow__ a user](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-School-Idol-Tomodachi-Authenticated#unfollow-a-user)
+1. [[Get your access|API Authentication]]
+1. [Learn more about authentication](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Authentication)
 
 ## API Updates
 
