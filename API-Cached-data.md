@@ -1,3 +1,5 @@
+![School Idol API - Authentication endpoint](http://i.imgur.com/t1Xz2GD.png)
+
 ### See also: _[Full API Documentation](http://schoolido.lu/api/)_
 
 ```json
