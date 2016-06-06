@@ -1,3 +1,5 @@
+### See also: _[Full API Documentation](http://schoolido.lu/api/)_
+
 ```json
 GET http://schoolido.lu/api/cacheddata/
 ```
