@@ -69,7 +69,9 @@ When you use the `ordering` parameter, you can specify multiple ordering fields 
  1. [Objects](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Activities#objects)
  1. [Get the list of activities](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Activities#get-the-list-of-activities)
  1. [Get an activity by id](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Activities#get-an-activity-by-id)
-1. [[Mobile Apps information|API Mobile Applications]]
+1. **[[Mobile Apps information|API Mobile Applications]]**
+ 1. [Objects](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Mobile-Applications#objects)
+ 1. [Get Android app information](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Mobile-Applications#get-android-app-information)
 
 ###### School Idol Tomodachi Authenticated methods
 
