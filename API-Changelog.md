@@ -18,6 +18,8 @@ Summary:
 - New Activities endpoint
 - New "cached data" endpoint
 
+Note that there is no retro-compatibility issues in this update since nothing has been removed, it just adds new things.
+
 #### Authentication is now open!
 
 You can now **[apply](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Authentication)** to get a client ID/Secret and start making authenticated API calls. You'll have to follow the [documented OAuth2 scenario](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Authentication#authentication).
@@ -49,10 +51,11 @@ New **fields** in cards objects:
 - `ranking_attribute`
 - `ranking_rarity`
 - `ranking_special`
+- (in mini event object) `translated_name` (localized)
 
 New parameters to **filter** the results:
 
-- `translated_collection`
+- `translated_collection` (localized)
 - `japan_only`
 - `idol_year`
 - `idol_sub_unit`
@@ -64,21 +67,49 @@ New parameters to **filter** the results:
 
 Filter `rarity` now allows multiple rarities.
 
+Field `center_skill_details` and `translated_collection` are now localized.
+
 Please refer to the [[full documentation|API Cards]] to learn more about the new parameters and fields.
+
+#### **Idols endpoint**
+
+New parameters to **filter** the results:
+
+- `japanese_name`
+
+Field `year`, `favorite_food`, `least_favorite_food`, `summary` and `hobbies` are now localized.
+
+Please refer to the [[full documentation|API Idols]] to learn more about this endpoint.
 
 #### **Events endpoint**
 
 New **fields** in events objects:
 
 - `website_url`
+- `translated_name`
 
 New parameters to **filter** the results:
 
 - `idol`
 - `is_english`
+- `main_unit`
+- `skill`
+- `attribute`
+
+Field `note` is now localized.
 
 Please refer to the [[full documentation|API Events]] to learn more about the new parameters and fields.
 
+#### **Songs endpoint**
+
+New **fields** in users objects:
+- `translated_name` (localized)
+
+New parameters to **filter** the results:
+
+- `romaji_name`
+
+Please refer to the [[full documentation|API Songs]] to learn more about the new parameters and fields.
 #### **Users endpoint**
 
 New **fields** in users objects:
@@ -112,6 +143,7 @@ New parameters to **filter** the results:
 - `owner__preferences__status`
 - `center_card_attribute`
 - `center__card__rarity`
+- `center__card__id`
 
 Please refer to the [[full documentation|API Accounts]] to learn more about the new parameters and fields.
 
@@ -123,7 +155,7 @@ Please refer to the [[full documentation|API Owned Cards]] to learn more about t
 
 #### **New Activities endpoint**
 
-**Fields**:  `id`, `avatar`, `account`, `last_update`, `message`, `html_message`, `message_type`, `figure`, `website_url`.
+**Fields**:  `id`, `avatar`, `account`, `last_update`, `message` (localized), `html_message` (localized), `message_type`, `figure`, `website_url`.
 
 **Filters**: `card`, `message_type`, `followed_by`, `account` (allows multiple).
 
@@ -155,6 +187,8 @@ If you need something else, just [[tell me|Contact us]]!
 #### Discuss this update
 
 Tell us what you think, if you have any problem or if you need something else on [Twitter](), [Reddit]() or [School Idol Tomodachi].
+
+***
 
 April 19th 2016
 ---
