@@ -98,3 +98,54 @@ GET http://schoolido.lu/api/users/{username}/
 ###### Parameters
 
 See [Get the list of users](#get-the-list-of-users).
+
+Authenticated methods
+-------
+
+### See also: _[Authentication](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Authentication/)_
+
+### Get the authenticated user
+
+```json
+GET http://schoolido.lu/api/users/me/
+```
+
+###### Response
+
+[User object](#objects)
+
+###### Parameters
+
+See [Get the list of users](#get-the-list-of-users).
+
+### Follow a user
+
+```json
+POST http://schoolido.lu/api/users/{username}/follow/
+```
+
+###### Response
+
+```json
+{"follow": "followed"}
+```
+
+###### Parameters
+
+No parameter.
+
+### Unfollow a user
+
+```json
+DELETE http://schoolido.lu/api/users/{username}/follow/
+```
+
+###### Response
+
+```json
+{"follow": "unfollowed"}
+```
+
+###### Parameters
+
+No parameter.
