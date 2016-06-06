@@ -125,3 +125,39 @@ GET http://schoolido.lu/api/accounts/{id}/
 ###### Parameters
 
 See [Get the list of accounts](#get-the-list-of-accounts).
+
+### Like an activity
+
+```json
+POST http://schoolido.lu/api/activities/{id}/like/
+```
+
+###### Response
+
+```json
+{'like': 'liked'}
+```
+
+If the activity has already been liked, it will not do anything but still return the same response.
+
+###### Parameters
+
+No parameter.
+
+### Unlike an activity
+
+```json
+DELETE http://schoolido.lu/api/activities/{id}/like/
+```
+
+###### Response
+
+```json
+{'like': 'unliked'}
+```
+
+If the activity has not been liked, it will not do anything but still return the same response.
+
+###### Parameters
+
+No parameter.
