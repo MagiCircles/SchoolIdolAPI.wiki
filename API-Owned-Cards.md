@@ -79,3 +79,75 @@ GET http://schoolido.lu/api/ownedcards/{id}/
 ###### Parameters
 
 See [Get the list of owned cards](#get-the-list-of-owned-cards).
+
+Authenticated methods
+-------
+
+### See also: _[Authentication](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Authentication/)_
+
+#### Note regarding adding/editing owned cards
+
+- A promo card will always be idolized
+- A special card will never be idolized
+- Non idolized cards will never be max bonded or max leveled
+- Cards in album will always have a skill level 1
+
+The owned card objects will always respect these rules. Attempting to change one of these behaviors will not work, but you will not receive an error. Therefore, it's recommended to update your full objects when you receive a response (and not just what you edited) to make sure it really corresponds to what's in database.
+
+### Add an owned card
+
+```json
+POST http://schoolido.lu/api/ownedcards/
+```
+
+###### Response
+
+[Owned card object](#objects)
+
+###### POST parameters
+
+| Name | Value | Default value |
+|------|-------|---------------|
+| `owner_account` | id of the account | *Required* |
+| `card` | id of the card | *Required* |
+| `stored` | [stored enum](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#enum-values-2) | Deck |
+| `idolized` | bool | False |
+| `max_level` | bool | False |
+| `max_bond` | bool | False | 
+| `skill` | skill level between 1 and 8 | 1 |
+| `expiration` | date time when a card in the present box expires | null |
+
+### Edit an owned card
+
+```json
+PATCH http://schoolido.lu/api/ownedcards/{owned card id}/
+```
+
+###### Response
+
+[Owned card object](#objects)
+
+###### POST parameters
+
+| Name | Value | Default value |
+|------|-------|---------------|
+| `stored` | [stored enum](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API---School-Idol-Tomodachi#enum-values-2) | Deck |
+| `idolized` | bool | False |
+| `max_level` | bool | False |
+| `max_bond` | bool | False | 
+| `skill` | skill level between 1 and 8 | 1 |
+| `expiration` | date time when a card in the present box expires | null |
+
+### Delete an owned card
+
+```json
+DELETE http://schoolido.lu/api/ownedcards/{owned card id}/
+```
+
+###### Response
+
+`204 NO CONTENT` with an empty body.
+
+###### Parameters
+
+No parameter.
