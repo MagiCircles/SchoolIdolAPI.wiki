@@ -72,9 +72,7 @@ GET http://schoolido.lu/api/users/
 | `preferences__color` | Exact value | |
 | `preferences__location` | Exact value | |
 | `preferences__private` | `True` or `False` | |
-| `name` | `True` or `False` | |
-| `name` | `True` or `False` | |
-| `name` | `True` or `False` | |
+| `liked_activity` | Int | ID of an activity |
 | `followed_by` | Username | |
 | `following` | Username | |
 
