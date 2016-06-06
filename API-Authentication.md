@@ -140,3 +140,6 @@ Methods are added when people ask for them, so if there's something that you can
  1. [Add an owned card](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards/#add-an-owned-card)
  1. [Edit an owned card](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards/#edit-an-owned-card)
  1. [Delete an owned card](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards/#delete-an-owned-card)
+1. **[[Activities|API Activities]]**
+ 1. [Like an activity](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Activities#like-an-activity)
+ 1. [Unlike an activity](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Activities#unlike-an-activity)
