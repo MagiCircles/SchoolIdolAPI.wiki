@@ -23,7 +23,7 @@ Requirements:
 
 How?
 
-- Once you're done drawing the chibi character, [[Contact us]] to send us the picture.
+- Once you're done drawing the chibi character, [[Contact us]] to send us the picture and your School Idol Tomodachi username (to credit you).
 - You can send multiple drawings if you want, there's no limit.
 
 Submit a Special Contest banner
