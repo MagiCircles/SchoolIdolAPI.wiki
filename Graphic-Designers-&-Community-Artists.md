@@ -26,6 +26,25 @@ How?
 - Once you're done drawing the chibi character, [[Contact us]] to send us the picture and your School Idol Tomodachi username (to credit you).
 - You can send multiple drawings if you want, there's no limit.
 
+#### List of idols that need a chibi drawing
+
+- [Shiraki Nagi](http://schoolido.lu/idol/Shiraki Nagi/)
+- [Kikuchi Akemi](http://schoolido.lu/idol/Kikuchi Akemi/)
+- [Maria](http://schoolido.lu/idol/Maria/)
+- [Shimozono Saki](http://schoolido.lu/idol/Shimozono Saki/)
+- [Sugisaki Aya](http://schoolido.lu/idol/Sugisaki Aya/)
+- [Tsukishima Yuuka](http://schoolido.lu/idol/Tsukishima Yuuka/)
+- [Yuuki Sana](http://schoolido.lu/idol/Yuuki Sana/)
+- [Honoka's Mother](http://schoolido.lu/idol/Honoka's Mother/)
+- [Maki's Mother](http://schoolido.lu/idol/Maki's Mother/)
+- [Miyama Satoko](http://schoolido.lu/idol/Miyama Satoko/)
+- [Nico's Mother](http://schoolido.lu/idol/Nico's Mother/)
+- [Yamada Hiroko](http://schoolido.lu/idol/Yamada Hiroko/)
+- [Yamauchi Nanako](http://schoolido.lu/idol/Yamauchi Nanako/)
+- [Yazawa Cotarou](http://schoolido.lu/idol/Yazawa Cotarou/)
+
+Note: You can submit a chibi drawing of any character, even if someone else already submitted a drawing.
+
 Submit a Special Contest banner
 ==
 
