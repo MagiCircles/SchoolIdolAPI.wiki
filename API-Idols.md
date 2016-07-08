@@ -11,6 +11,7 @@ Objects
 | `japanese_name` | String | "絢瀬 絵里" | |
 | `main` | Boolean | true | |
 | `age` | Int | 17 | |
+| `school` | String | "Otonokizaka Academy" | |
 | `birthday` | Date `MM-dd` | "10-21" | |
 | `astrological_sign` | String | "Libra" | |
 | `blood` | String | "B" | |
@@ -63,10 +64,13 @@ GET http://schoolido.lu/api/idols/
 | `search` | Free search term, break terms with spaces. | Will search through `name`, `japanese_name`, `birthday`, `measurements`, `favorite_food`, `least_favorite_food`, `hobbies`, `cv`, `cv_nickname`, `cv_twitter`, `cv_instagram`, `summary` |
 | `japanese_name` | Exact value | |
 | `age` | Exact value | |
+| `school` | Exact value | |
 | `astrological_sign` | Exact value | |
 | `blood` | Exact value | |
 | `attribute` | Exact value | |
 | `year` | Exact value | |
+| `main_unit` | Exact value | |
+| `sub_unit` | Exact value | |
 | `main` | `True` or `False` | |
 | `card__is_special` | `True` or `False` | Whether or not all the cards of this idol are special |
 
