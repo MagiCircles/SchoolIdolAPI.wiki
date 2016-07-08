@@ -8,6 +8,8 @@ GET http://schoolido.lu/api/cacheddata/
 
 This endpoint returns a bunch of info that the server has in cache. It's much faster than any other API endpoint because it doesn't need to call the database.
 
+**Note:** We only update the API depending on what people need. We may have more data in cache that you might be interested in getting faster with this endpoint. [[Contact us]].
+
 ##### Response
 
 | Name | Type | Note |
