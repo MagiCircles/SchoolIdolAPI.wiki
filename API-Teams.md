@@ -12,7 +12,7 @@ Objects
 | `id` | Int | 1 | |
 | `name` | String | "Hanayo <3" | |
 | `owner_account` | Int | 1 | id of the account |
-| `members` | Array of [Owned card](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards#objects) or null | | |
+| `members` | Array of [Owned card](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards#objects) or null | | Will always contain exactly 9 items |
 
 Methods
 -------
