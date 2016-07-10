@@ -64,6 +64,7 @@ When you use the `ordering` parameter, you can specify multiple ordering fields 
  1. [Objects](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Accounts#objects)
  1. [Get the list of accounts](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Accounts#get-the-list-of-accounts)
  1. [Get an account by id](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Accounts#get-an-account-by-id)
+ 1. [Edit an account](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Accounts#edit-an-account)
 1. **[[Owned Cards|API Owned Cards]]**
  1. [Objects](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards#objects)
  1. [Get the list of owned cards](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards#get-the-list-of-owned-cards)
