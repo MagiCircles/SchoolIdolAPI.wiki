@@ -161,39 +161,3 @@ PATCH http://schoolido.lu/api/accounts/{account id}/
 | `tickets` | Exact value (int) | |
 | `vouchers` | Exact value (int) | |
 | `bought_loveca` | Exact value (int) | |
-
-### Like an activity
-
-```json
-POST http://schoolido.lu/api/activities/{id}/like/
-```
-
-###### Response
-
-```json
-{"like": "liked"}
-```
-
-If the activity has already been liked, it will not do anything but still return the same response.
-
-###### Parameters
-
-No parameter.
-
-### Unlike an activity
-
-```json
-DELETE http://schoolido.lu/api/activities/{id}/like/
-```
-
-###### Response
-
-```json
-{"like": "unliked"}
-```
-
-If the activity has not been liked, it will not do anything but still return the same response.
-
-###### Parameters
-
-No parameter.
