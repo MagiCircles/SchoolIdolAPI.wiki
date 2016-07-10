@@ -72,6 +72,13 @@ When you use the `ordering` parameter, you can specify multiple ordering fields 
  1. [Edit an owned card](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards/#edit-an-owned-card)
  1. [Note regarding adding/editing owned cards](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards/#note-regarding-adding-editing-owned-cards)
  1. [Delete an owned card](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards/#delete-an-owned-card)
+1. **[[Teams|API Teams]]**
+ 1. [Objects](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Teams#objects)
+ 1. [Get the list of teams](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Teams#get-the-list-of-teams)
+ 1. [Get a team by id](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Teams#get-a-team-by-id)
+ 1. [Add a team](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Teams/#add-a-team)
+ 1. [Edit a team](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Teams/#edit-a-team)
+ 1. [Delete a team](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Teams/#delete-a-team)
 1. **[[Activities|API Activities]]**
  1. [Objects](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Activities#objects)
  1. [Get the list of activities](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Activities#get-the-list-of-activities)
