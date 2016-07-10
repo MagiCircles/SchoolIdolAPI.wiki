@@ -126,6 +126,42 @@ GET http://schoolido.lu/api/accounts/{id}/
 
 See [Get the list of accounts](#get-the-list-of-accounts).
 
+Authenticated methods
+-------
+
+### See also: _[Authentication](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Authentication/)_
+
+### Edit an account
+
+```json
+PATCH http://schoolido.lu/api/accounts/{account id}/
+```
+
+###### Response
+
+[Account object](#objects)
+
+###### POST parameters
+
+| Name | Value | Note |
+|------|-------|------|
+| `nickname` | Exact value (string) | |
+| `friend_id` | Exact value (int) | |
+| `accept_friend_requests` | Exact value (`True` or `False`) | |
+| `device` | Exact value (string) | |
+| `play_with` | Exact value ([Play with choices](#choices)) | |
+| `language` | Exact value ([Language choices](#choices)) | |
+| `os` | Exact value ([OS choices](#choices)) | |
+| `center` | Exact value | id of the owned card |
+| `rank` | Exact value (int) | |
+| `starter` | Exact value | id of the card, starter cards only |
+| `loveca` | Exact value (int) | |
+| `friend_points` | Exact value (int) | |
+| `g` | Exact value (int) | |
+| `tickets` | Exact value (int) | |
+| `vouchers` | Exact value (int) | |
+| `bought_loveca` | Exact value (int) | |
+
 ### Like an activity
 
 ```json
