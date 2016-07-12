@@ -37,7 +37,7 @@ GET http://schoolido.lu/api/teams/
 #### Get a team by id
 
 ```json
-GET http://schoolido.lu/api/teams/{name}/
+GET http://schoolido.lu/api/teams/{id}/
 ```
 
 ###### Response
