@@ -133,3 +133,4 @@ See also: [[API Changelog]]
 | [Sukutomo iOs app](https://github.com/SchoolIdolTomodachi/Sukutomo-iOs) _coming soon_ | [db0](http://schoolido.lu/user/db0/) |
 | [SIF Cards Tier List](http://sif.artonico.com/) | [artonico](http://schoolido.lu/user/artonico/) |
 | [LoveLive+ Android app](https://github.com/Kevin170113664/lovelive_rock) | [Kevin170113664](https://twitter.com/Kevin170113664/) |
+| [Waifu Simulator](https://llsif-waifu-sim.github.io/) | [vanstorm9](https://www.reddit.com/user/vanstorm9/submitted/) |
