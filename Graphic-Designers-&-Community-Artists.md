@@ -29,8 +29,6 @@ How?
 #### List of idols that need a chibi drawing
 
 - [Shiraki Nagi](http://schoolido.lu/idol/Shiraki Nagi/)
-- [Kikuchi Akemi](http://schoolido.lu/idol/Kikuchi Akemi/)
-- [Maria](http://schoolido.lu/idol/Maria/)
 - [Shimozono Saki](http://schoolido.lu/idol/Shimozono Saki/)
 - [Sugisaki Aya](http://schoolido.lu/idol/Sugisaki Aya/)
 - [Tsukishima Yuuka](http://schoolido.lu/idol/Tsukishima Yuuka/)
