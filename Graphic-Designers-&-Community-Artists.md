@@ -31,7 +31,6 @@ How?
 - [Shiraki Nagi](http://schoolido.lu/idol/Shiraki Nagi/)
 - [Shimozono Saki](http://schoolido.lu/idol/Shimozono Saki/)
 - [Sugisaki Aya](http://schoolido.lu/idol/Sugisaki Aya/)
-- [Tsukishima Yuuka](http://schoolido.lu/idol/Tsukishima Yuuka/)
 - [Yuuki Sana](http://schoolido.lu/idol/Yuuki Sana/)
 - [Honoka's Mother](http://schoolido.lu/idol/Honoka's Mother/)
 - [Maki's Mother](http://schoolido.lu/idol/Maki's Mother/)
