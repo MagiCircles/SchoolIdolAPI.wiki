@@ -77,4 +77,4 @@ See [Get the list of events](#get-the-list-of-events).
 See also
 ===
 
-- [Handling combined events in English version](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Cards#handling-combined-events-in-english-version)
+- [Handling the cards of the combined events in English version](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Cards#handling-combined-events-in-english-version)
