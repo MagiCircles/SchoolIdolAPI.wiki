@@ -37,6 +37,7 @@ When you use the `ordering` parameter, you can specify multiple ordering fields 
  1. [Get the list of cards](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Cards#get-the-list-of-cards)
  1. [Get a card by id](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Cards#get-a-card-by-id)
  1. [Get only card ids](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Cards#get-only-card-ids)
+ 1. [Handling combined events in English version](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Cards#handling-combined-events-in-english-version)
 1. **[[Idols|API Idols]]**
  1. [Objects](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Idols#objects)
  1. [Get the list of idols](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Idols#get-the-list-of-idols)
