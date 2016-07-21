@@ -119,7 +119,9 @@ GET http://schoolido.lu/api/cards/
 | Name | Value | Note |
 |------|-------|------|
 | `search` | Free search term, break terms with spaces. | Will search through `name`, `japanese_name`, `skill`, `japanese_skill`, `skill_details`, `japanese_skill_details`, `center_skill`, `japanese_center_skill`, `japanese_center_skill_details`, `japanese_collection`, `promo_item`, `event__english_name`, `event__japanese_name` |
-| `name` | Exact value | |
+| `ids` | List of card ids separated with a comma | |
+| `name` | Exact value | Allow multiple values with a comma: `Kousaka Honoka,Koizumi Hanayo` |
+| `japanese_name` | Exact value | Of the idol in the idol object |
 | `rarity` | Exact value | Allow multiple values separated with a comma: `SR,UR` |
 | `attribute` | Exact value | |
 | `japanese_collection` | Exact value | |
@@ -128,6 +130,12 @@ GET http://schoolido.lu/api/cards/
 | `center_skill` | Exact value | |
 | `translated_collection` | Exact value | has to be in English |
 | `idol_year` | Exact value | |
+| `idol_main_unit` | Exact value | Allow multiple values separated with a comma: `μ's,A-RISE` |
+| `idol_sub_unit` | Exact value | |
+| `idol_school` | Exact value | |
+| `event_japanese_name` | Exact value | |
+| `event_english_name` | Exact value | |
+| `ur_pair_name` | Exact value | |
 | `japan_only` | `True` or `False` | |
 | `is_promo` | `True` or `False` | |
 | `is_special` | `True` or `False` | |
