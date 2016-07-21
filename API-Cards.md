@@ -173,3 +173,16 @@ It's not paginated, so you get all the results at once.
 All search, filter and order parameters of [Get the list of cards](#get-the-list-of-cards) work here as well.
 
 _[Full API Documentation](http://schoolido.lu/api/)_
+
+Handling combined events in English version
+===
+
+Cards not only contain an `event` field, but also an `other_event` field. This corresponds to the event in which the card has been released in English version.
+
+When you filter the cards of an event, it will filter through `event` and `other_event`.
+
+For example, if you filter the cards of the event `Medley Festival Round 6`, you will get 4 results: the N and SR of the original Japanese Event, and the N and SR that were added to that event in the English version.
+
+- If you only want to consider the events of the Japanese version, make sure you only show the cards that have this event in `event`, and ignore the ones that don't. Ignore `other_event` in general.
+- If you only want to consider the events of the English version, since some events are going to be skipped (in our example, `Medley Festival Round 7` will never happen in English version), you can either check that `english_beginning` is in the event, or you can filter using the English name of the event - `Round 6 MEDLEY FESTIVAL` for example.
+- If you want to consider both, just make sure you show a visible sign that the card is only in the event for the English version. [Example](http://schoolido.lu/events/Medley%20Festival%20Round%206/)
