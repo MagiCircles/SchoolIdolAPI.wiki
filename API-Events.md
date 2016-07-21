@@ -71,3 +71,10 @@ GET http://schoolido.lu/api/events/{japanese_name}/
 ###### Parameters
 
 See [Get the list of events](#get-the-list-of-events).
+
+***
+
+See also
+===
+
+- [Handling combined events in English version](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Cards#handling-combined-events-in-english-version)
