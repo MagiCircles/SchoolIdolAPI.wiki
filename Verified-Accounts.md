@@ -42,6 +42,8 @@ However, if your rank jumps too fast or you get too many URs at once, we might a
 
 It completely depends on how many people asked to be verified. We do our best to verify you as soon as possible, but we sometimes get overwhelmed with requests. If you return to the page in which you sent your verification, you will see your estimated position in the queue and the estimated time it will take.
 
+_See also [Gold verification: How long will you keep my account after you transfer it?](#how-long-will-you-keep-my-account-after-you-transfer-it)_
+
 #### What if I get new SRs or I rank up after I send my verification request but before I get verified?
 
 No worries, we check that the extra cards were added after the date of your request and we allow a reasonable amount of extra levels.
@@ -97,6 +99,10 @@ We have an iPhone and an Android phone to verify your accounts, so you will not 
 - iOs EN: iPhone 5
 
 ![test devices](https://pbs.twimg.com/media/CB0Zqw6UkAE2ZHf.jpg)
+
+#### How long will you keep my account after you transfer it?
+
+Between 2 minutes and 1 hour, depending on how accurate your cards were. When we have to fix a lot of mistakes and add/remove a lot of cards, it takes us much longer than if you were to do it, because the interface is different. So if you want to get it back as soon as possible, make sure you [[double-check your cards|How to check that you entered all your cards?]] before sending your request.
 
 #### Note about transfer codes
 
