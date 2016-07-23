@@ -9,7 +9,7 @@ There are 3 types of verifications:
 
 To get verified, log in [School Idol Tomodachi](http://schoolido.lu/), [click here](http://schoolido.lu/edit/?verification#editaccounts) then click on the account you would like to verify, select your verification type and follow the instructions.
 
-If your rank is above 200, set it at 199 before asking for your verification.
+If your rank is above 200, set it at 195 before asking for your verification.
 
 ***
 
