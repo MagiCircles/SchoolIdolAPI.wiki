@@ -11,6 +11,7 @@ Objects
 | `romaji_name` | String | "Torikoriko PLEASE!!" | |
 | `translated_name` | Localized string | "Please Let Me Capture Your Heart!!" | If the language is not `en`, songs with English names will get a translation here. |
 | `attribute` | [Attribute choices](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Cards#choices) | "Pure" | |
+| `main_unit` | String | "Aqours" | |
 | `BPM` | Int | 140 | |
 | `time` | Int | 103 | |
 | `event` | String | null | Will contain a string when the song is from and event, otherwise null. To get the full [Event object](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Events#objects), use the parameter `expand_event` (much slower). |
@@ -27,6 +28,8 @@ Objects
 | `expert_difficulty` | Int | 9 | |
 | `expert_random_difficulty` | Int | 9 | |
 | `expert_notes` | Int | 439 | |
+| `master_difficulty` | Int | 11 | |
+| `master_notes` | Int | 697 | |
 | `available` | Boolean | true | |
 | `itunes_id` | Int | 1113388224 | See [Use itunes ID to play a preview of the songs](#use-itunes-id-to-play-a-preview-of-the-songs) |
 | `website_url` | URL | "http://schoolido.lu/songs/%E3%83%88%E3%83%AA%E3%82%B3%E3%83%AA%E3%82%B3PLEASE%E2%80%BC%EF%B8%8E/" | |
