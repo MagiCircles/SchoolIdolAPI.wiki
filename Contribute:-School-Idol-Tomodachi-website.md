@@ -36,10 +36,15 @@ pip install -r requirements.txt
 # Create tables, initialize database
 python manage.py migrate
 
-# Fill database with cards
-python manage.py importcards noimages
-# The `noimages` option will prevent downloading all the images, which may take hours.
-# You can omit this option if what you're doing requires images.
+# Fill database with data from the prod site
+python manage.py quickupdate idols
+python manage.py quickupdate events
+python manage.py quickupdate songs
+python manage.py quickupdate cards
+python manage.py update_cards_join_cache
+
+# Generate the generated settings
+python manage.py generate_settings
 
 # Compile localized messages
 python manage.py compilemessages
