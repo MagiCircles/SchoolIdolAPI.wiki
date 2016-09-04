@@ -195,7 +195,8 @@ If you think someone would be a great staff member, please refer them! We might 
    Staff roles for that person: 
    Why do you think this person should join the staff?: 
    References about you: 
+   References about them: 
    ```
-  **References about you:** What are your previous/current experiences as an admin, moderator or middleman in the LLSIF community or similar? Provide links supporting your experiences. Anything else that proves you are trustworthy should be here as well.
+  **References about you/them:** What are your/their previous/current experiences as an admin, moderator or middleman in the LLSIF community or similar? Provide links supporting your/their experiences. Anything else that proves you/they are trustworthy should be here as well.
 
 2. You may send multiple referrals if you want!
