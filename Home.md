@@ -28,6 +28,7 @@
 - [[What should I do if I see an activity that I don't like?]]
 - [[How to post an activity?]]
 - [[How to add a picture to your activity?]]
+- [[Markdown]]
 
 ## School Idol Tomodachi Events
 
