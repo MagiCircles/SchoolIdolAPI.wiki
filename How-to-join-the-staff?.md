@@ -5,10 +5,11 @@ Open Staff Positions
 
 ### Basic requirements
 
-- Previous experience as an admin, moderator or middleman in the LLSIF community or similar
+- Previous experience as an admin, moderator, middleman or anything else in the LLSIF community or similar
+- People who can recommend you, preferably with previous experience as admin, moderator, middlemen or anything else in the LLSIF community
 - A good knowledge of LLSIF and the collections of cards
 - A bit of time to spend being a staff every week
-- A Twitter that accepts direct messages, a Facebook messenger or an email address that **you read on a daily basis**
+- A Twitter that accepts direct messages that **you read on a daily basis**
 - A serious sense of responsibility: never leave for weeks without telling us
 - A profile on School Idol Tomodachi
 - Good English writing skills (mostly informal/friendly, but spell/grammar checked)
@@ -22,6 +23,7 @@ Open Staff Positions
 Keep yourself updated with the latest LLSIF news and post tweets on our Twitter account: [@schoolidolu](http://twitter.com/schoolidolu). Read the full role description [here](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/Community-Manager#twitter).
 
 Requirements:
+- Referrals
 - Be a very active Twitter user with strong knowledge of communication on Twitter
 - Graphic design skills appreciated (see [Graphic Designer](#graphic-designer-1-needed))
 
@@ -30,10 +32,11 @@ Requirements:
 Keep yourself updated with the latest LLSIF news and post on our Tumblr: [sukutomo](http://sukutomo.tumblr.com/). Read the full role description [here](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/Community-Manager#tumblr).
 
 Requirements:
+- Referrals
 - Be an active Tumblr user with strong knowledge of communication on Tumblr
 - Strong knowledge of the Tumblr community (kind of people, latest trends)
 
-##### __External Community manager__ [1 needed]
+##### __External Community manager__ [3 needed]
 
 - Post news about School Idol Tomodachi on various other communities ([[see Community manager detailed roles|Community Manager]]). Shouldn't be more than 1-2 per week!
 
@@ -41,12 +44,17 @@ Requirements:
  - [Facebook group](https://www.facebook.com/groups/293090280852174/)
  - [Otonokizaka Forum](http://otonokizaka.org/)
 
-##### __Graphic Designer__ [3 needed]
+
+Requirements:
+- Referrals
+- Be an active members on various LLSIF communities
+
+##### __Graphic Designer__ [∞ needed]
 
 Design banners and various images asked by the Community Managers above.
 
 Requirements:
-- Graphic design software (Photoshop, Gimp, Paint.NET, Pixlr or you name it)
+- Graphic design software (Photoshop, Gimp, Paint.NET, Pixlr, Pixelmator or you name it)
 - Work fast (some things need to be announced within the next hour!) - but don't worry, we'll do our best to ask you most images in advance
 
 ##### __Japanese speaker__ [3 needed]
@@ -61,45 +69,44 @@ Requirements:
 
 ##### ![silver](http://i.imgur.com/gKH6quR.png?1) __Silver Verifications__ [2 needed]
 
-Give a cute little silver star to School Idol Tomodachi community members. Compare in-game screenshots with a School Idol Tomodachi account and add/remove cards if necessary.
+Give a cute little silver star to School Idol Tomodachi community members. Compare in-game screenshots with a School Idol Tomodachi account and add/remove cards if necessary. [[Learn more about verifications|Verified Accounts]]
 
 Requirements:
+- Referrals
 - A large screen (> 1200px)
 
 ##### __Bronze Verifications__ [0 needed]
 
-Allow our high ranked players to set their rank above 200 and join the leaderboard without getting a visible sign of verification. Enter their friend ID in your own game account to check if the account exists and the rank is correct.
+Allow our high ranked players to set their rank above 200 and join the leaderboard without getting a visible sign of verification. Enter their friend ID in your own game account to check if the account exists and the rank is correct. [[Learn more about verifications|Verified Accounts]]
 
 Requirements:
+ - Referrals
  - Must also take care of either Silver verifications or Gold verifications
  - An active account on SIF in your device to be able to enter friend IDs in game
 
 ##### ![gold](http://i.imgur.com/sc7Zh5i.png?1) __Gold Verifications__ [0 needed]
 
-Give an epic little gold star to School Idol Tomodachi community members. Enter their transfer code to check their rank, friend ID and cards, add/remove cards (in School Idol Tomodachi) if necessary, generate and send them a new transfer code.
+Give an epic little gold star to School Idol Tomodachi community members. Enter their transfer code to check their rank, friend ID and cards, add/remove cards (in School Idol Tomodachi) if necessary, generate and send them a new transfer code. [[Learn more about verifications|Verified Accounts]]
 
 Requirements:
+ - Referrals
  - At least one actual device (Android or iOs) with SIF installed in JP or EN without any active account (only used for verifications, not to play)
 
 ## Moderation
 ![Moderation](http://i.imgur.com/WiZEtpY.png)
 
-##### __Active Moderator__ [1 needed]
+##### __Moderator__ [5 needed]
 
+- Read all the new activities posted by users every day and report the activities that shouldn't be on the site
+- Read all the new comments posted every day and report
 - Check the events ranking and report any wrong event participation (score or position)
 - Go through [the list of high ranked players](http://schoolido.lu/users/) (verified or not) and report fake accounts (verified accounts may lose their verification status if they add too many cards or jump ranks suspiciously)
-- Follow [School Idol Tomodachi on Disqus](https://disqus.com/home/forum/schoolidol/) and report spam or negative comments
 
 Requirements:
-- Lots of time and patience
-
-##### __Decisive Moderator__ [2 needed]
-
-Go through the list of things reported by community members or Active Moderators, contact members for proof when necessary and accept or reject reports. Read moderated comments and delete spam or negative comments.
-
-Requirements:
+- Referrals
 - An active account in the game to check ranks and event participations
 - An account on Disqus
+- Lots of time and patience
 
 ## More
 ![More](http://i.imgur.com/CCS8Gyp.png)
@@ -109,6 +116,7 @@ Requirements:
 Keep cards/songs/events/idols data up to date on various external resources to update the School Idol Tomodachi database.
 
 Requirements:
+- Referrals
 - Access to large LLSIF database (whale account or game decrypter)
 - An account on [LL Wikia](love-live.wikia.com/wiki/Main_Page), [LLSIF Wiki](http://decaf.kouhi.me/lovelive/index.php?title=Main_Page), [Japanese Wiki](http://www59.atwiki.jp/lovelive-sif/contributor) (optional), [Google Drive](https://www.google.com/drive/)
 
@@ -158,16 +166,36 @@ You can see all the members of the staff on [our about page](http://schoolido.lu
 Apply
 ===
 
-Send us an [email](mailto:contact@schoolido.lu), a [DM on Twitter](http://twitter.com/schoolidolu) or a [private message on Facebook](http://facebook.com/db0company/) with the following info:
+1. If needed (see requirements for each role), ask a minimum of 3 active members of the LLSIF community to refer you. The more the better!
 
-```
-Username on School Idol Tomodachi: 
-Timezone: 
-Roles wanted: 
-How active can you be as a staff?: 
-References: 
-```
+2. [[Contact us]] with the following info:
 
-**References** is the most important part of your application, so make sure you write lots about you. What are your previous/current experiences as an admin, moderator or middleman in the LLSIF community or similar? Provide links supporting your experiences. Anything else that proves you are trustworthy should be here as well.
+   ```
+   Username on School Idol Tomodachi: 
+   Timezone: 
+   Roles wanted: 
+   How active can you be as a staff?: 
+   References: 
+   ```
 
-_Also note that we might do a little training on Google Hangout (with voice + screen share) or equivalent before you can start your new staff tasks~_
+   **References** is the most important part of your application, so make sure you write lots about you. What are your previous/current experiences as an admin, moderator or middleman in the LLSIF community or similar? Provide links supporting your experiences. Anything else that proves you are trustworthy should be here as well.
+
+   _Also note that we might do a little training on Google Hangout (with voice + screen share) or equivalent before you can start your new staff tasks~_
+
+Refer
+===
+
+If you think someone would be a great staff member, please refer them! We might reach out to them and see if they're interested in joining us.
+
+1. [[Contact us]] with the following info:
+
+   ```
+   Your username on School Idol Tomodachi: 
+   The username of the person you would like to refer: 
+   Staff roles for that person: 
+   Why do you think this person should join the staff?: 
+   References about you: 
+   ```
+  **References about you:** What are your previous/current experiences as an admin, moderator or middleman in the LLSIF community or similar? Provide links supporting your experiences. Anything else that proves you are trustworthy should be here as well.
+
+2. You may send multiple referrals if you want!
