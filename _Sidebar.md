@@ -1,3 +1,5 @@
+[![school idol tomodachi](http://i.imgur.com/6oHYT4B.png)](http://schoolido.lu/)
+
 [[List of features]]
 
 ## School Idol Tomodachi Cards
@@ -20,6 +22,13 @@
 - [[How to get a verified account?|Verified Accounts]]
 - [[Can someone steal my game account using the information on my profile page?]]
 - [[I saved my transfer code on School Idol Tomodachi but I can't find it anymore?]]
+
+## School Idol Tomodachi Activities
+
+- [[What should I do if I see an activity that I don't like?]]
+- [[How to post an activity?]]
+- [[How to add a picture to your activity?]]
+- [[Markdown]]
 
 ## School Idol Tomodachi Events
 
