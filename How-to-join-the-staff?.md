@@ -59,7 +59,7 @@ Requirements:
 ## Verifications
 ![Verifications](http://i.imgur.com/y6GVDYG.png)
 
-##### ![silver](http://i.imgur.com/gKH6quR.png?1) __Silver Verifications__ [0 needed]
+##### ![silver](http://i.imgur.com/gKH6quR.png?1) __Silver Verifications__ [2 needed]
 
 Give a cute little silver star to School Idol Tomodachi community members. Compare in-game screenshots with a School Idol Tomodachi account and add/remove cards if necessary.
 
@@ -84,7 +84,7 @@ Requirements:
 ## Moderation
 ![Moderation](http://i.imgur.com/WiZEtpY.png)
 
-##### __Active Moderator__ [5 needed]
+##### __Active Moderator__ [1 needed]
 
 - Check the events ranking and report any wrong event participation (score or position)
 - Go through [the list of high ranked players](http://schoolido.lu/users/) (verified or not) and report fake accounts (verified accounts may lose their verification status if they add too many cards or jump ranks suspiciously)
@@ -93,7 +93,7 @@ Requirements:
 Requirements:
 - Lots of time and patience
 
-##### __Decisive Moderator__ [0 needed]
+##### __Decisive Moderator__ [2 needed]
 
 Go through the list of things reported by community members or Active Moderators, contact members for proof when necessary and accept or reject reports. Read moderated comments and delete spam or negative comments.
 
@@ -104,7 +104,7 @@ Requirements:
 ## More
 ![More](http://i.imgur.com/CCS8Gyp.png)
 
-##### __Database Maintainer__ [2 needed]
+##### __Database Maintainer__ [0 needed]
 
 Keep cards/songs/events/idols data up to date on various external resources to update the School Idol Tomodachi database.
 
