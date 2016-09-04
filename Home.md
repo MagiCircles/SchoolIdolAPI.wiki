@@ -23,6 +23,12 @@
 - [[Can someone steal my game account using the information on my profile page?]]
 - [[I saved my transfer code on School Idol Tomodachi but I can't find it anymore?]]
 
+## School Idol Tomodachi Activities
+
+- [[What should I do if I see an activity that I don't like?]]
+- [[How to post an activity?]]
+- [[How to add a picture to your activity?]]
+
 ## School Idol Tomodachi Events
 
 - [[How to save your event scores?]]
