@@ -135,3 +135,4 @@ See also: [[API Changelog]]
 | [SIF Cards Tier List](http://sif.artonico.com/) | [artonico](http://schoolido.lu/user/artonico/) |
 | [LoveLive+ Android app](https://github.com/Kevin170113664/lovelive_rock) | [Kevin170113664](https://twitter.com/Kevin170113664/) |
 | [Waifu Simulator](https://llsif-waifu-sim.github.io/) | [vanstorm9](https://www.reddit.com/user/vanstorm9/submitted/) |
+| [SIF Card Tiers](https://dreamsicl.github.io/sif-card-tiers/) | [dreamsicl](http://schoolido.lu/user/dreamsicl/) |
