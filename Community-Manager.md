@@ -47,6 +47,11 @@ Tasks
  - Reply, comment, say something nice to random people who talk about School Idol Tomodachi
  - Do not ignore messages not in English, just use Google Translate and reply in English (or their language if you know it)
 
+Help
+----
+
+Here's a quick guide to help you configure your TweetDeck: [link](https://github.com/SchoolIdolTomodachi/MagiCircles/wiki/Configure-Tweetdeck#school-idol-tomodachi).
+
 Tumblr
 ==
 
