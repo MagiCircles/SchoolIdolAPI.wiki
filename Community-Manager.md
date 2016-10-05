@@ -1,6 +1,24 @@
 Twitter
 ==
 
+Tweets guidelines
+-----------------
+
+- Grammar check and spell-check every single thing you post
+- Use plenty of emojis on Twitter
+- Make sure you include the hashtags `#LLSIF`, `#LoveLive` and `#スクフェス` when appropriate
+- Always include **a link to our website** (to relevant card/event/activity/...)
+- Always post happy, optimistic messages. Nothing negative or agressive. Avoid sarcasm at all cost since most of our users are not native speakers.
+- When something is only valid for a certain version of the game, start your tweet with either the US flag (EN version) or Japanese flag (JP version)
+- Try to post tweets with images most of the time (less than 1/10 tweet should be without images, not including replies)
+- The image should always look professional:
+ - if it's a screenshot, make sure you crop it to show only what matters
+ - you can make your own graphic edit to emphasize your message: [example](https://twitter.com/schoolidolu/status/775965095683842048), [example](https://twitter.com/schoolidolu/status/696279409112829952)
+- The sooner you tweet about new stuff the better. Most of our new visitors, and therefore the growth of our website, come from announcement tweets!
+
+Tasks
+-----
+
 - Post 1-3 tweets every day:
  - news about the game (JP or EN) [example](https://twitter.com/schoolidolu/status/654643521819832320) [example](https://twitter.com/schoolidolu/status/649113416854999040)
  - new playable songs in game (new release or Expert available) [example](https://twitter.com/schoolidolu/status/695560255296638976)
@@ -28,16 +46,6 @@ Twitter
  - Reply to questions related to LLSIF (only when addressed to @schoolidolu directly)
  - Reply, comment, say something nice to random people who talk about School Idol Tomodachi
  - Do not ignore messages not in English, just use Google Translate and reply in English (or their language if you know it)
-
-#### Communication style
-
-- Grammar check and spell-check every single thing you post
-- Use plenty of emojis on Twitter
-- Make sure you include the hashtags `#LLSIF`, `#LoveLive` and `#スクフェス` when appropriate
-- Link to our website whenever you can
-- Always post happy, optimistic messages. Nothing negative or agressive. Avoid sarcasm at all cost since most of our users are not native speakers.
-- When something is only valid for a certain version of the game, start your tweet with either the US flag (EN version) or Japanese flag (JP version)
-- Try to post tweets with images most of the time (less than 1/10 tweet should be without images, not including replies)
 
 Tumblr
 ==
