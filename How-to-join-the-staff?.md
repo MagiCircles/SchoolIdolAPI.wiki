@@ -172,6 +172,7 @@ Apply
 
    ```
    Username on School Idol Tomodachi: 
+   Twitter username: 
    Timezone: 
    Roles wanted: 
    How active can you be as a staff?: 
