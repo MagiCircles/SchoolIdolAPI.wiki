@@ -28,17 +28,13 @@ How?
 
 #### List of idols that need a chibi drawing
 
-- [Shiraki Nagi](http://schoolido.lu/idol/Shiraki Nagi/)
-- [Shimozono Saki](http://schoolido.lu/idol/Shimozono Saki/)
 - [Sugisaki Aya](http://schoolido.lu/idol/Sugisaki Aya/)
 - [Yuuki Sana](http://schoolido.lu/idol/Yuuki Sana/)
 - [Honoka's Mother](http://schoolido.lu/idol/Honoka's Mother/)
-- [Maki's Mother](http://schoolido.lu/idol/Maki's Mother/)
 - [Miyama Satoko](http://schoolido.lu/idol/Miyama Satoko/)
 - [Nico's Mother](http://schoolido.lu/idol/Nico's Mother/)
 - [Yamada Hiroko](http://schoolido.lu/idol/Yamada Hiroko/)
 - [Yamauchi Nanako](http://schoolido.lu/idol/Yamauchi Nanako/)
-- [Yazawa Cotarou](http://schoolido.lu/idol/Yazawa Cotarou/)
 
 Note: You can submit a chibi drawing of any character, even if someone else already submitted a drawing.
 
