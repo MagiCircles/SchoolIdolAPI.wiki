@@ -32,9 +32,7 @@ How?
 - [Yuuki Sana](http://schoolido.lu/idol/Yuuki Sana/)
 - [Honoka's Mother](http://schoolido.lu/idol/Honoka's Mother/)
 - [Miyama Satoko](http://schoolido.lu/idol/Miyama Satoko/)
-- [Nico's Mother](http://schoolido.lu/idol/Nico's Mother/)
 - [Yamada Hiroko](http://schoolido.lu/idol/Yamada Hiroko/)
-- [Yamauchi Nanako](http://schoolido.lu/idol/Yamauchi Nanako/)
 
 Note: You can submit a chibi drawing of any character, even if someone else already submitted a drawing.
 
