@@ -22,6 +22,7 @@
 - [[How to get a verified account?|Verified Accounts]]
 - [[Can someone steal my game account using the information on my profile page?]]
 - [[I saved my transfer code on School Idol Tomodachi but I can't find it anymore?]]
+- [[Can I delete my entire profile?]]
 
 ## School Idol Tomodachi Activities
 
