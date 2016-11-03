@@ -37,7 +37,7 @@ Tasks
  - Remarkable community members [example](https://twitter.com/YoannGoW/status/680527774193467392)
  - Our friends: [LL English](https://twitter.com/LLSIF_english), [Kach Again](https://twitter.com/kachagain), [LL Wikia](https://twitter.com/ll_wikia), [LLUpdates](https://twitter.com/LLUpdates), [ErynCerise](https://twitter.com/eryncerise)
 
-- Read the [LLSIF subreddit](http://reddit.com/r/SchoolIdolFestival/), [Facebook group](https://www.facebook.com/groups/293090280852174/), [Tumblr LLSIF hashtag](https://www.tumblr.com/search/LLSIF), in game news and [School Idol Tomodachi activities](http://schoolido.lu/) every single day to never miss anything
+- Read the [LLSIF subreddit](http://reddit.com/r/SchoolIdolFestival/), [Facebook group](https://www.facebook.com/groups/293090280852174/), [SIF Facebook Page](https://www.facebook.com/schoolidolfestival/), [Tumblr LLSIF hashtag](https://www.tumblr.com/search/LLSIF), in game news and [School Idol Tomodachi activities](http://schoolido.lu/) every single day to never miss anything
 
 - Follow a bunch of official accounts on Twitter: [Bushiroad](https://twitter.com/bushiroad), [Bushiroad Global](https://twitter.com/BushiroadGlobal), [Klab games](https://twitter.com/klabgames), [LoveLive Staff](https://twitter.com/LoveLive_staff), [LoveLive SIF](https://twitter.com/lovelive_SIF)
 
