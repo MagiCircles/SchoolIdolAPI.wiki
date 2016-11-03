@@ -8,7 +8,7 @@ Tweets guidelines
 - Grammar check and spell-check every single thing you post
 - Use plenty of emojis: ⏰ for countdown, 🎉 for celebrations, ✨ for anything shiny (idols are cute), 💖 for love gems, 🎟 for scouting tickets, → to emphasize links, 🎀 or 👗 for cute dresses, 👘 for traditional outfits, 🏆 for contests, 🙇 to apologize, 💸 for affiliate links, and more - I usually look at the picture I'm about to send and search for emojis based on that.
 - Make sure you include the hashtags `#LLSIF`, `#LoveLive` and `#スクフェス` when appropriate
-- Always post happy, optimistic messages. Nothing negative or agressive. Avoid sarcasm at all cost since most of our users are not native speakers.
+- Always post happy, optimistic messages. Nothing negative or aggressive. Avoid sarcasm at all cost since most of our users are not native speakers.
 - When something is only valid for a certain version of the game, start your tweet with either the US flag 🇺🇸 (EN version) or Japanese flag 🇯🇵 (JP version)
 - Try to post tweets with images most of the time (less than 1/10 tweet should be without images, not including replies)
 - The image should always look professional:
@@ -85,7 +85,7 @@ Tumblr
  - http://faitodayozine.tumblr.com/
  - http://nice-lovelive-art.tumblr.com/
 
-- Read the [LLSIF subreddit](http://reddit.com/r/SchoolIdolFestival/), [Facebook group](https://www.facebook.com/groups/293090280852174/), [Tumblr LLSIF hashtag](https://www.tumblr.com/search/LLSIF), in game news and [School Idol Tomodachi activities](http://schoolido.lu/) every single day to never miss anything
+- Read the [LLSIF subreddit](http://reddit.com/r/SchoolIdolFestival/), [Facebook group](https://www.facebook.com/groups/293090280852174/), [SIF Facebook Page](https://www.facebook.com/schoolidolfestival/), [Tumblr LLSIF hashtag](https://www.tumblr.com/search/LLSIF), in game news and [School Idol Tomodachi activities](http://schoolido.lu/) every single day to never miss anything
 
 - On Twitter, follow a bunch of official accounts (that's where they publish most news): [Bushiroad](https://twitter.com/bushiroad), [Bushiroad Global](https://twitter.com/BushiroadGlobal), [Klab games](https://twitter.com/klabgames), [LoveLive Staff](https://twitter.com/LoveLive_staff), [LoveLive SIF](https://twitter.com/lovelive_SIF)
 
@@ -101,6 +101,6 @@ Tumblr
 - Grammar check and spell-check every single thing you post
 - Make sure you include the hashtags `School Idol Tomodachi`, `sukutomo`, `School Idol Contest`, `School Idol Festival`, `LLSIF`, `LoveLive`, `スクフェス` and the name of the girls when appropriate
 - Link to our website whenever you can
-- Always post happy, optimistic messages. Nothing negative or agressive. Avoid sarcasm at all cost since most of our users are not native speakers.
+- Always post happy, optimistic messages. Nothing negative or aggressive. Avoid sarcasm at all cost since most of our users are not native speakers.
 - When something is only valid for a certain version of the game, start your post with either "Japanese version:" or "English version:"
 - Try to post images posts most of the time (less than 3/10 posts should be without images, including replies)
