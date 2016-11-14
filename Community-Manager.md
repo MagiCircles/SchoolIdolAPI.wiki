@@ -9,7 +9,7 @@ Tweets guidelines
 - Use plenty of emojis: ⏰ for countdown, 🎉 for celebrations, ✨ for anything shiny (idols are cute), 💖 for love gems, 🎟 for scouting tickets, → to emphasize links, 🎀 or 👗 for cute dresses, 👘 for traditional outfits, 🏆 for contests, 🙇 to apologize, 💸 for affiliate links, and more - I usually look at the picture I'm about to send and search for emojis based on that.
 - Make sure you include the hashtags `#LLSIF`, `#LoveLive` and `#スクフェス` when appropriate
 - Always post happy, optimistic messages. Nothing negative or aggressive. Avoid sarcasm at all cost since most of our users are not native speakers.
-- When something is only valid for a certain version of the game, start your tweet with either the US flag 🇺🇸 (EN version) or Japanese flag 🇯🇵 (JP version)
+- When something is only valid for a certain version of the game, start your tweet with either the Japanese flag 🇯🇵 (JP version) or US flag 🇺🇸 (EN version) -- currently transitioning US version to Worldwide version and using world-map in place of US flag 🗺️
 - Try to post tweets with images most of the time (less than 1/10 tweet should be without images, not including replies)
 - The image should always look professional:
  - if it's a screenshot, make sure you crop it to show only what matters
