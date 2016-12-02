@@ -37,7 +37,7 @@ You'll be taken back to WordPress.com where you'll see a message thanking you fo
 
 Once you are logged in, click on the **Add an Image** link at the top of the page.
 
-![](https://en.gravatar.com/images/support-image-source.png)
+![](https://en.gravatar.com/images/support-nav-addimage.png)
 
 It'll ask you where you'd like to source this image. Click **My computer’s hard drive**.
 
