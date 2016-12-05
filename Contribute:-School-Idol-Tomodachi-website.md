@@ -109,29 +109,85 @@ _In this example let's say we can't to create a page that shows all the URs. Tha
 
 1. Open the file `web/urls.py` and add the URL of your page
 
-```python
-    url(r'^listofurs[/]+$', views.listofurs, name='listofurs')
-```
+   ```python
+       url(r'^listofurs[/]+$', views.listofurs, name='listofurs')
+   ```
 
-2. Open the file `web/views.py` and scroll to the end of the file. Create a new function that will handle the logic and database interactions of your new page.
+2. Open the file `web/views.py` and scroll to the end of the file. **Create a new function** that will handle the logic and database interactions of your new page.
 
-```python
-def listofurs(request):
-    return render(request, 'listofurs.html')
-```
+   ```python
+   def listofurs(request):
+       context = globalContext(request)
+       return render(request, 'listofurs.html', context)
+   ```
 
-3. Create a new file `web/templates/listofurs.html`:
+3. **Create a new file `web/templates/listofurs.html`**:
 
-```html
-{% extends "base.html" %}
-{% load i18n %}
+   ```html
+   {% extends "base.html" %}
+   {% load i18n %}
 
-{% block title %}{% trans 'List of URs' %}{% endblock %}
+   {% block title %}{% trans 'List of URs' %}{% endblock %}
 
-{% block content %}
-<p>Hello world</p>
-{% endblock %}
-```
+   {% block content %}
+   <p>Hello world</p>
+   {% endblock %}
+   ```
+
+4. **Let's see if it worked.**
+
+   Run the server and open the page to see if it shows the Hello world you just wrote: http://localhost:8000/listofurs/
+
+5. **Get the list of URs from the database.**
+
+   Edit the function you wrote in `web/views.py`:
+   ```python
+   def listofurs(request):
+       context = globalContext(request)
+       context['urs'] = models.Card.objects.filter(rarity='UR').order_by('-id')
+       return render(request, 'listofurs.html', context)
+   ```
+   The context you give to the render function is a dictionary that contains all the info you want to have access to when you generate the HTML.
+
+   In Django, when you manipulate databases, you use an ORM called "models". A model is a pythonic class that maps what's in the database. An entry in the database becomes an object instance of this class.
+   The model classes have "managers" accessible using `objects` that you can use to query the database:
+   - `all`, `filter` and `get` are the equivalent of a MySQL `SELECT`
+     - `models.Card.objects.all()` will return all the cards in a list of objects
+     - `models.Card.objects.get(id=1)` will return one card object. If the query returns multiple results and not just one, an exception will be raised.
+   - `add` (= MySQL `INSERT`)
+     - `added_card = models.Card.objects.add(id=1, rarity='UR', idol='Minami Kotori', attribute='Smile')` will create a new card
+   - `update` (= MySQL `UPDATE`)
+     - `total_updated_cards = models.Card.objects.filter(attribute='All').update(is_special=True)` will mark all the cards with the attribute "All" as special
+   - `delete` (= MySQL `DELETE`)
+     - `models.Card.objects.filter(rarity='N').delete()` will delete all the N cards
+
+   To get the full details of all the models, [read this file](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/blob/master/api/models.py). To learn more about the Django models, [read the official documentation](https://docs.djangoproject.com/en/1.10/topics/db/models/).
+
+6. **Go through the list of URs and display them.**
+
+   Now open your template `web/templates/listofurs.html`. You now have access to the value `urs`, which is a list of `Card` objects.
+   ```html
+   {% load mod %}
+   ...
+   {% block content %}
+   {% for card in urs %}
+   <a href="{{ card|singlecardurl }}">
+     {% if card.card_image %}
+     <img src="{{ card.card_image }}" alt="{{ card }}">
+     {% endif %}
+     <img src="{{ card.card_idolized_image }}" alt="{{ card }}">
+     <p>
+       {{ card.name }} {{ card.attribute }}
+     </p>
+   </a>
+   {% endfor %}
+   {% endblock %}
+   ```
+
+7. **It works!**
+
+   Open your browser again and you should see a list of all the UR cards: http://localhost:8000/listofurs/
+
 
 #### Go further
 
