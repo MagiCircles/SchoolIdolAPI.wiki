@@ -28,11 +28,8 @@ How?
 
 #### List of idols that need a chibi drawing
 
-- [Yuuki Sana](http://schoolido.lu/idol/Yuuki Sana/)
-- [Honoka's Mother](http://schoolido.lu/idol/Honoka's Mother/)
 - [Miyama Satoko](http://schoolido.lu/idol/Miyama Satoko/)
-- [Yamada Hiroko](http://schoolido.lu/idol/Yamada Hiroko/)
-- [Kazuno Sarah](http://schoolido.lu/idol/Kazuno Sarah/)
+- [Uchicchi](http://schoolido.lu/idol/Uchicchi/)
 
 Note: You can submit a chibi drawing of any character, even if someone else already submitted a drawing.
 
