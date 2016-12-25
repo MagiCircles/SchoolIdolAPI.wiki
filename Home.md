@@ -58,3 +58,6 @@
 
 - [[LoveLive! School Idol API]]
 - [[Contribute]]
+
+
+[![](http://i.schoolido.lu/special/treasure.png)](http://imgur.com/a/fcBr9)
