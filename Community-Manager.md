@@ -9,7 +9,7 @@ Tweets guidelines
 - Use plenty of emojis: ⏰ for countdown, 🎉 for celebrations, ✨ for anything shiny (idols are cute), 💖 for love gems, 🎟 for scouting tickets, → to emphasize links, 🎀 or 👗 for cute dresses, 👘 for traditional outfits, 🏆 for contests, 🙇 to apologize, 💸 for affiliate links, and more - I usually look at the picture I'm about to send and search for emojis based on that.
 - Make sure you include the hashtags `#LLSIF`, `#LoveLive` and `#スクフェス` when appropriate
 - Always post happy, optimistic messages. Nothing negative or aggressive. Avoid sarcasm at all cost since most of our users are not native speakers.
-- When something is only valid for a certain version of the game, start your tweet with either the Japanese flag 🇯🇵 (JP version) or US flag 🇺🇸 (EN version) -- currently transitioning US version to Worldwide version and using world-map in place of US flag 🗺️
+- When something is only valid for a certain version of the game, start your tweet with either the Japanese flag 🇯🇵 (JP version) or US flag 🇺🇸 (EN version) — currently transitioning US version to Worldwide (WW) version and using world-map in place of US flag 🗺️
 - Try to post tweets with images most of the time (less than 1/10 tweet should be without images, not including replies)
 - The image should always look professional:
  - if it's a screenshot, make sure you crop it to show only what matters
@@ -38,6 +38,8 @@ Tasks
  - Our friends: [LL English](https://twitter.com/LLSIF_english), [Kach Again](https://twitter.com/kachagain), [LL Wikia](https://twitter.com/ll_wikia), [LLUpdates](https://twitter.com/LLUpdates), [ErynCerise](https://twitter.com/eryncerise)
 
 - Read the [LLSIF subreddit](http://reddit.com/r/SchoolIdolFestival/), [Facebook group](https://www.facebook.com/groups/293090280852174/), [SIF Facebook Page](https://www.facebook.com/schoolidolfestival/), [Tumblr LLSIF hashtag](https://www.tumblr.com/search/LLSIF), in game news and [School Idol Tomodachi activities](http://schoolido.lu/) every single day to never miss anything
+
+- In game announcements are also available online, making for easy access to official images. [JP version](http://llsif.info/jp/), [WW version](http://llsif.info/en/)
 
 - Follow a bunch of official accounts on Twitter: [Bushiroad](https://twitter.com/bushiroad), [Bushiroad Global](https://twitter.com/BushiroadGlobal), [Klab games](https://twitter.com/klabgames), [LoveLive Staff](https://twitter.com/LoveLive_staff), [LoveLive SIF](https://twitter.com/lovelive_SIF)
 
