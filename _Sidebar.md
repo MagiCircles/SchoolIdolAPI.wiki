@@ -16,6 +16,7 @@
 - [[What if I play multiple versions of the game?]]
 - [[How to add your location on the map?]]
 - [[How to recover your password or username?]]
+- [[How to delete an account?]]
 - [[How to recover your comments on your profile page when you changed your username?]]
 - [[How to change your avatar?]]
 - [[How to check that you entered all your cards?]]
