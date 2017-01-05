@@ -1,4 +1,4 @@
-- Log in to the site if you are not 
+- Log in to the site if you are not already logged in
 - On the top nav bar, click your username
 - Click "Settings"
 - Scroll to the accounts section
