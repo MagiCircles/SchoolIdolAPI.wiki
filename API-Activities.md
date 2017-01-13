@@ -70,7 +70,10 @@ GET http://schoolido.lu/api/activities/
 | `card` | Exact value | ID of the card (not owned card) |
 | `followed_by` | Exact value | Will return the activities of all the players that the player specified in `followed_by` follows. |
 
-The activities are ordered by last update first. It's **not** possible to change the activities order with the `ordering` parameter.
+- Ordering by any field is NOT possible.
+- Ordering will always be by last updated first.
+- Ordering by `random` is NOT possible.
+- [Learn more about ordering](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/LoveLive!-School-Idol-API#technical-notes)
 
 ###### Optional parameters to get more data
 
@@ -99,6 +102,16 @@ Authenticated methods
 -------
 
 ### See also: _[Authentication](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Authentication/)_
+
+### Post an activity
+
+```json
+POST http://schoolido.lu/api/activities/
+```
+
+###### Response
+
+[Activity object](#objects)
 
 ### Like an activity
 
