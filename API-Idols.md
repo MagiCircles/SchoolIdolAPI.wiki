@@ -74,6 +74,10 @@ GET http://schoolido.lu/api/idols/
 | `main` | `True` or `False` | |
 | `card__is_special` | `True` or `False` | Whether or not all the cards of this idol are special |
 
+- Ordering by any field is possible.
+- Ordering by `random` is possible.
+- [Learn more about ordering](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/LoveLive!-School-Idol-API#technical-notes)
+
 #### Get an idol by name
 
 ```json
