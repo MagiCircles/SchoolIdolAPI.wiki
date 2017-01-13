@@ -14,13 +14,19 @@ _Note that since we provide this service for free, unfortunately, we cannot 100%
 
 It returns __JSON objects__ that you can easily parse and use in your own tools or services, using any programming language or library. It enables CORS, so you can use it in Javascript as well.
 
+###### Missing or null fields
+
 The guaranteed JSON fields are marked with :white_check_mark:. You can consider that __any other field might be null__. The site is purposely very permissive in that matter, since we might not have all the information or users might not want to fill everything. We recommend you to make sure that your service works no matter what's missing.
+
+###### Pagination
 
 <a name="paginated"></a>Paginated endpoints give you the total number of elements in `count`. If you want to know the total number of pages, you can just divide it by the page size, which is 10 by default and can be specified with the `page_size` parameter.
 
+###### Ordering
+
 When you use the `ordering` parameter, you can specify multiple ordering fields using commas: `?ordering=rarity,attribute`, and you can reverse the order using `-`: `?ordering=-rarity`. Most endpoints allow to order by any field. Some endpoints also allow you to randomize the results with `?ordering=random`.
 
-###### Note regarding types
+###### Fields and Parameters types
 
 - `String` may contain unicode characters, such as Japanese characters but not only.
 - `URL` are strings that always start with `http://`
