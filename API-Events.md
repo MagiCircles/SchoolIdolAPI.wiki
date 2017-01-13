@@ -54,6 +54,10 @@ GET http://schoolido.lu/api/events/
 | `attribute` | Exact value | Attribute of the cards you can get during the event |
 | `is_english` | `True` or `False` | |
 
+- Ordering by any field is possible.
+- Ordering by `random` is possible.
+- [Learn more about ordering](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/LoveLive!-School-Idol-API#technical-notes)
+
 #### Get the latest events
 
 See [[API Cached data]]
