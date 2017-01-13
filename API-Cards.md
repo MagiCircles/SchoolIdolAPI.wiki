@@ -143,7 +143,7 @@ GET http://schoolido.lu/api/cards/
 
 - Ordering by any field is possible.
 - Ordering by `random` is possible.
-- [Learn more about ordering](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/LoveLive!-School-Idol-API#technical-notes)
+- [Learn more about ordering](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/LoveLive!-School-Idol-API#ordering)
 
 ###### Optional parameters to get more data
 
