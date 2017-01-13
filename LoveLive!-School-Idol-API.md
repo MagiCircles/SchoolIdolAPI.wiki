@@ -89,8 +89,12 @@ When you use the `ordering` parameter, you can specify multiple ordering fields 
  1. [Delete a team](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Teams/#delete-a-team)
 1. **[[Activities|API Activities]]**
  1. [Objects](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Activities#objects)
+ 1. [Note regarding likes](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Activities#note-regarding-likes)
  1. [Get the list of activities](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Activities#get-the-list-of-activities)
  1. [Get an activity by id](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Activities#get-an-activity-by-id)
+ 1. [Post an activity](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Activities#post-an-activity)
+ 1. [Edit an activity](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Activities#edit-an-activity)
+ 1. [Delete an activity](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Activities#delete-an-activity)
  1. [Like an activity](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Activities#like-an-activity)
  1. [Unlike an activity](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Activities#unlike-an-activity)
 1. **[[Mobile Apps|API Mobile Applications]]**
