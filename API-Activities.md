@@ -103,16 +103,6 @@ Authenticated methods
 
 ### See also: _[Authentication](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Authentication/)_
 
-### Post an activity
-
-```json
-POST http://schoolido.lu/api/activities/
-```
-
-###### Response
-
-[Activity object](#objects)
-
 ### Like an activity
 
 ```json
