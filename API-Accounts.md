@@ -106,6 +106,10 @@ GET http://schoolido.lu/api/accounts/
 | `owner__preferences__private` | `True` or `False` | |
 | `is_verified` | `True` or `False` | Silver or gold |
 
+- Ordering by any field is possible.
+- Ordering by `random` is possible.
+- [Learn more about ordering](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/LoveLive!-School-Idol-API#technical-notes)
+
 ###### Optional parameters to get more data
 
 | Name | Note |
