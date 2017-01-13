@@ -62,6 +62,10 @@ GET http://schoolido.lu/api/songs/
 | `is_daily_rotation` | `True` or `False` | |
 | `available` | `True` or `False` | |
 
+- Ordering by any field is possible.
+- Ordering by `random` is possible.
+- [Learn more about ordering](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/LoveLive!-School-Idol-API#technical-notes)
+
 ###### Optional parameters to get more data
 
 | Name | Note |
