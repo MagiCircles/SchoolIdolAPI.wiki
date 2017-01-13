@@ -59,6 +59,10 @@ GET http://schoolido.lu/api/ownedcards/
 | `maximum_skill` | Int | |
 | `card__is_event` | `True` or `False` |
 
+- Allowed ordering fields are: `owner_account`, `card`, `idolized`, `stored`, `max_level`, `max_bond`, `skill`, `card__name`, `card__japanese_collection`, `card__rarity`, `card__attribute`, `card__is_promo`, `card__is_special`, `card__japan_only`, `card__hp`, `card__skill`, `card__center_skill`
+- Ordering by `random` is possible.
+- [Learn more about ordering](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/LoveLive!-School-Idol-API#technical-notes)
+
 ###### Optional parameters to get more data
 
 | Name | Note |
