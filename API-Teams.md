@@ -34,6 +34,10 @@ GET http://schoolido.lu/api/teams/
 | `search` | Free search term, break terms with spaces. | Will search through `name` |
 | `owner_account` | Exact value (id) | |
 
+- Allowed ordering fields are: `name`, `id`, `owner_account`
+- Ordering by `random` is NOT possible.
+- [Learn more about ordering](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/LoveLive!-School-Idol-API#technical-notes)
+
 #### Get a team by id
 
 ```json
