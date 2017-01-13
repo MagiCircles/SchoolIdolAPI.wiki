@@ -48,6 +48,16 @@ The link types can be:
 
 - __message type__: `Added a card`, `Idolized a card`, `Rank Up`, `Ranked in event`, `Verified`, `Trivia`, `Custom`
 
+Note regarding likes
+--------------------
+
+It is not possible to like your own activity, but the website visually considers that you already liked all your own activities, even if that's not what's actually in the database.
+
+If you use the authentication and display the activities with likes, we recommend you to have a similar behavior:
+
+- Always add 1 to total_likes when displaying it (corresponds to the self-like)
+- When displaying an activity owned by the authenticated user, show a disabled liked button that looks like they already liked it and ignore the `liked` field
+
 Methods
 -------
 
@@ -71,7 +81,7 @@ GET http://schoolido.lu/api/activities/
 | `followed_by` | Exact value | Will return the activities of all the players that the player specified in `followed_by` follows. |
 
 - Ordering by any field is NOT possible.
-- Ordering will always be by last updated first.
+- Ordering will always be by last update time, most recent items first.
 - Ordering by `random` is NOT possible.
 - [Learn more about ordering](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/LoveLive!-School-Idol-API#technical-notes)
 
@@ -102,6 +112,57 @@ Authenticated methods
 -------
 
 ### See also: _[Authentication](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Authentication/)_
+
+### Post an activity
+
+```json
+POST http://schoolido.lu/api/activities/
+```
+
+###### Response
+
+[Activity object](#objects)
+
+###### POST parameters
+
+| Name | Value | Note | Default value |
+|------|-------|------|---------------|
+| `account` | Exact value | id of the account | *Required* |
+| `message` | Exact value | content of the activity, can be formatted using Markdown | *Required* |
+| `imgur_image` | Exact value | URL of an Imgur image | null |
+
+### Edit an activity
+
+```json
+PATCH http://schoolido.lu/api/activities/{id}/
+```
+
+###### Response
+
+[Activity object](#objects)
+
+###### POST parameters
+
+| Name | Value | Note |
+|------|-------|------|
+| `message` | Exact value | content of the activity, can be formatted using Markdown |
+| `imgur_image` | Exact value | URL of an Imgur image |
+
+- `message` is only editable on activities which `message_type` is `Custom`.
+
+### Delete an activity
+
+```json
+DELETE http://schoolido.lu/api/activities/{id}/
+```
+
+###### Response
+
+`204 NO CONTENT` with an empty body.
+
+###### Parameters
+
+No parameter.
 
 ### Like an activity
 
