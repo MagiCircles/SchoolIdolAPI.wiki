@@ -105,6 +105,7 @@ When you use the `ordering` parameter, you can specify multiple ordering fields 
 
 1. [[Get your access|API Authentication]]
 1. [Learn more about authentication](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Authentication)
+1. [List of methods that require authentication](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Authentication#methods)
 
 ## API Updates
 
