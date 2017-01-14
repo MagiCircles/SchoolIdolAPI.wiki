@@ -52,7 +52,8 @@ Tasks
 Help
 ----
 
-Here's a quick guide to help you configure your TweetDeck: [link](https://github.com/SchoolIdolTomodachi/MagiCircles/wiki/Configure-Tweetdeck#school-idol-tomodachi).
+- [How to configure Tweetdeck](https://github.com/SchoolIdolTomodachi/MagiCircles/wiki/Configure-Tweetdeck#school-idol-tomodachi).
+- [[How to never miss anything]]
 
 Tumblr
 ==
