@@ -82,7 +82,7 @@ You may check for in-game notices here:
 
 I still recommend you to have the app installed to check the other things that don't show up in notices.
 
-I also recommend to use the images from these notices when possible since they're the original assets so in higher quality than when we take screenshots.
+I also recommend to use the images from this site when possible since they're the original assets so in higher quality than when we take screenshots.
 
 #### Never miss an announcement on Reddit
 
@@ -140,6 +140,34 @@ You'll get notified every time someone posts something tagged "Information" on t
 
 - **Notifications**
 - Content: `It's {{CheckTime}} in LLSIF EN! Open the game to check for new cards! May happen in the middle of events (μ's) or after the maintenance post-event (Aqours). Tweet about the new cards~`
+
+#### Japanese version: Midnight
+
+###### this
+
+- **Date and Time**
+- ⚠️ Make sure you use the timezone "UTC"
+- "Every day at"
+- Time "03 PM 00" (corresponds to midnight Japan time)
+
+###### that
+
+- **Notifications**
+- Content: `It's {{CheckTime}} in LLSIF JP! Open the game to check for news, login bonuses, ten fes comics, sticker shop updates and b-side songs and tweet about what you found!`
+
+#### Japanese version: 4pm
+
+###### this
+
+- **Date and Time**
+- ⚠️ Make sure you use the timezone "UTC"
+- "Every day at"
+- Time "12 AM 00"
+
+###### that
+
+- **Notifications**
+- Content: `It's {{CheckTime}} in LLSIF EN! Open the game to check for news, login bonuses, ten fes comics, sticker shop updates and b-side songs and tweet about what you found!`
 
 ***
 ***
