@@ -201,6 +201,22 @@ Preferably on a desktop, open tweetdeck, on the left side bar go to "Accounts" (
 
 Back to your phone, open the Twitter app and search for the usernames in this list. Click "Follow" then you should see an icon with a bell and a +. Click that to get a notification on your phone whenever this account tweets.
 
+Tools for efficient tweeting
+----------------------------
+
+I'll write this guide later, I have a cold and I need to sleep ^^'
+
+Here's a small summary:
+- have a shortcut to tweetdeck on your phone's home screen
+- have a table with timezones converted between UTC / Japan time and your time zone for all the times when something happens or when we schedule tweets (includes contests and 6h before something)
+- have a screenshot tool on desktop
+- take screenshots in advance for cards in EN (we already have them in JP)
+- use the chrome console to edit the school idol tomodachi pages without editing the site (for share your event ranking screenshot or cards not yet in EN)
+- install Photogrid on your phone to make quick montages when you don't have access to a computer
+- as soon as an event / contest gets announced, schedule the tweets so you don't have to worry about them later
+- use a phone keyboard that has an history of your last used emojis so you don't spend too much time searching for the emojis we use all the time on tweets
+- if your native photo editing app is slow, consider installing another one to crop things when needed. also note that you can crop photos directly within the twitter app, if that's the only thing you need to do.
+
 ***
 ***
 ***
