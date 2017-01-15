@@ -185,6 +185,10 @@ You'll get notified every time someone posts something tagged "Information" on t
 - **Notifications**
 - Content: `{{Title}} - {{Content}}`
 
+At this point, this is how your IFTTT should look like:
+
+![](http://i.imgur.com/Uko2A9E.png)
+
 #### Never miss an announcement on Twitter
 
 IFTTT doesn't really help here, unfortunately, but it's fine because Twitter already has what we need :)
