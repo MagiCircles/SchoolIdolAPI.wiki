@@ -64,6 +64,8 @@ Add the following columns:
 How to never miss any announcement
 ----------------------------------
 
+This guide will help you set up a bunch of notifications on your phone. It takes some time to set it up, but don't worry, you'll only have to do it once.
+
 Install IFTTT on the phone in which you have both versions of LoveLive!:
 
 - [iPhone, iPad](https://itunes.apple.com/us/app/ifttt/id660944635?mt=8)
@@ -83,21 +85,6 @@ You may check for in-game notices here:
 I still recommend you to have the app installed to check the other things that don't show up in notices.
 
 I also recommend to use the images from this site when possible since they're the original assets so in higher quality than when we take screenshots.
-
-#### Never miss an announcement on Reddit
-
-You'll get notified every time someone posts something tagged "Information" on the SchoolIdolFestival sub-reddit.
-
-##### this
-
-- **Reddit**
-- "New post from search"
-- Search for `subreddit:SchoolIdolFestival Information`
-
-###### that
-
-- **Notifications**
-- Content: `{{Title}} - {{Content}}`
 
 #### English version: Midnight
 
@@ -125,7 +112,7 @@ You'll get notified every time someone posts something tagged "Information" on t
 ###### that
 
 - **Notifications**
-- Content: `It's {{CheckTime}} in LLSIF EN! Open the game to check if the next EN event has been announced and tweet about it.`
+- Content: `It's {{CheckTime}} in LLSIF EN! Open the game to check if the next EN event has been announced and tweet about it. It's also the time when an event can end.`
 
 #### English version: 9am
 
@@ -153,7 +140,21 @@ You'll get notified every time someone posts something tagged "Information" on t
 ###### that
 
 - **Notifications**
-- Content: `It's {{CheckTime}} in LLSIF JP! Open the game to check for news, login bonuses, ten fes comics, sticker shop updates and b-side songs and tweet about what you found!`
+- Content: `It's midnight in LLSIF JP! Open the game to check for news, login bonuses, ten fes comics, sticker shop updates and b-side songs and tweet about what you found!`
+
+#### Japanese version: 3pm
+
+###### this
+
+- **Date and Time**
+- ⚠️ Make sure you use the timezone "UTC"
+- "Every day at"
+- Time "06 AM 00" (corresponds to 3pm Japan time)
+
+###### that
+
+- **Notifications**
+- Content: `It's 3pm in LLSIF JP! Open the game to check if the next JP event has been announced and tweet about it. It's also the time when an event can end.`
 
 #### Japanese version: 4pm
 
@@ -162,12 +163,39 @@ You'll get notified every time someone posts something tagged "Information" on t
 - **Date and Time**
 - ⚠️ Make sure you use the timezone "UTC"
 - "Every day at"
-- Time "12 AM 00"
+- Time "07 AM 00" (corresponds to 7am Japan time)
 
 ###### that
 
 - **Notifications**
-- Content: `It's {{CheckTime}} in LLSIF EN! Open the game to check for news, login bonuses, ten fes comics, sticker shop updates and b-side songs and tweet about what you found!`
+- Content: `It's 4pm in LLSIF JP! Open the game to check for new cards! May happen in the middle of events (μ's) or after the maintenance post-event (Aqours). Tweet about the new cards~`
+
+#### Never miss an announcement on Reddit
+
+You'll get notified every time someone posts something tagged "Information" on the SchoolIdolFestival sub-reddit.
+
+##### this
+
+- **Reddit**
+- "New post from search"
+- Search for `subreddit:SchoolIdolFestival Information`
+
+###### that
+
+- **Notifications**
+- Content: `{{Title}} - {{Content}}`
+
+#### Never miss an announcement on Twitter
+
+IFTTT doesn't really help here, unfortunately, but it's fine because Twitter already has what we need :)
+
+Install Twitter on your phone:
+- [iPhone, iPad](https://itunes.apple.com/us/app/twitter/id333903271?mt=8)
+- [Android](https://play.google.com/store/apps/details?id=com.twitter.android&hl=en)
+
+Preferably on a desktop, open tweetdeck, on the left side bar go to "Accounts" (the icon should look like 👥), click the account for School Idol Tomodachi then click "Lists". Find the list called "Notifications". Click "Edit" on the top right corner. You'll see a list of Twitter accounts.
+
+Back to your phone, open the Twitter app and search for the usernames in this list. Click "Follow" then you should see an icon with a bell and a +. Click that to get a notification on your phone whenever this account tweets.
 
 ***
 ***
