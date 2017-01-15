@@ -49,11 +49,107 @@ Tasks
  - Reply, comment, say something nice to random people who talk about School Idol Tomodachi
  - Do not ignore messages not in English, just use Google Translate and reply in English (or their language if you know it)
 
-Help
-----
+How to configure Tweetdeck
+--------------------------
 
-- [How to configure Tweetdeck](https://github.com/SchoolIdolTomodachi/MagiCircles/wiki/Configure-Tweetdeck#school-idol-tomodachi).
-- [[How to never miss anything]]
+Delete all the default columns before adding the following columns.
+
+Add the following columns:
+
+1. Search for `schoolidol OR schoolido.lu OR idol tomodachi OR sukutomo` (will match schoolido.lu, schoolidolu, school idol tomodachi, etc - as well as all our mentions)
+2. List `LLSIF` (contains most popular LLSIF accounts, helps following news)
+3. Search for what's hot with the hashtag `#LLSIF`
+4. Direct Messages to `@schoolidolu`
+
+How to never miss any announcement
+----------------------------------
+
+Install IFTTT on the phone in which you have both versions of LoveLive!:
+
+- [iPhone, iPad](https://itunes.apple.com/us/app/ifttt/id660944635?mt=8)
+- [Android](https://play.google.com/store/apps/details?id=com.ifttt.ifttt&hl=en)
+
+We will then create a lot of applets that will allow you to make sure you never miss anything.
+
+For each applet, you'll need a **this** and a **that**. For the **that**, I use and recommend "Notification". It'll send you a notification on your phone, it's that simple. If you're not the kind of person that reads your notification, then try to find another **that**, such as getting an email or SMS.
+
+#### Note about the games notices
+
+You may check for in-game notices here:
+
+- [English version](http://llsif.info/en/)
+- [Japanese version](http://llsif.info/jp/)
+
+I still recommend you to have the app installed to check the other things that don't show up in notices.
+
+I also recommend to use the images from these notices when possible since they're the original assets so in higher quality than when we take screenshots.
+
+#### Never miss an announcement on Reddit
+
+You'll get notified every time someone posts something tagged "Information" on the SchoolIdolFestival sub-reddit.
+
+##### this
+
+- **Reddit**
+- "New post from search"
+- Search for `subreddit:SchoolIdolFestival Information`
+
+###### that
+
+- **Notifications**
+- Content: `{{Title}} - {{Content}}`
+
+#### English version: Midnight
+
+###### this
+
+- **Date and Time**
+- ⚠️ Make sure you use the timezone "UTC"
+- "Every day at"
+- Time "12 AM 00"
+
+###### that
+
+- **Notifications**
+- Content: `It's {{CheckTime}} in LLSIF EN! Open the game to check for news, login bonuses, ten fes comics, sticker shop updates and b-side songs and tweet about what you found!`
+
+#### English version: 8am
+
+###### this
+
+- **Date and Time**
+- ⚠️ Make sure you use the timezone "UTC"
+- "Every day at"
+- Time "08 AM 00"
+
+###### that
+
+- **Notifications**
+- Content: `It's {{CheckTime}} in LLSIF EN! Open the game to check if the next EN event has been announced and tweet about it.`
+
+#### English version: 9am
+
+###### this
+
+- **Date and Time**
+- ⚠️ Make sure you use the timezone "UTC"
+- "Every day at"
+- Time "09 AM 00"
+
+###### that
+
+- **Notifications**
+- Content: `It's {{CheckTime}} in LLSIF EN! Open the game to check for new cards! May happen in the middle of events (μ's) or after the maintenance post-event (Aqours). Tweet about the new cards~`
+
+***
+***
+***
+***
+***
+***
+***
+***
+***
 
 Tumblr
 ==
