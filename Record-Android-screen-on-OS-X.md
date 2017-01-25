@@ -34,3 +34,8 @@
 1. Open your System Preferences, go to `Sound`:
  - `Output` tab: `Internal Speakers`
  - `Input` tab: `Internal Microphone`
+
+Whenever you want to record again, the only things you have to do are:
+
+1. Transfer your account to Bluestacks.
+1. Change your System Preferences Sound settings `Input` and `Output`.
