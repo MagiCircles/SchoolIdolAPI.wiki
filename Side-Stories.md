@@ -11,6 +11,8 @@ You can either:
 
 Send a direct message on Twitter to [@schoolidolu](https://twitter.com/schoolidolu/). [db0](http://schoolido.lu/user/db0/) or [Umida](http://schoolido.lu/user/Umida/) from the staff team will borrow your account for a few minutes to record the side story and give it back to you right away.
 
+![gold](http://i.imgur.com/sc7Zh5i.png?1) If you have a profile on [School Idol Tomodachi](http://schoolido.lu/users/?verified=2), we can also get you Gold Verified at the same time. [[Learn more about verifications|Verified Accounts]].
+
 #### 2. Record it yourself
 
 You'll need a computer and you might need to install extra softwares to record the stories.
