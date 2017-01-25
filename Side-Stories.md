@@ -22,6 +22,8 @@ Follow one of these guide to learn how to record your phone screen:
 - [You play on **iPhone/iPad** and your computer runs **Windows**](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/Record iOs screen on Windows)
 - [You play on **Android** and your computer runs **Windows**](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/Record Android screen on Windows)
 
+Requirements:
+
 - Open the story once before recording to make sure that the images are pre-loaded for when you record it.
 - Make sure you start recording once the background loaded but before the character appeared.
 - Tap/click the screen to go to the next sentence only after the text has been completely displayed and the character stopped talking.
