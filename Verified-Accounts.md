@@ -93,10 +93,8 @@ We have an iPhone and an Android phone to verify your accounts, so you will not 
 
 #### What are the devices you use to verify accounts?
 
-- Android EN: Nexus 7 first generation, Nexus 7 last generation, Galaxy Nexus
-- Android JP: Nexus 7 first generation
-- iOs JP: iPhone 5
-- iOs EN: iPhone 5
+- Android EN/JP: Bluestacks most of the time, but sometimes Nexus 5, Nexus 7 first generation, Nexus 7 last generation, Galaxy Nexus
+- iOs EN/JP: iPhone 5
 
 ![test devices](https://pbs.twimg.com/media/CB0Zqw6UkAE2ZHf.jpg)
 
