@@ -1,6 +1,6 @@
 [School Idol Tomodachi](http://schoolido.lu/cards/) allows you to watch the English side stories of all the cards available in the game. This is an initiative by [Umida](http://schoolido.lu/user/Umida/) who recorded most of the first cards and still records the majority of the new cards.
 
-### If you own a card idolized and max bonded in the English version that currently doesn't have its side story, you can help us!
+### If you own a card that is idolized and max bonded in the English version that currently doesn't have its side story, you can help us!
 
 You can either:
 
