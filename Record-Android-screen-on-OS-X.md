@@ -28,3 +28,9 @@
 1. Once you're done recording, type Command + Control + Escape to stop recording.
 1. If you need to trim the beginning or end of your video, you can do so by typing Command + T or click `Edit` then `Trim....`.
 1. Then just type Command + S or click `File` then `Save...` to save your video.
+1. Once you're done recording everything you need to record, transfer your account back to your Android phone:
+ - See [[How to generate a transfer code?]]
+ - And [[How to enter a transfer code?]]
+1. Open your System Preferences, go to `Sound`:
+ - `Output` tab: `Internal Speakers`
+ - `Input` tab: `Internal Microphone`
