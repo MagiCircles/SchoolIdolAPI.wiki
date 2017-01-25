@@ -3,10 +3,14 @@
 1. Make sure the volume of the sound of your computer is between 80% and 100%.
 1. Open `Audio MIDI Setup`.
 1. On the `+` button, click `Create Multi-Output Device`.
+  ![](http://i.imgur.com/dyG82m8.png)
 1. Select `Built-in Output` and `Soundflower (2ch)`.
+  ![](http://i.imgur.com/sqlZcOg.png)
 1. Open your `System Preferences` then go to `Sound`.
 1. Go to the `Output` tab and select `Multi-Output Device`.
+  ![](http://i.imgur.com/FHNyhBT.png)
 1. Go to the `Input` tab and select `Soundflower (2ch)`.
+  ![](http://i.imgur.com/lRgq1if.png)
 1. On Bluestacks, install the game either from the Google Play store or from the apk. You can find links to download the game [here](http://schoolido.lu/links/#download).
 1. Transfer your game account on the newly installed game on Bluestacks.
  - See [[How to generate a transfer code?]]
