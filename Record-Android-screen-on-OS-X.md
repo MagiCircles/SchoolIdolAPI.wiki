@@ -7,6 +7,7 @@
 1. Select `Built-in Output` and `Soundflower (2ch)`.
   ![](http://i.imgur.com/sqlZcOg.png)
 1. Open your `System Preferences` then go to `Sound`.
+  ![](http://i.imgur.com/rXhwVQi.png)
 1. Go to the `Output` tab and select `Multi-Output Device`.
   ![](http://i.imgur.com/FHNyhBT.png)
 1. Go to the `Input` tab and select `Soundflower (2ch)`.
