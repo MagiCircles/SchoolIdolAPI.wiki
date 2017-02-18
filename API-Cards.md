@@ -53,7 +53,7 @@ Objects
 | `clean_ur` | URL | "http://i.schoolido.lu/web/static/cards/ur_pairs/280EliCleanUR.png" | |
 | `clean_ur_idolized` | URL | "http://i.schoolido.lu/web/static/cards/ur_pairs/280EliCleanURIdolized.png" | |
 | `skill_up_cards` | Array of [Tiny card for skill up](#tiny-card-for-skill-up) | | |
-| `ur_pair` | [UR pair object](#ur-pair-object) | [UR pair object](ur-pair-object) | |
+| `ur_pair` | [UR pair object](#ur-pair-object) | [UR pair object](#ur-pair-object) | |
 | `total_owners` | Int | 98 | |
 | `total_wishlist` | Int | 158 | |
 | `ranking_attribute` | Int | 14 | 14th best Smile card |
@@ -94,6 +94,8 @@ Objects
 | `card` | <table><tr><th>Name</th><th>Value type</th></tr><tr><td>attribute</td><td>String</td></tr><tr><td>round_card_image</td><td>String</td></td></tr><tr><td>id</td><td>String</td></tr><tr><td>name</td><td>String</td></tr></table> | <table><tr><th>Example</th></tr><tr><td>"Cool"</td></tr><tr><td>"http://i.schoolido.lu/cards/296RoundUmi.png"</td></tr><tr><td>296</td></tr><tr><td>"Sonoda Umi"</td></tr></table> |
 | `reverse_display_idolized` | String | true |
 | `reverse_display` | String | true |
+
+To get the full UR pair [Card Object](#objects) in `card`, use the parameter `expand_ur_pair` (much slower). The `ur_pair` value of this nested card object will be `null`, but you can assume that its UR pair is the parent card.
 
 ##### Choices
 
@@ -151,6 +153,7 @@ GET http://schoolido.lu/api/cards/
 |------|------|
 | `expand_idol` | Will return the full [Idol object](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Idols#objects) in the idol field. Much slower. |
 | `expand_event` | Will return the full [Event object](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Events#objects) in the event field. Much slower. |
+| `expand_ur_pair` | Will return the full UR pair [Card Object](#objects) in `card`. Much slower. The `ur_pair` value in this nested card object will be `null`, but you can assume that its UR pair is the parent card. |
 
 ### Get a card by id
 
