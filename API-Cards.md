@@ -5,6 +5,8 @@
 Objects
 -------
 
+This table is scrollable vertically (for more information about the fields).
+
 | Name | Type | Example | Note |
 |------|------|---------|------|
 | :white_check_mark: `id` | Int | 136 |  |
