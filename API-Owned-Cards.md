@@ -8,7 +8,7 @@ Objects
 | Name | Type | Example | Note |
 |------|------|---------|------|
 | :white_check_mark: `id` | Int | 1 | |
-| :white_check_mark: `owner_account` | String | 1 | ID of the account in which this card is stored. Get the full [Account object](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Accounts#objects) with `expand_owner`. Much slower. |
+| :white_check_mark: `owner_account` | String | 1 | ID of the account in which this card is stored. Get the full [Account object](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Accounts#objects) with `expand_owner_account`. Much slower. |
 | :white_check_mark: `card` | Int | 530 | ID of the card. Get the full [Card object](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Cards#objects) with `expand_card`. Much slower. |
 | :white_check_mark: `stored` | [Stored choices](#choices) | "Deck" | |
 | :white_check_mark: `idolized` | Boolean | true | |
@@ -68,7 +68,7 @@ GET http://schoolido.lu/api/ownedcards/
 | Name | Note |
 |------|------|
 | `expand_card` | Will return the full [Card object](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Cards#objects) in the `card` field. Much slower. |
-| `expand_owner` | Will return the full [Account object](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Accounts#objects) in the `owner_account` field. Much slower. |
+| `expand_owner_account` | Will return the full [Account object](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Accounts#objects) in the `owner_account` field. Much slower. |
 
 ### Get an owned card by id
 
