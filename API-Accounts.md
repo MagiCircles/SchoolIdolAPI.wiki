@@ -8,7 +8,7 @@ Objects
 | Name | Type | Example / Note |
 |------|------|----------------|
 | :white_check_mark: `id` | Int | 1 |
-| :white_check_mark: `owner` | String | "db0" |
+| :white_check_mark: `owner` | String | "db0" (can be expanded with `expand_owner` - much slower) |
 | `nickname` | String | "デビ" |
 | `friend_id` | Int | 737445774 |
 | :white_check_mark: `language` | [Languages choices](#choices) | "JP" |
@@ -115,6 +115,7 @@ GET http://schoolido.lu/api/accounts/
 | Name | Note |
 |------|------|
 | `expand_owner` | Will return the full [User object](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Users#objects) in the `owner` field. Much slower. |
+| `expand_preferences` | When `owner` is expanded, will return the full [Preferences object](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Users#preferences-object) in the `preferences` field in the `owner` object. Much slower. |
 
 ### Get an account by id
 
