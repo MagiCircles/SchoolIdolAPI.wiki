@@ -91,6 +91,7 @@ GET http://schoolido.lu/api/activities/
 |------|------|
 | `expand_account` | Will return the full [Account objects](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Accounts#objects) in the `account` field. Much slower. | |
 | `expand_liked_by` | Will return an array of [User objects](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Users#objects) in the `liked_by` field. Much much slower. | |
+| `expand_preferences` | When `expand_liked_by` is specified, will return the full [Preferences objects](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Users#preferences-object) in the `preferences` field in the `liked_by` [User objects](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Users#objects)s. Much slower. | |
 | `expand_total_likes` | Will return the an int that corresponds to the total number of players who liked this activity. Slower. | |
 | `expand_liked` | Will return a boolean that tells you whether or not the authenticated user liked this activity. Slower. | |
 
