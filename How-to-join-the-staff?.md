@@ -9,7 +9,7 @@ Open Staff Positions
 - People who can recommend you, preferably with previous experience as admin, moderator, middlemen or anything else in the LLSIF community
 - A good knowledge of LLSIF and the collections of cards
 - A bit of time to spend being a staff every week
-- A Twitter that accepts direct messages that **you read on a daily basis**
+- The Discord app installed on your phone + laptop that you can read every single day (that's where the team work together)
 - A serious sense of responsibility: never leave for weeks without telling us
 - A profile on School Idol Tomodachi
 - Good English writing skills (mostly informal/friendly, but spell/grammar checked)
