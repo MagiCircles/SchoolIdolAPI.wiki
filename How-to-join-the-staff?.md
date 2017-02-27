@@ -18,7 +18,7 @@ Open Staff Positions
 ## Community Managers
 ![Community Managers](http://i.imgur.com/bLePvzY.png)
 
-##### __Twitter Community manager__ [0 needed]
+##### __Twitter Community manager__ [2 needed]
 
 Keep yourself updated with the latest LLSIF news and post tweets on our Twitter account: [@schoolidolu](http://twitter.com/schoolidolu). Read the full role description [here](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/Community-Manager#twitter).
 
@@ -26,6 +26,7 @@ Requirements:
 - Referrals
 - Be a very active Twitter user with strong knowledge of communication on Twitter
 - Graphic design skills appreciated (see [Graphic Designer](#graphic-designer-1-needed))
+- Being able to read and understand Japanese would be nice but not mandatory
 
 ##### __Tumblr Community manager__ [1 needed]
 
@@ -67,7 +68,7 @@ Requirements:
 ## Verifications
 ![Verifications](http://i.imgur.com/y6GVDYG.png)
 
-##### ![silver](http://i.imgur.com/gKH6quR.png?1) __Silver Verifications__ [2 needed]
+##### ![silver](http://i.imgur.com/gKH6quR.png?1) __Silver Verifications__ [5 needed]
 
 Give a cute little silver star to School Idol Tomodachi community members. Compare in-game screenshots with a School Idol Tomodachi account and add/remove cards if necessary. [[Learn more about verifications|Verified Accounts]]
 
@@ -84,12 +85,13 @@ Requirements:
  - Must also take care of either Silver verifications or Gold verifications
  - An active account on SIF in your device to be able to enter friend IDs in game
 
-##### ![gold](http://i.imgur.com/sc7Zh5i.png?1) __Gold Verifications__ [0 needed]
+##### ![gold](http://i.imgur.com/sc7Zh5i.png?1) __Gold Verifications__ [1 needed]
 
 Give an epic little gold star to School Idol Tomodachi community members. Enter their transfer code to check their rank, friend ID and cards, add/remove cards (in School Idol Tomodachi) if necessary, generate and send them a new transfer code. [[Learn more about verifications|Verified Accounts]]
 
 Requirements:
  - Referrals
+ - 1 month+ doing silver verifications
  - At least one actual device (Android or iOs) with SIF installed in JP or EN without any active account (only used for verifications, not to play)
 
 ## Moderation
