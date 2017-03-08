@@ -18,9 +18,9 @@ _See [[the contributors guide|Contribute]] for the other projects._
 ```shell
 # Install pre-requirements
 # Debian, Ubuntu, and variants
-apt-get install libpython-dev libffi-dev python-virtualenv libmysqlclient-dev nodejs
+apt-get install libpython-dev libffi-dev python-virtualenv libmysqlclient-dev libssl-dev nodejs
 # Arch
-pacman -S libffi python-virtualenv libmysqlclient nodejs
+pacman -S libffi python-virtualenv libmysqlclient libssl nodejs
 
 # Clone the repo
 git clone https://github.com/SchoolIdolTomodachi/SchoolIdolAPI.git
