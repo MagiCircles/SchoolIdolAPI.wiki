@@ -9,13 +9,14 @@ Tweets guidelines
 - Use plenty of emojis: ⏰ for countdown, 🎉 for celebrations, ✨ for anything shiny (idols are cute), 💖 for love gems, 🎟 for scouting tickets, → to emphasize links, 🎀 or 👗 for cute dresses, 👘 for traditional outfits, 🏆 for contests, 🙇 to apologize, 💸 for affiliate links, and more - I usually look at the picture I'm about to send and search for emojis based on that.
 - Make sure you include the hashtags `#LLSIF`, `#LoveLive` and `#スクフェス` when appropriate
 - Always post happy, optimistic messages. Nothing negative or aggressive. Avoid sarcasm at all cost since most of our users are not native speakers.
-- When something is only valid for a certain version of the game, start your tweet with either the Japanese flag 🇯🇵 (JP version) or Worldmap 🗺️ (EN version)
+- When something is only valid for a certain version of the game, start your tweet with either the Japanese flag 🇯🇵 (JP version), Worldmap 🗺️ (EN version), or Taiwanese flag 🇹🇼 (TW version).
 - Try to post tweets with images most of the time (less than 1/10 tweet should be without images, not including replies)
 - The image should always look professional:
  - if it's a screenshot, make sure you crop it to show only what matters
  - you can make your own graphic edit to emphasize your message: [example](https://twitter.com/schoolidolu/status/775965095683842048), [example](https://twitter.com/schoolidolu/status/696279409112829952)
 - The sooner you tweet about new stuff the better. Most of our new visitors, and therefore the growth of our website, come from announcement tweets!
  - In other words, if something gets announced at 3:00pm, your goal is to tweet about it before 3:01pm 😉
+ - PMs to the account frequently ask FAQ style questions, many of which can be answered by referring them to entries in this Wiki (e.g. [How to contact KLab?](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/How-to-contact-KLab%3F)), [How to get a verified account?](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/Verified-Accounts), etc.). See this page's sidebar for list of topics addressed.
 
 Tasks
 -----
