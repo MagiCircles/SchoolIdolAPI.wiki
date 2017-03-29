@@ -16,7 +16,7 @@ Tweets guidelines
  - you can make your own graphic edit to emphasize your message: [example](https://twitter.com/schoolidolu/status/775965095683842048), [example](https://twitter.com/schoolidolu/status/696279409112829952)
 - The sooner you tweet about new stuff the better. Most of our new visitors, and therefore the growth of our website, come from announcement tweets!
  - In other words, if something gets announced at 3:00pm, your goal is to tweet about it before 3:01pm 😉
- - PMs to the account frequently ask FAQ style questions, many of which can be answered by referring them to entries in this Wiki (e.g. [How to contact KLab?](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/How-to-contact-KLab%3F)), [How to get a verified account?](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/Verified-Accounts), etc.). See this page's sidebar for list of topics addressed.
+ - PMs to the account often ask FAQ style questions, many of which can be answered by referring them to entries in this Wiki (e.g. [How to contact KLab?](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/How-to-contact-KLab%3F), [How to get a verified account?](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/Verified-Accounts), etc.). See this page's sidebar for list of topics addressed.
 
 Tasks
 -----
