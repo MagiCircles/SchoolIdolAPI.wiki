@@ -176,11 +176,10 @@ Apply
    Username on School Idol Tomodachi: 
    Twitter username: 
    How you'd like to be called: 
-   Roles wanted: 
    Your pronouns: 
+   Roles wanted: 
    Relevant experience: 
    When are you generally available + timezone + how long: 
-   How active can you be as a staff?: 
    ```
 
    **Relevant experience** is the most important part of your application, so make sure you write lots about you. What are your previous/current experiences as an admin, moderator or middleman in the LLSIF community or similar? Provide links supporting your experiences. Anything else that proves you are trustworthy should be here as well.
