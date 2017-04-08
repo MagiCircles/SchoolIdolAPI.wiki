@@ -169,38 +169,17 @@ Apply
 ===
 
 1. If needed (see requirements for each role), ask a minimum of 3 active members of the LLSIF community to refer you. The more the better!
+  To ask them, you can simply send them [this link](https://goo.gl/forms/x3HKOnM9mbKa8QO43).
 
-2. [[Contact us]] with the following info:
+2. Fill [this form](https://goo.gl/forms/EDS5mAZ0eevGlpF82)
 
-   ```
-   Username on School Idol Tomodachi: 
-   Twitter username: 
-   How you'd like to be called: 
-   Your pronouns: 
-   Roles wanted: 
-   Relevant experience: 
-   When are you generally available + timezone + how long: 
-   ```
-
-   **Relevant experience** is the most important part of your application, so make sure you write lots about you. What are your previous/current experiences as an admin, moderator or middleman in the LLSIF community or similar? Provide links supporting your experiences. Anything else that proves you are trustworthy should be here as well.
-
-   _Also note that we might do a little training on Google Hangout (with voice + screen share) or equivalent before you can start your new staff tasks~_
+3. The current staff team will review your application and get back to you within a week. If you didn't hear from us after a week, [[Contact us]].
 
 Refer
 ===
 
 If you think someone would be a great staff member, please refer them! We might reach out to them and see if they're interested in joining us.
 
-1. [[Contact us]] with the following info:
-
-   ```
-   Your username on School Idol Tomodachi: 
-   The username of the person you would like to refer: 
-   Staff roles for that person: 
-   Why do you think this person should join the staff?: 
-   References about you: 
-   References about them: 
-   ```
-  **References about you/them:** What are your/their previous/current experiences as an admin, moderator or middleman in the LLSIF community or similar? Provide links supporting your/their experiences. Anything else that proves you/they are trustworthy should be here as well.
+1. [Fill this form to refer someone](https://goo.gl/forms/x3HKOnM9mbKa8QO43).
 
 2. You may send multiple referrals if you want!
