@@ -116,7 +116,7 @@ Dec Eli+Nozomi May Rin+Hanayo Chinese Nico+Kotori Animal v2 Honoka+Maki ✨
     <td>🎉 School Idol Fan Packs are available now! Details copied here→ http://schoolido.lu/activities/5489841/ #ラブライブ #LoveLive #LLSIF</td>
   </tr>
   <tr>
-    <td>🇯🇵 JP #LLSIF Have you played the 529🎶 10⭐️ "Natsu, Owaranaide" [Master] version yet?→ http://schoolido.lu/songs/%E5%A4%8F%E3%80%81%E7%B5%82%E3%82%8F%E3%82%89%E3%81%AA%E3%81%84%E3%81%A6%E3%82%99%E3%80%82/ #LoveLive #スクフェス #ラブライブ</td>
+    <td>🇯🇵 JP #LLSIF Have you played the 529🎶 10⭐️ "Natsu, Owaranaide" [Master] version yet?→ https://goo.gl/cnDJQA #LoveLive #スクフェス #ラブライブ</td>
   </tr>
 </table>
 
