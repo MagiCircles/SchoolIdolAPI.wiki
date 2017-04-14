@@ -141,7 +141,7 @@ All cards stats+info here → http://schoolido.lu/collection/Setsubun/
 
 * **🗺 English version:**
 
-*See Japanese version for tweet examples, just replace the flag*
+    *See Japanese version for tweet examples, just replace the flag*
 
     * New cards ⚠️
 
