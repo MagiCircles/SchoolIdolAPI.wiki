@@ -285,7 +285,7 @@ When are you generally available + timezone + how long: At the moment it's durin
 
 ### References
 
-![image alt text](image_0.jpg)
+![](http://i.imgur.com/zIbz9wU.jpg)
 
 # Idolmistress
 
@@ -391,7 +391,7 @@ Relevant experience:
 
 Only experience here LOL
 
-![image alt text](image_1.png)
+![](http://i.imgur.com/hRK5pns.png)
 
 Wherever I have 2 admin tags, means I used 2 accounts that’s why XD ‘cause I made a new FB account later on~!
 
@@ -435,8 +435,7 @@ This is the only thing I have to show XD
 
 I used to be admin of these Fandom Facebook pages (still admin, but they’re no longer active pages) and well I was like 9 back then LOL I have a few edits there, but I’ll show more up to date ones (not really XD Like 2 years ago) I made for a Naruto Instagram Clan I used to be part of~
 
-![image alt text](image_2.png)![image alt text](image_3.png)
-
+![](http://i.imgur.com/0wDKjV2.png)
 
 When are you generally available + timezone + how long:
 
