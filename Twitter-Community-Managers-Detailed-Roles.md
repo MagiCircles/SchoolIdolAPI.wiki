@@ -46,6 +46,8 @@ For all cards one by one separately, including new Ns</td>
   </tr>
 </table>
 
+* **🇯🇵 Japanese version:**
+
 
     * Events announcement ⚠️
 
@@ -70,6 +72,8 @@ Countdown before it starts → http://schoolido.lu/events/Challenge%20Festival%2
     <td>Quote previous tweet and just add this text</td>
   </tr>
 </table>
+
+* **🇯🇵 Japanese version:**
 
 
     * Daily content
@@ -115,6 +119,8 @@ Dec Eli+Nozomi May Rin+Hanayo Chinese Nico+Kotori Animal v2 Honoka+Maki ✨
     <td>🇯🇵 JP #LLSIF Have you played the 529🎶 10⭐️ "Natsu, Owaranaide" [Master] version yet?→ http://schoolido.lu/songs/%E5%A4%8F%E3%80%81%E7%B5%82%E3%82%8F%E3%82%89%E3%81%AA%E3%81%84%E3%81%A6%E3%82%99%E3%80%82/ #LoveLive #スクフェス #ラブライブ</td>
   </tr>
 </table>
+
+* **🇯🇵 Japanese version:**
 
 
     * Event cards
@@ -209,6 +215,8 @@ Japan only but we'll tell you if/when it ships worldwide.
   </tr>
 </table>
 
+* **LoveLive! Content:**
+
 
     * Seiyuu news and photos
 
@@ -282,6 +290,8 @@ Enter our giveaway → http://schoolido.lu/activities/5232853/ ← 🎁
   </tr>
 </table>
 
+* **Schedule:**
+
 
     * Contests
 
@@ -323,6 +333,7 @@ Check out the TOP 10 → http://schoolido.lu/contest/result/102/What-s-your-favo
   </tr>
 </table>
 
+* **Schedule:**
 
     * Events
 
@@ -376,6 +387,7 @@ Can you guess who it will be?
   </tr>
 </table>
 
+* **Schedule:**
 
     * Limited Scouting Boxes
 
@@ -409,8 +421,9 @@ Cards you can get → http://schoolido.lu/cards/?sub_unit=Lily%20White&is_promo=
   </tr>
 </table>
 
+* **Schedule:**
 
-* MASTER songs or B-sides special last chance to play
+    * MASTER songs or B-sides special last chance to play
 
 <table>
   <tr>
@@ -421,9 +434,11 @@ Song Info/discuss → http://schoolido.lu/songs/%E3%83%88%E3%83%AA%E3%82%B3%E3%8
 </table>
 
 
-* "Staff picks" activities from School Idol Tomodachi
+* **Schedule:**
 
-    * Pick interesting, funny or beautiful activities posted by our members and tweet about them. It's recommended to schedule a bunch in advance :)
+    * "Staff picks" activities from School Idol Tomodachi
+
+        * Pick interesting, funny or beautiful activities posted by our members and tweet about them. It's recommended to schedule a bunch in advance :)
 
 <table>
   <tr>
@@ -432,13 +447,15 @@ Song Info/discuss → http://schoolido.lu/songs/%E3%83%88%E3%83%AA%E3%82%B3%E3%8
 </table>
 
 
-* Affiliate links
+* **Schedule:**
 
-    * Help us cover 20% of the server costs!
+    * Affiliate links
 
-    * List of latest LoveLive items: [http://www.cdjapan.co.jp/series/3208?order=new&page=1](http://www.cdjapan.co.jp/series/3208?order=new&page=1)
+        * Help us cover 20% of the server costs!
 
-    * Visit everyday and tweet links to buy or pre-order new items
+        * List of latest LoveLive items: [http://www.cdjapan.co.jp/series/3208?order=new&page=1](http://www.cdjapan.co.jp/series/3208?order=new&page=1)
+
+        * Visit everyday and tweet links to buy or pre-order new items
 
     * Take the last part of the item URL to create the affiliate URL
 
