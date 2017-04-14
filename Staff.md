@@ -13,16 +13,25 @@
 
 ### Summary
 
-- Hikari_dragneel: JP New cards (1st), JP Events announcement (2nd), Staff picks activities | Backup: JP Daily content
-- Idolmistress: JP New cards (1st), JP Events announcement (1st), Seiyuu news (1st), JP Daily content (2nd), Staff picks activities, Affiliate Links
-- rowlet: JP Daily content (1st), Contests schedule, Affiliate Links | Backup: JP New cards, JP Events announcement
-- Maralina: EN New cards (1st), Birthday schedule, Contests schedule, Affiliate Links
-- Cradlesong: EN Events announcement (1st), EN Daily content (1st), EN New cards (2nd), KLab Game Station B-sides, Love Live! News (1st), Limited scouting boxes
-- ryuko: JP Event cards, EN Daily content, KLab Game Station B-sides, Events reminders, ryuko | Backup: EN New cards, EN Events announcement, 
-- hoochMTZ: EN Daily content (1st), EN Events announcement (2nd)
-- Amir-chan-kun: JP Event cards, Events reminders, Limited scouting boxes, Affiliate Links | Backup: Seiyuu news
-- nekocc3: Seiyuu news (2nd), Events reminders | Backup: Love Live! News
-- Weedspagon: Birthday schedule, Limited scouting boxes, MASTER/B-sides reminders
+- **Hikari_dragneel**: JP New cards (1st), JP Events announcement (2nd), Staff picks activities | Backup: JP Daily content
+
+- **Idolmistress**: JP New cards (1st), JP Events announcement (1st), Seiyuu news (1st), JP Daily content (2nd), Staff picks activities, Affiliate Links
+
+- **rowlet**: JP Daily content (1st), Contests schedule, Affiliate Links | Backup: JP New cards, JP Events announcement
+
+- **Maralina**: EN New cards (1st), Birthday schedule, Contests schedule, Affiliate Links
+
+- **Cradlesong**: EN Events announcement (1st), EN Daily content (1st), EN New cards (2nd), KLab Game Station B-sides, Love Live! News (1st), Limited scouting boxes
+
+- **ryuko**: JP Event cards, EN Daily content, KLab Game Station B-sides, Events reminders, ryuko | Backup: EN New cards, EN Events announcement
+
+- **hoochMTZ**: EN Daily content (1st), EN Events announcement (2nd)
+
+- **Amir-chan-kun**: JP Event cards, Events reminders, Limited scouting boxes, Affiliate Links | Backup: Seiyuu news
+
+- **nekocc3**: Seiyuu news (2nd), Events reminders | Backup: Love Live! News
+
+- **Weedspagon**: Birthday schedule, Limited scouting boxes, MASTER/B-sides reminders
 
 ### Very time sensitive roles
 
