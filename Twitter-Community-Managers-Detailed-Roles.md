@@ -326,12 +326,12 @@ Our favorite N idols deserve more love~<br>
 Vote for your favorite here → http://schoolido.lu/contest/183/Who-s-your-favorite-idol-from-Shion-Girls-Academy-/<br>
 #LLSIF #LoveLive</td>
   </tr>
-    <td>Halfway through the Shion Girls contest!<br>
+    <tr><td>Halfway through the Shion Girls contest!<br>
 Is your favorite idol 1st or not yet? 🏆<br>
 VOTE NOW → http://schoolido.lu/contest/183/Who-s-your-favorite-idol-from-Shion-Girls-Academy-/<br>
 #LoveLive #Aqours</td>
   </tr>
-    <td>2 days left to vote for your favorite Umi card 🏹<br>
+    <tr><td>2 days left to vote for your favorite Umi card 🏹<br>
 Vote now to change her destiny → http://schoolido.lu/contest/102/What-s-your-favorite-Umi-card--2017-ed-/ 💕<br>
 #LoveLive #LLSIF #スクフェス #ラブライブ</td>
   </tr>
