@@ -177,7 +177,7 @@ All cards stats+info here → http://schoolido.lu/collection/Setsubun/
 
 <table>
   <tr>
-    <td>🗺 WILD STARS will be in B-sides from March 11th to 17th! More rewards✨🎉
+    <td>🗺 WILD STARS will be in B-sides from March 11th to 17th! More rewards✨🎉<br>
 Song Info+discuss it → http://schoolido.lu/songs/WILD%20STARS/
 #LLSIF #LoveLive</td>
     <td>Image: song cover</td>
