@@ -310,6 +310,16 @@ Enter our giveaway → http://schoolido.lu/activities/5232853/ ← 🎁
 
 <table>
   <tr>
+    <td>New Special Contest!
+Our favorite N idols deserve more love~
+Vote for your favorite here → http://schoolido.lu/contest/183/Who-s-your-favorite-idol-from-Shion-Girls-Academy-/
+#LLSIF #LoveLive</td>
+  </tr>
+    <td>Halfway through the Shion Girls contest!
+Is your favorite idol 1st or not yet? 🏆
+VOTE NOW → http://schoolido.lu/contest/183/Who-s-your-favorite-idol-from-Shion-Girls-Academy-/
+#LoveLive #Aqours</td>
+  </tr>
     <td>2 days left to vote for your favorite Umi card 🏹
 Vote now to change her destiny → http://schoolido.lu/contest/102/What-s-your-favorite-Umi-card--2017-ed-/ 💕
 #LoveLive #LLSIF #スクフェス #ラブライブ</td>
