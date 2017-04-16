@@ -187,18 +187,6 @@ I know this wasn’t an option but I would love to be a schoolido.lu twitter mod
 
 Username on School Idol Tomodachi: Shane
 
-Twitter username: ShaneH121
-
-How you'd like to be called: Shane
-
-Your pronouns: He/Him
-
-Roles wanted: Twitter Moderator (But any way I can help!!)
-
-Relevant experience: Ran social media and reminder accounts for school clubs, good at communicating and reporting on information in a timely manner
-
-When are you generally available + timezone + how long: Generally Available Weekdays after school and between work as well as weekends, my schedule is flexible and I will tend to messages in a timely manner
-
 # Cradlesong
 
 Username on School Idol Tomodachi: Cradlesong
