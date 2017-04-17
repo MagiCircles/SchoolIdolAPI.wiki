@@ -13,7 +13,7 @@
 
 ### Summary
 
-Needs re-assignement: EN Events announcement (2nd)
+Needs re-assignement: EN Events announcement (2nd), EN New cards (1st)
 
 - **Hikari_dragneel**: JP New cards (1st), JP Events announcement (2nd), Staff picks activities | Backup: JP Daily content
 
@@ -21,7 +21,7 @@ Needs re-assignement: EN Events announcement (2nd)
 
 - **rowlet**: JP Daily content (1st), Contests schedule, Affiliate Links | Backup: JP New cards, JP Events announcement
 
-- **Maralina**: EN New cards (1st), Birthday schedule, Contests schedule, Affiliate Links
+- **Maralina**: ??, Birthday schedule, Contests schedule, Affiliate Links
 
 - **Cradlesong**: EN Events announcement (1st), EN Daily content (1st), EN New cards (2nd), KLab Game Station B-sides, Love Live! News (1st), Limited scouting boxes
 
@@ -51,7 +51,7 @@ JP Events announcement
 
 EN New cards
 
-- 1st: Maralina
+- 1st: ??
 - 2nd: Cradlesong
 - Backup: ryuko
 
