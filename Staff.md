@@ -13,6 +13,8 @@
 
 ### Summary
 
+Needs re-assignement: EN Events announcement (2nd)
+
 - **Hikari_dragneel**: JP New cards (1st), JP Events announcement (2nd), Staff picks activities | Backup: JP Daily content
 
 - **Idolmistress**: JP New cards (1st), JP Events announcement (1st), Seiyuu news (1st), JP Daily content (2nd), Staff picks activities, Affiliate Links
@@ -25,7 +27,7 @@
 
 - **ryuko**: JP Event cards, EN Daily content, KLab Game Station B-sides, Events reminders, ryuko | Backup: EN New cards, EN Events announcement
 
-- **hoochMTZ**: EN Daily content (1st), EN Events announcement (2nd)
+- **hoochMTZ**: EN Daily content (1st), ??
 
 - **Amir-chan-kun**: JP Event cards, Events reminders, Limited scouting boxes, Affiliate Links | Backup: Seiyuu news
 
@@ -56,7 +58,7 @@ EN New cards
 EN Events announcement
 
 - 1st: Cradlesong
-- 2nd: hoochMTZ
+- 2nd: ??
 - Backup: ryuko
 
 ### Time sensitive roles
