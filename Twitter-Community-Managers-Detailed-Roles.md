@@ -1,18 +1,68 @@
-Twitter Coverage Needed
+Twitter Detailed role
 
-### Time sensitive
+This guide is a work in progress.
 
-* **🇯🇵 Japanese version:**
+# JP New cards ⚠️
 
-    * New cards ⚠️
+- ⚠️ VERY Time sensitive
+- 🇯🇵 Japanese version
+- 7am UTC - 4pm Japan
+- Happens 4 times / month
+- Announcement dates are known in advance: 10th, 15th, 25th, 30th/31st
 
-        * 7am UTC - 4pm Japan
+#### Detailed tasks
 
-        * Happens 4 times / month
+- 1st tweet, prepared before the announcement:
+    - You have to be online when new cards get released, have the tweet ready on your computer (you don't need to know anything in advance, the only thing that changes in that tweet is the image - see template)
+    - Then when it's the exact time, go to llsif.info/jp and save the banner
+    - Add the banner to the tweet you prepared in advance
+    - Copy the content of that tweet - you'll need it later
+    - Hit "Tweet"!
+    - Template:
 
-        * Announcement dates are known in advance: 10th, 15th, 25th, 30th/31st
+      <table>
+        <tr>
+          <td>🇯🇵 New cards available in Honor Scouting!<br>
+      Discover them here with images/stats/skills/downloads→ http://schoolido.lu/cards/?search ←<br>
+      #LLSIF  #スクフェス</td>
+        </tr>
+      </table>
 
-        * 1st tweet must be out max 1 min after announcement, other tweets as soon as possible but not as important
+    - Example: [tweet](https://twitter.com/schoolidolu/status/851330615857238016)
+
+![](http://i.imgur.com/PQjWvyd.png)
+
+- 2nd tweet:
+    - Open your own game and go to the scouting screen
+    - Take a screenshot
+    - Then go to the list of cards on School Idol Tomodachi
+    - Take screenshots of the new cards, with the bottom bar
+        - the UR
+        - the SSR
+        - all the SRs in one screenshot
+            - on your computer: if they're not in the same line, add &rarity=SR at the end of the URL
+            - on your phone: you should have an option to get the desktop-like view
+    - Paste the previous tweet - we're re-using the same content
+    - Images should be like this:
+        - 1st image: cropped scouting screen
+        - 2nd image: UR
+        - 3rd image: SSR
+        - 4th image: all SRs
+    - Template:
+
+      <table>
+        <tr>
+          <td>🇯🇵 New cards available in Honor Scouting!<br>
+      Discover them here with images/stats/skills/downloads→ http://schoolido.lu/cards/?search ←<br>
+      #LLSIF  #スクフェス</td>
+        </tr>
+      </table>
+
+    - Example: [tweet](https://twitter.com/schoolidolu/status/826326818118529025)
+
+WIP
+
+![](http://i.imgur.com/1KOcoaN.jpg)
 
 <table>
   <tr>
