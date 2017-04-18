@@ -83,6 +83,7 @@ This guide is a work in progress.
       </table>
 
     - Example: [thread](https://twitter.com/schoolidolu/status/841917029246488576)
+      ![](http://i.imgur.com/ZpFq3y9.jpg)
 
 - Transparents tweet: can be done a few hours after the new cards get released, not as urgent as the other ones.
     - 1st image: normal transparents all in one image
@@ -97,45 +98,35 @@ This guide is a work in progress.
           </td>
         </tr>
       </table>
-
     - Example: [tweet](https://twitter.com/schoolidolu/status/833583436908552193)
-
       ![](http://i.imgur.com/YWt1Oq3.png)
 
+- Clean UR
+    - Same as transparents, can be done a long time after the cards announcement
+    - It's only when both URs of a set get released, so once every ~3 weeks, I'd say?
+    - Images:
+        - 1st image: normal UR pair
+        - 2nd image: idolized UR pair
+        - 3rd image: guide to download UR pairs - [download the guide](https://drive.google.com/file/d/0Bw8n0yHMUHF-WDhvZFRvUnBMYlE/view)
+    - Example: [tweet](https://twitter.com/schoolidolu/status/853231773181804545)
+      ![](http://i.imgur.com/yTHOf5Y.jpg)
+    - Template:
+      <table>
+        <tr>
+          <td>🇯🇵 Download clean UR pair pictures of Valentine's Mari + Yohane on School Idol Tomodachi → http://schoolido.lu/collection/Kimono/ 👌✨<br>
+       #LLSIF #LoveLive #スクフェス</td>
+        </tr>
+    </table>
 
 
-<table>
-  <tr>
-    <td>🇯🇵 New cards available in Honor Scouting!<br>
-Discover them here with images/stats/skills/downloads→ http://schoolido.lu/cards/?search ←<br>
-#LLSIF  #スクフェス</td>
-    <td>1st image: Banner, you can find it here http://llsif.info/jp/
-2nd image: UR (screenshot from sukutomo with bottom bar)
-3rd image: SSR
-4th image: all SRs</td>
-  </tr>
-  <tr>
-    <td>🇯🇵 Riko is Pure and Perfect Lock! It's the 20th best SR event Pure.<br>
-Card's stats > http://schoolido.lu/cards/1146/SR-Sakurauchi-Riko-Pure/<br>
-#LLSIF #LoveLive #Aqours</td>
-    <td>Image: screenshot of the card on sukutomo, with bottom bar
-For all cards one by one separately, including new Ns</td>
-  </tr>
-  <tr>
-    <td>🇯🇵 Download clean UR pair pictures of Valentine's Mari + Yohane on School Idol Tomodachi → http://schoolido.lu/collection/Kimono/ 👌✨<br>
-#LLSIF #LoveLive #スクフェス</td>
-    <td>1st image: normal UR pair
-2nd image: idolized UR pair
-3rd image: guide to download UR pairs</td>
-  </tr>
-  <tr>
-    <td>🇯🇵 Download transparent images of the new Little Devil cards on School Idol Tomodachi → http://schoolido.lu/collection/Little%20Devil/ ✨<br>
-#LLSIF #LoveLive</td>
-    <td>1st image: normal transparents all in one image
-2nd image: idolized transparents all in one image
-3rd image: guide to download transparent images</td>
-  </tr>
-</table>
+***
+***
+***
+***
+***
+***
+
+For now, only the JP new cards guide is complete. Bear with me, I'll take care of the other guides o/
 
 * **🇯🇵 Japanese version:**
 
