@@ -568,6 +568,16 @@ Song Info/discuss → https://goo.gl/LsLcBn<br>
 
     * "Staff picks" activities from School Idol Tomodachi
 
+
+staff picks activities is probably the most fun role
+basically you just use the social network like you usually do
+and when you see something that stands out, that's really cute, very funny or impressive, etc
+you tweet about it!
+it's that simple~
+it helps us get more people to discover the social network side of the website and maybe join ^_^
+and if you see multiple, just tweet one right now, and then schedule the other one for the next day, then the day after, etc
+it's good to spread out content in the future
+
         * Pick interesting, funny or beautiful activities posted by our members and tweet about them. It's recommended to schedule a bunch in advance :)
 
 <table>
