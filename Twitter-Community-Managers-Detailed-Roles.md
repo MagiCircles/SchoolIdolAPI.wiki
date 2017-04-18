@@ -344,6 +344,13 @@ Preview: https://www.youtube.com/watch?v=6zupo29cYdc<br>
   </tr>
 </table>
 
+for seiyuu, you're free to write whatever you want in the tweets, we don't have specific templates
+it's just:
+- follow the seiyuu news and photos
+- when you see somethign interesting / cute / funny / people might want to know, tweet about it
+- include images and links if needed
+- if there's too many things in a single day, schedule a tweet for another day
+
 
 ### Can be done anytime
 
