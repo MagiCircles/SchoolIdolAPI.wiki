@@ -119,6 +119,45 @@ This guide is a work in progress.
     </table>
 
 
+# JP Events Announcements
+
+- ⚠️ VERY Time sensitive
+- 🇯🇵 Japanese version
+- 6am UTC - 3pm Japan
+- Happens twice / month
+- Announcement dates are known in advance: 4th and 19th
+- 1st tweet must be out max 1 min after announcement, other tweets as soon as possible but not as important
+
+- Announcement
+    - You have to wait for the database maintainer to create the event though, but you can get the tweet ready in the meantime!
+    - Go to llsif.info/jp/, download the banner
+    - Write the tweet with the event type and the 2 idols
+    - Then once the event is in the database, paste the link and hit tweet!
+    - Image: event banner
+    - Template:
+      <table>
+        <tr>
+          <td>🇯🇵 Next event is a Challenge Festival with SR Maki & Hanayo!<br>
+      Countdown before it starts → http://schoolido.lu/events/Challenge%20Festival%20Round%208/<br>
+      #LLSIF #LoveLive
+          </td>
+        </tr>
+      </table>
+    - Example: [tweet]()
+
+- Announcement of the tier
+    - To know who's tier and who's points, go to http://llsif.info/jp/, click the news to get more details and go to the part that lists the cards you can get
+    - You can google translate that part to see who's tier or points
+    - Then quote the tweet you just made and add the following sentence:
+    - Template:
+      <table>
+         <tr>
+          <td>You can get Maki by playing the event normally but to get Hanayo you'll need to place well in the final rankings! </td>
+        </tr>
+      </table>
+    - Example: [tweet]()
+
+
 ***
 ***
 ***
@@ -127,33 +166,6 @@ This guide is a work in progress.
 ***
 
 For now, only the JP new cards guide is complete. Bear with me, I'll take care of the other guides o/
-
-* **🇯🇵 Japanese version:**
-
-
-    * Events announcement ⚠️
-
-        * 6am UTC - 3pm Japan
-
-        * Happens twice / month
-
-        * Announcement dates are known in advance: 4th and 19th
-
-        * 1st tweet must be out max 1 min after announcement, other tweets as soon as possible but not as important
-
-<table>
-  <tr>
-    <td>🇯🇵 Next event is a Challenge Festival with SR Maki & Hanayo!<br>
-Countdown before it starts → http://schoolido.lu/events/Challenge%20Festival%20Round%208/<br>
-#LLSIF #LoveLive
-</td>
-    <td>Image: Event banner</td>
-  </tr>
-  <tr>
-    <td>You can get Maki by playing the event normally but to get Hanayo you'll need to place well in the final rankings! </td>
-    <td>Quote previous tweet and just add this text</td>
-  </tr>
-</table>
 
 * **🇯🇵 Japanese version:**
 
