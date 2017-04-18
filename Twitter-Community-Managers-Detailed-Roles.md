@@ -30,9 +30,9 @@ This guide is a work in progress.
 
     - Example: [tweet](https://twitter.com/schoolidolu/status/851330615857238016)
 
-![](http://i.imgur.com/PQjWvyd.png)
+      ![](http://i.imgur.com/PQjWvyd.png)
 
-- 2nd tweet:
+- 2nd tweet, same with more images:
     - Open your own game and go to the scouting screen
     - Take a screenshot
     - Then go to the list of cards on School Idol Tomodachi
@@ -60,9 +60,49 @@ This guide is a work in progress.
 
     - Example: [tweet](https://twitter.com/schoolidolu/status/826326818118529025)
 
-WIP
+      ![](http://i.imgur.com/1KOcoaN.jpg)
 
-![](http://i.imgur.com/1KOcoaN.jpg)
+- Cards tweets
+    - For each card, starting with the UR, we write a tweet with basic stats
+    - Just change the first name, attribute, skill, position in the ranking and link
+    - The image is the screenshot of the card from sukutomo
+    - Do it for each card one by one, and start with the highest rarities, UR, SSR, then SR, then N!
+    - the N also gets her tweet~
+    - It can be a thread or separate tweets, it doesn't matter
+    - You might wonder why, it's because people like retweeting just the card they really like! They usually retweet the one with all the cards (either 1st or 2nd), then retweet their best girl card~
+    - Template:
+
+      <table>
+        <tr>
+          <td>🇯🇵 Riko is Pure and Perfect Lock! It's the 20th best SR event Pure.<br>
+      Card's stats > http://schoolido.lu/cards/1146/SR-Sakurauchi-Riko-Pure/<br>
+      #LLSIF #LoveLive #Aqours</td>
+          <td>Image: screenshot of the card on sukutomo, with bottom bar
+      For all cards one by one separately, including new Ns</td>
+        </tr>
+      </table>
+
+    - Example: [thread](https://twitter.com/schoolidolu/status/841917029246488576)
+
+- Transparents tweet: can be done a few hours after the new cards get released, not as urgent as the other ones.
+    - 1st image: normal transparents all in one image
+    - 2nd image: idolized transparents all in one image
+    - 3rd image: guide to download transparent images - [download the guide](https://drive.google.com/file/d/0Bw8n0yHMUHF-Tkp6VzVtMjZOekk/view)
+    - Template:
+
+      <table>
+        <tr>
+          <td>🇯🇵 Download transparent images of the new Little Devil cards on School Idol Tomodachi → http://schoolido.lu/collection/Little%20Devil/ ✨<br>
+#LLSIF #LoveLive</td>
+          </td>
+        </tr>
+      </table>
+
+    - Example: [tweet](https://twitter.com/schoolidolu/status/833583436908552193)
+
+      ![](http://i.imgur.com/YWt1Oq3.png)
+
+
 
 <table>
   <tr>
