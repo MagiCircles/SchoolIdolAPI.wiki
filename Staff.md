@@ -13,11 +13,14 @@
 
 ### Summary
 
-Needs re-assignement: EN Events announcement (2nd), EN New cards (1st), Seiyuu news (1st)
+Needs re-assignement: EN Events announcement (2nd), EN New cards (1st)
 
 - **Hikari_dragneel**: JP New cards (1st), JP Events announcement (2nd), Staff picks activities | Backup: JP Daily content
 
 - **Idolmistress**: JP New cards (1st), JP Events announcement (1st), JP Daily content (2nd), Staff picks activities, Affiliate Links
+    - training done
+    - training confirmation done
+    - roles explained: JP New cards
 
 - **rowlet**: JP Daily content (1st), Contests schedule, Affiliate Links | Backup: JP New cards, JP Events announcement
 
@@ -27,7 +30,11 @@ Needs re-assignement: EN Events announcement (2nd), EN New cards (1st), Seiyuu n
 
 - **ryuko**: JP Event cards, EN Daily content, KLab Game Station B-sides, Events reminders, ryuko | Backup: EN New cards, EN Events announcement
 
-- **hoochMTZ**: EN Daily content (1st), ??
+- **hoochMTZ**: EN Daily content (1st), Seiyuu news (1st)
+    - training done
+    - training confirmation done
+    - roles explained: EN Daily content (1st), Seiyuu news (1st)
+    - may need an other role, suggested love live news
 
 - **Amir-chan-kun**: JP Event cards, Events reminders, Limited scouting boxes, Affiliate Links | Backup: Seiyuu news
 
@@ -93,7 +100,7 @@ Love Live! News
 
 Seiyuu news
 
-- 1st: Idolmistress
+- 1st: hoochMTZ
 - 2nd: nekocc3
 - Backup: Amir-chan-kun
 
