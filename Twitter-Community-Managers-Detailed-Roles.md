@@ -358,56 +358,60 @@ it's just:
 
 # Birthday
 
-        * At midnight Japan time, 4 images of the character
-
-        * At midnight Japan, log in today to get 5 love gems in JP
-
-        * At midnight UTC, log in today to get 5 love gems in EN
-
-        * Throughout the day: quotes/info about the character
-
-        * If we're having a giveaway: schedule too
-
-        * Otherwise, tweet to encourage people to post about it on school idol tomodachi
-
-<table>
-  <tr>
-    <td> 🗺 Until March 16th: Umi only scouting box by steps!🏹<br>
-1) 30💖 1 SR+ guaranteed<br>
-2) 40💖 1 SR+ guaranteed<br>
-3) 50💖 1 SSR+ guaranteed<br>
-#LLSIF #スクフェス</td>
-  </tr>
-  <tr>
-    <td>🗺 Until March 16th: Umi only regular scouting box available in addition to the steps box🏹<br>
-All Cards → http://schoolido.lu/cards/?search&name=Sonoda%20Umi<br>
-#LLSIF #スクフェス</td>
-  </tr>
-  <tr>
-    <td>🗺 Happy Birthday Umi! 🏹🎂<br>
-Get 5 free love gems 💝 in #LLSIF EN now<br>
-+ Vote for your favorite cards → http://schoolido.lu/contest/102/What-s-your-favorite-Umi-card--2017-ed-/<br>
-#LoveLive #ラブライブ</td>
-  </tr>
-  <tr>
+* At midnight Japan time, 4 images of the character
+    <table><tr>
+    <td>🎂 Today is Umi Sonoda's Birthday! 🏹<br>
+She's 16 y/old and loves calligraphy!<br>
+Learn more about her → http://schoolido.lu/idol/Sonoda%20Umi/<br>
+#ラブライブ #LoveLive</td><td><img src="http://i.imgur.com/94SHCIn.png"></td>
+  </tr></table>
+* At midnight Japan, log in today to get 5 love gems in JP
+    <table><tr>
     <td>
 🇯🇵 Happy Birthday Umi! 🏹🎂<br>
 Get 5 free loveca 💝 in #LLSIF JP now<br>
 + Vote for your favorite cards → http://schoolido.lu/contest/102/What-s-your-favorite-Umi-card--2017-ed-/<br>
-#LoveLive #ラブライブ</td>
-  </tr>
+#LoveLive #ラブライブ</td><td><img src="https://pbs.twimg.com/media/C6S_dMxU8AAStJc.png:large"></td>
+  </tr></table>
+* At 1am Japan, steps scouting box
+    <table>
+      <tr>
+        <td> 🗺 Until March 16th: Umi only scouting box by steps!🏹<br>
+    1) 30💖 1 SR+ guaranteed<br>
+    2) 40💖 1 SR+ guaranteed<br>
+    3) 50💖 1 SSR+ guaranteed<br>
+    #LLSIF #スクフェス</td>
+<td><img src="https://pbs.twimg.com/media/C6TGPJIU0AAJ_tP.png:large"></td>
+      </tr>
+    </table>
+* At 2am Japan, regular scouting box
+    <table>
   <tr>
-    <td>🎂 Today is Umi Sonoda's Birthday! 🏹<br>
-She's 16 y/old and loves calligraphy!<br>
-Learn more about her → http://schoolido.lu/idol/Sonoda%20Umi/<br>
-#ラブライブ #LoveLive</td>
-  </tr>
+    <td>🗺 Until March 16th: Umi only regular scouting box available in addition to the steps box🏹<br>
+All Cards → http://schoolido.lu/cards/?search&name=Sonoda%20Umi<br>
+#LLSIF #スクフェス</td><td><img src="https://pbs.twimg.com/media/C6TGCq5VMAAlP-w.png"></td>
+  </tr></table>
+* At midnight UTC, log in today to get 5 love gems in EN
+    <table>  <tr>
+    <td>🗺 Happy Birthday Umi! 🏹🎂<br>
+Get 5 free love gems 💝 in #LLSIF EN now<br>
++ Vote for your favorite cards → http://schoolido.lu/contest/102/What-s-your-favorite-Umi-card--2017-ed-/<br>
+#LoveLive #ラブライブ</td><td><img src="https://pbs.twimg.com/media/C6S_KuGUsAAPC8V.png:large"></td></tr></table>
+  </tr></table>
+* Throughout the day: quotes/info about the character
+* If we're having a giveaway: schedule too
+    <table>
   <tr>
-    <td>Celebrate Hanamaru's birthday with the School Idol Tomodachi community! 🎂<br>
-Enter our giveaway → http://schoolido.lu/activities/5232853/ ← 🎁<br>
-#Aqours #LoveLive</td>
+    <td>🏹 Celebrate Umi's birthday with the School Idol Tomodachi community! 🎂<br>
+Enter our giveaway → http://schoolido.lu/activities/5347821/ ← 🎁🎉<br>
+#Aqours #LoveLive</td><td><img src="https://pbs.twimg.com/media/C67AR5OV0AAuED-.jpg"></td>
   </tr>
 </table>
+* Otherwise, tweet to encourage people to post about it on school idol tomodachi
+
+***
+
+# Contests
 
 * **Schedule:**
 
