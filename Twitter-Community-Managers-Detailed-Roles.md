@@ -356,7 +356,7 @@ it's just:
 
 * **Schedule:**
 
-    * Birthday
+# Birthday
 
         * At midnight Japan time, 4 images of the character
 
