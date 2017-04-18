@@ -20,7 +20,8 @@ Needs re-assignement: EN Events announcement (2nd), EN New cards (1st)
 - **Idolmistress**: JP New cards (1st), JP Events announcement (1st), JP Daily content (2nd), Staff picks activities, Affiliate Links
     - training done
     - training confirmation done
-    - roles explained: JP New cards
+    - roles explained: JP New cards, JP Events announcement, JP Daily content
+    - missing roles to explain: Staff picks activities, Affiliate Links
 
 - **rowlet**: JP Daily content (1st), Contests schedule, Affiliate Links | Backup: JP New cards, JP Events announcement
 
@@ -37,8 +38,13 @@ Needs re-assignement: EN Events announcement (2nd), EN New cards (1st)
     - may need an other role, suggested love live news
 
 - **Amir-chan-kun**: JP Event cards, Events reminders, Limited scouting boxes, Affiliate Links | Backup: Seiyuu news
+    - training done
 
 - **nekocc3**: Seiyuu news (2nd), Events reminders | Backup: Love Live! News
+    - training done
+    - training confirmation done
+    - roles explained: Events reminders
+    - missing roles to explain: Love Live! News, Seiyuu news
 
 - **Weedspagon**: Birthday schedule, Limited scouting boxes, MASTER/B-sides reminders
 
