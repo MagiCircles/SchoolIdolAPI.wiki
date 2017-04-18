@@ -4,7 +4,7 @@ This guide is a work in progress.
 
 # JP New cards ⚠️
 
-- ⚠️ VERY Time sensitive
+- ⚠️ VERY Time sensitive (< 1 min)
 - 🇯🇵 Japanese version
 - 7am UTC - 4pm Japan
 - Happens 4 times / month
@@ -90,14 +90,7 @@ This guide is a work in progress.
     - 2nd image: idolized transparents all in one image
     - 3rd image: guide to download transparent images - [download the guide](https://drive.google.com/file/d/0Bw8n0yHMUHF-Tkp6VzVtMjZOekk/view)
     - Template:
-
-      <table>
-        <tr>
-          <td>🇯🇵 Download transparent images of the new Little Devil cards on School Idol Tomodachi → http://schoolido.lu/collection/Little%20Devil/ ✨<br>
-#LLSIF #LoveLive</td>
-          </td>
-        </tr>
-      </table>
+      <table><tr><td>🇯🇵 Download transparent images of the new Little Devil cards on School Idol Tomodachi → http://schoolido.lu/collection/Little%20Devil/ ✨<br>#LLSIF #LoveLive</td></td></tr></table>
     - Example: [tweet](https://twitter.com/schoolidolu/status/833583436908552193)
       ![](http://i.imgur.com/YWt1Oq3.png)
 
@@ -109,7 +102,7 @@ This guide is a work in progress.
         - 2nd image: idolized UR pair
         - 3rd image: guide to download UR pairs - [download the guide](https://drive.google.com/file/d/0Bw8n0yHMUHF-WDhvZFRvUnBMYlE/view)
     - Example: [tweet](https://twitter.com/schoolidolu/status/853231773181804545)
-      ![](http://i.imgur.com/yTHOf5Y.jpg)
+        ![](http://i.imgur.com/yTHOf5Y.jpg)
     - Template:
       <table>
         <tr>
@@ -121,12 +114,14 @@ This guide is a work in progress.
 
 # JP Events Announcements
 
-- ⚠️ VERY Time sensitive
+- ⚠️ VERY Time sensitive (< 1 min)
 - 🇯🇵 Japanese version
 - 6am UTC - 3pm Japan
 - Happens twice / month
 - Announcement dates are known in advance: 4th and 19th
 - 1st tweet must be out max 1 min after announcement, other tweets as soon as possible but not as important
+
+#### Detailed tasks
 
 - Announcement
     - You have to wait for the database maintainer to create the event though, but you can get the tweet ready in the meantime!
