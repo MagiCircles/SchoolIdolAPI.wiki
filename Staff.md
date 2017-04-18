@@ -16,6 +16,9 @@
 Needs re-assignement: EN Events announcement (2nd), EN New cards (1st)
 
 - **Hikari_dragneel**: JP New cards (1st), JP Events announcement (2nd), Staff picks activities | Backup: JP Daily content
+    - training done
+    - training confirmation done
+    - roles explained: JP New cards (1st), JP Events announcement (2nd), Staff picks activities, JP Daily content
 
 - **Idolmistress**: JP New cards (1st), JP Events announcement (1st), JP Daily content (2nd), Staff picks activities, Affiliate Links
     - training done
