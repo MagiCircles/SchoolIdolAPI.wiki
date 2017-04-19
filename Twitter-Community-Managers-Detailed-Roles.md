@@ -565,24 +565,27 @@ Song Info/discuss → https://goo.gl/LsLcBn<br>
 
 * **Schedule:**
 
-    * "Staff picks" activities from School Idol Tomodachi
+# Staff picks
 
+- NOT Time sensitive (anytime)
+- Can be scheduled
 
-staff picks activities is probably the most fun role
-basically you just use the social network like you usually do
-and when you see something that stands out, that's really cute, very funny or impressive, etc
-you tweet about it!
-it's that simple~
-it helps us get more people to discover the social network side of the website and maybe join ^_^
-and if you see multiple, just tweet one right now, and then schedule the other one for the next day, then the day after, etc
-it's good to spread out content in the future
+Pick interesting, funny or beautiful activities posted by our members and tweet about them. It's recommended to schedule a bunch in advance :)
 
-        * Pick interesting, funny or beautiful activities posted by our members and tweet about them. It's recommended to schedule a bunch in advance :)
+- Staff picks activities is probably the most fun role
+- Basically you just use the social network like you usually do, and when you see something that stands out, that's really cute, very funny or impressive, etc, you tweet about it! It's that simple~
+- It helps us get more people to discover the social network side of the website and maybe join ^_^
+- If you see multiple, just tweet one right now, and then schedule the other one for the next day, then the day after, etc. It's good to spread out content in the future.
 
-<table>
+- Example: [tweet](https://twitter.com/schoolidolu/status/842928042703958016)
+  ![](http://i.imgur.com/HtAvWSZ.png)
+
+- Template:
+    <table>
   <tr>
     <td>友-member Vi☆iaii noticed something about the new Dengeki G→ http://schoolido.lu/activities/5464396/<br>
-#Aqours #ラブライブ #lovelive_sunshine Join us for 🌟 content</td>
+Join us for 🌟 content!<br>
+#Aqours #ラブライブ #lovelive_sunshine</td>
   </tr>
 </table>
 
