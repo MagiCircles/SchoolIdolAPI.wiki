@@ -28,6 +28,8 @@ Needs re-assignement: EN Events announcement (2nd), EN New cards (1st), MASTER/B
     - missing roles to explain: Staff picks activities, Affiliate Links
 
 - **rowlet**: JP Daily content (1st), Contests schedule, Affiliate Links | Backup: JP New cards, JP Events announcement
+    - training done
+    - training confirmation in progress
 
 - **Maralina**: ??, Birthday schedule, Contests schedule, Affiliate Links
 
@@ -35,7 +37,7 @@ Needs re-assignement: EN Events announcement (2nd), EN New cards (1st), MASTER/B
 
 - **ryuko**: JP Event cards, EN Daily content, KLab Game Station B-sides, Events reminders, MASTER/B-sides reminders | Backup: EN New cards, EN Events announcement
     - training done
-    - training confirmation ongoing
+    - training confirmation in progress
 
 - **hoochMTZ**: EN Daily content (1st), Seiyuu news (1st)
     - training done
