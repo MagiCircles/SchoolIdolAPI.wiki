@@ -13,12 +13,13 @@
 
 ### Summary
 
-Needs re-assignement: EN Events announcement (2nd), EN New cards (1st)
+Needs re-assignement: EN Events announcement (2nd), EN New cards (1st), MASTER/B-sides reminders
 
 - **Hikari_dragneel**: JP New cards (1st), JP Events announcement (2nd), Staff picks activities | Backup: JP Daily content
     - training done
     - training confirmation done
     - roles explained: JP New cards (1st), JP Events announcement (2nd), Staff picks activities, JP Daily content
+    - ready 🎉
 
 - **Idolmistress**: JP New cards (1st), JP Events announcement (1st), JP Daily content (2nd), Staff picks activities, Affiliate Links
     - training done
@@ -32,7 +33,9 @@ Needs re-assignement: EN Events announcement (2nd), EN New cards (1st)
 
 - **Cradlesong**: EN Events announcement (1st), EN Daily content (1st), EN New cards (2nd), KLab Game Station B-sides, Love Live! News (1st), Limited scouting boxes
 
-- **ryuko**: JP Event cards, EN Daily content, KLab Game Station B-sides, Events reminders, ryuko | Backup: EN New cards, EN Events announcement
+- **ryuko**: JP Event cards, EN Daily content, KLab Game Station B-sides, Events reminders, MASTER/B-sides reminders | Backup: EN New cards, EN Events announcement
+    - training done
+    - training confirmation ongoing
 
 - **hoochMTZ**: EN Daily content (1st), Seiyuu news (1st)
     - training done
