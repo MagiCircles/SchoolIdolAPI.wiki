@@ -85,7 +85,8 @@ This guide is a work in progress.
     - Example: [thread](https://twitter.com/schoolidolu/status/841917029246488576)
       ![](http://i.imgur.com/ZpFq3y9.jpg)
 
-- Transparents tweet: can be done a few hours after the new cards get released, not as urgent as the other ones.
+- Transparents tweet
+    - Can be done a few hours after the new cards get released (up to 12h), not as urgent as the other ones.
     - 1st image: normal transparents all in one image
     - 2nd image: idolized transparents all in one image
     - 3rd image: guide to download transparent images - [download the guide](https://drive.google.com/file/d/0Bw8n0yHMUHF-Tkp6VzVtMjZOekk/view)
@@ -95,7 +96,7 @@ This guide is a work in progress.
       ![](http://i.imgur.com/YWt1Oq3.png)
 
 - Clean UR
-    - Same as transparents, can be done a long time after the cards announcement
+    - Same as transparents, can be done a long time after the cards announcement (up to 12h)
     - It's only when both URs of a set get released, so once every ~3 weeks, I'd say?
     - Images:
         - 1st image: normal UR pair
@@ -138,7 +139,8 @@ This guide is a work in progress.
           </td>
         </tr>
       </table>
-    - Example: [tweet]()
+    - Example: [tweet](https://twitter.com/schoolidolu/status/854575655568244736)
+      ![](http://i.imgur.com/LG2gYFM.png)
 
 - Announcement of the tier
     - To know who's tier and who's points, go to http://llsif.info/jp/, click the news to get more details and go to the part that lists the cards you can get
@@ -150,26 +152,27 @@ This guide is a work in progress.
           <td>You can get Maki by playing the event normally but to get Hanayo you'll need to place well in the final rankings! </td>
         </tr>
       </table>
-    - Example: [tweet]()
+    - Example: [tweet](https://twitter.com/schoolidolu/status/854580698019229696)
+      ![](http://i.imgur.com/roL9I9g.png)
 
+# JP Daily Content
 
-***
-***
-***
-***
-***
-***
+- ⏰ Time sensitive (< 1 hour)
+- 🇯🇵 Japanese version
+- 3pm UTC - midnight Japan
+- Every single day
 
-For now, only the JP new cards guide is complete. Bear with me, I'll take care of the other guides o/
+#### Detailed tasks
 
-* **🇯🇵 Japanese version:**
+Everyday at midnight JP, open your game to check for new content and tweet about it.
 
+- 
 
     * Daily content
 
-        * 3pm UTC - midnight Japan
+        * 
 
-        * Every single day
+        * 
 
         * In-game news, login bonuses, ten fes comics, sticker shop updates and b-side songs
 
@@ -221,6 +224,25 @@ link to the site could be either:
 - OR for tenfes you can also link to the profiles of the characters featured in the tenfes comic, for example: https://twitter.com/schoolidolu/status/827371949621800960
 - for sticker shop updates, you can provide a link to the list of cards available in the sticker shop. for example, if you make the URL http://schoolido.lu/cards/?ids=1,2,3 only the cards 1, 2 and 3 will appear. you can use that to link to a list of cards. so search for the cards in the sticker shop, write down a list of IDs and make a URL with that list
 - for the b-sides songs or new songs, we have the list of songs, so just link to a specific song, example: https://twitter.com/schoolidolu/status/721000877864128513
+
+
+
+
+
+
+***
+***
+***
+***
+***
+***
+
+For now, only the JP new cards guide is complete. Bear with me, I'll take care of the other guides o/
+
+* **🇯🇵 Japanese version:**
+
+
+
 
 * **🇯🇵 Japanese version:**
 
