@@ -558,6 +558,9 @@ Check out the TOP 10 → http://schoolido.lu/contest/result/102/What-s-your-favo
         * 1 day before the end
 
         * 12 hours before the end
+        * When it ends
+
+Example: https://twitter.com/search?f=tweets&q=from%3Aschoolidolu%20Maki%2FHanayo%20Challenge%20Festival!%20&src=typd
 
 <table>
   <tr>
