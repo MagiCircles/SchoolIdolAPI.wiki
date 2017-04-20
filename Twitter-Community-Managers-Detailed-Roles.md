@@ -112,7 +112,6 @@ This guide is a work in progress.
         </tr>
     </table>
 
-
 # JP Events Announcements
 
 - ⚠️ VERY Time sensitive (< 1 min)
@@ -164,85 +163,95 @@ This guide is a work in progress.
 
 #### Detailed tasks
 
-Everyday at midnight JP, open your game to check for new content and tweet about it.
+- Everyday at midnight JP, open your game.
+- Check for new content and tweet about it.
+- Check for content in this order:
+    - In-game news
+    - Login bonuses
+    - Ten fes comics
+    - Sticker shop updates
+    - B-side songs or new songs
+    - New stories
+- You should always include an image and a link.
+- Read the details below for each content:
 
-- 
+##### In-game news
 
-    * Daily content
+-  If it's a long news, write an activity ([how to](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/How-to-post-an-activity%3F)) with more details, link to that activity
+-  Example: [tweet](https://twitter.com/schoolidolu/status/841851986039324672)
+  ![](http://i.imgur.com/xWuBgRZ.jpg)
 
-        * 
+```
+🇯🇵#LLSIF announcements🎉
+- 2 new events types!
+- Contest: Design #LLSIF cards Halloween costume!
+- Better daily log in bonuses!
+- MASTER Daily songs! 
+```
 
-        * 
+```
+>🎉 School Idol Fan Packs are available now!<br>
+Details copied here→ http://schoolido.lu/activities/5489841/<br>
+#ラブライブ #LoveLive #LLSIF
+```
 
-        * In-game news, login bonuses, ten fes comics, sticker shop updates and b-side songs
+##### Login bonuses
 
-<table>
-  <tr>
-    <td>🇯🇵 Log in 7 days in April to get 3 promo UR / μ's 1st years!<br>
-Card's info / stats → http://schoolido.lu/cards/?ids=872,873,874 #LoveLive #LLSIF</td>
-  </tr>
-  <tr>
-    <td>🇯🇵#LLSIF announcements🎉
-2 new events types!
-Contest: Design #LLSIF cards Halloween costume!
-Better daily log in bonuses!
-MASTER Daily songs! </td>
-  </tr>
-  <tr>
-    <td>🇯🇵 Today is the 1st day of #Aqours 1st #LoveLive! ~Step! ZERO to ONE~<br>
+- If you can get a card, link to that card, or multiple cards, link to the list of cards :)
+- Example: [tweet](https://twitter.com/schoolidolu/status/836491094770630656)
+  ![](http://i.imgur.com/0zDx9R5.jpg)
+
+```
+🇯🇵 Log in 7 days in April to get 3 promo UR / μ's 1st years!<br>
+Card's info / stats → http://schoolido.lu/cards/?ids=872,873,874 #LoveLive #LLSIF
+```
+```
+🇯🇵 Today is the 1st day of #Aqours 1st #LoveLive! ~Step! ZERO to ONE~<br>
 Log in to #LLSIF JP to get a free scouting ticket! ✨<br>
-#スクフェス #ラブライブ</td>
-  </tr>
-  <tr>
-    <td>🇯🇵 New Transfer Student Festival (TenFes) episode!<br>
+#スクフェス #ラブライブ
+```
+
+##### Ten fes comics
+
+- Create an activity with the comic as an image and link to that activity
+- or you can also link to the profiles of the characters featured in the tenfes comic. Example: [tweet](https://twitter.com/schoolidolu/status/827371949621800960)
+      ![](http://i.imgur.com/FQUDZNv.png)
+
+```
+🇯🇵 New Transfer Student Festival (TenFes) episode!<br>
 Featuring:<br>
 - http://schoolido.lu/idols/Saeki%20Reine/<br>
 - http://schoolido.lu/idol/Tsukishima%20Yuuka/<br>
-#LLSIF #LoveLive #スクフェス</td>
-  </tr>
-  <tr>
-    <td>🇯🇵 #LLSIF Sticker Shop rotation changed!<br>
+#LLSIF #LoveLive #スクフェス
+```
+
+##### Sticker shop updates
+
+- You can provide a link to the list of cards available in the sticker shop. for example, if you make the URL `http://schoolido.lu/cards/?ids=1,2,3` only the cards 1, 2 and 3 will appear. you can use that to link to a list of cards. so search for the cards in the sticker shop, write down a list of IDs and make a URL with that list
+- Example: [tweet](https://twitter.com/schoolidolu/status/826588904992051200)
+  ![](http://i.imgur.com/2xV3d1k.jpg)
+
+```
+🇯🇵 #LLSIF Sticker Shop rotation changed!<br>
 Dec Eli+Nozomi May Rin+Hanayo Chinese Nico+Kotori Animal v2 Honoka+Maki ✨<br>
-→ http://schoolido.lu/cards/?ids=203,196,187,180,397,378,708,701</td>
-  </tr>
-  <tr>
-    <td>🎉 School Idol Fan Packs are available now!<br>
-Details copied here→ http://schoolido.lu/activities/5489841/<br>
-#ラブライブ #LoveLive #LLSIF</td>
-  </tr>
-  <tr>
-    <td>🇯🇵 JP #LLSIF<br>
+→ http://schoolido.lu/cards/?ids=203,196,187,180,397,378,708,701
+```
+
+##### B-side songs or new songs available
+
+- We have the list of songs, so just link to a specific song
+- Example: [tweet](https://twitter.com/schoolidolu/status/721000877864128513) and [tweet](https://twitter.com/schoolidolu/status/842176978912391168)
+
+![](http://i.imgur.com/5ZId4QR.png)
+
+![](http://i.imgur.com/HgcP3Tj.jpg)
+
+
+```
+🇯🇵 JP #LLSIF<br>
 Have you played the 529🎶 10⭐️ "Natsu, Owaranaide" [Master] version yet?<br>
-→ https://goo.gl/cnDJQA #LoveLive #スクフェス #ラブライブ</td>
-  </tr>
-</table>
-
-link to the site could be either:
-
-- write an activity (https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/How-to-post-an-activity%3F) with more details, link to that activity
-- for log in bonuses, if you can get a card, link to that card, or multiple cards, link to the list of cards :)
-- if the new thing is a tenfes comic, create an activity with the comic as an image and link to that activity
-- OR for tenfes you can also link to the profiles of the characters featured in the tenfes comic, for example: https://twitter.com/schoolidolu/status/827371949621800960
-- for sticker shop updates, you can provide a link to the list of cards available in the sticker shop. for example, if you make the URL http://schoolido.lu/cards/?ids=1,2,3 only the cards 1, 2 and 3 will appear. you can use that to link to a list of cards. so search for the cards in the sticker shop, write down a list of IDs and make a URL with that list
-- for the b-sides songs or new songs, we have the list of songs, so just link to a specific song, example: https://twitter.com/schoolidolu/status/721000877864128513
-
-
-
-
-
-
-***
-***
-***
-***
-***
-***
-
-For now, only the JP new cards guide is complete. Bear with me, I'll take care of the other guides o/
-
-* **🇯🇵 Japanese version:**
-
-
+→ https://goo.gl/cnDJQA #LoveLive #スクフェス #ラブライブ
+```
 
 # JP Event cards
 
@@ -283,35 +292,245 @@ For now, only the JP new cards guide is complete. Bear with me, I'll take care o
     - Example: [tweet](https://twitter.com/schoolidolu/status/833583436908552193)
       ![](http://i.imgur.com/YWt1Oq3.png)
 
-* **🗺 English version:**
+# EN New cards ⚠️
 
-    *See Japanese version for tweet examples, just replace the flag*
+- ⚠️ VERY Time sensitive (< 1 min)
+- 🗺 English version
+- 9am UTC
+- Happens ~4 times / month
+- Dates change, but you can know them in advance:
+    - [ **Aqours** ] When the event is announced, you know the date when the event ends. New Aqours cards get released 1 hour after the end of the event, when the maintenance ends.
+    - [ **μ's** ] The 1st day of the event, an in-game news will introduce the upcoming limited scouting box. This news will mention that they won't contain cards scheduled to be released at a certain date in the middle of the event. This is the date when the μ's cards will be released!
+- If the first part of a collection has already been released, we know that the next part will be released. We can schedule all tweets in advance and don't have to worry about being on time ;)
+- Fow new collections, we don't have a way to know which collection will be released next, as the order might be different from Japanese version. We can, however, predict all the possible collections and prepare images/tweets in advance.
 
-    * New cards ⚠️
+#### Detailed tasks
 
-        * 9am UTC
+- Before the cards get released, prepare in advance the following tweets:
+   - Go to http://schoolido.lu/cards/ and take a screenshot of all the cards that could be released, with the bottom bar:
+        - the UR
+        - the SSR
+        - all the SRs in one screenshot
+            - on your computer: if they're not in the same line, add &rarity=SR at the end of the URL
+            - on your phone: you should have an option to get the desktop-like view
+   - Search for the banner when it was released in Japanese version: [link to search](https://twitter.com/search?f=tweets&q=from%3Aschoolidolu%20new%20cards%20honor%20scouting&src=typd), then crop this image to remove any Japanese text (example: [tweet](https://twitter.com/schoolidolu/status/851721535786283009))
+   - Prepare this tweet:
+    <table>
+        <tr>
+          <td>🗺 New cards available in Honor Scouting!<br>
+      Discover them here with images/stats/skills/downloads→ http://schoolido.lu/cards/?search&is_world=on ←<br>
+      #LLSIF  #スクフェス</td>
+        </tr>
+      </table>
+    - With the following images:
+        - 1st image: cropped banner from when Japanese version got it
+        - 2nd image: UR
+        - 3rd image: SSR
+        - 4th image: all SRs
+- 1st tweet, prepared before the announcement:
+    - You have to be online when new cards get released, have multiple tweets ready on your computer for all the possible collections
+    - Then when it's the exact time, go to llsif.info/en and check which collection got released
+    - Go to the tweet you prepared that has the correct collection and hit "Tweet"!
+    - Example: [tweet](https://twitter.com/schoolidolu/status/851721535786283009)
+      ![](http://i.imgur.com/pttURTH.jpg)
 
-        * Happens ~4 times / month
+- Cards tweets
+    - For each card, starting with the UR, we write a tweet with basic stats
+    - Just change the first name, attribute, skill, position in the ranking and link
+    - The image is the screenshot of the card from sukutomo
+    - Do it for each card one by one, and start with the highest rarities, UR, SSR, then SR, then N!
+    - the N also gets her tweet~
+    - It can be a thread or separate tweets, it doesn't matter
+    - You might wonder why, it's because people like retweeting just the card they really like! They usually retweet the one with all the cards (either 1st or 2nd), then retweet their best girl card~
+    - Template:
 
-        * Dates unknown, but can be calculated: end of event + middle of event
+      <table>
+        <tr>
+          <td>🗺 Riko is Pure and Perfect Lock! It's the 20th best SR event Pure.<br>
+      Card's stats > http://schoolido.lu/cards/1146/SR-Sakurauchi-Riko-Pure/<br>
+      #LLSIF #LoveLive #Aqours</td>
+          <td>Image: screenshot of the card on sukutomo, with bottom bar
+      For all cards one by one separately, including new Ns</td>
+        </tr>
+      </table>
 
-    * Event announcement ⚠️
+    - Example: [thread](https://twitter.com/schoolidolu/status/841917029246488576)
+      ![](http://i.imgur.com/ZpFq3y9.jpg)
 
-        * 8am UTC
+- Transparents tweet
+    - Can be done a few hours after the new cards get released (up to 12h), not as urgent as the other ones.
+    - 1st image: normal transparents all in one image
+    - 2nd image: idolized transparents all in one image
+    - 3rd image: guide to download transparent images - [download the guide](https://drive.google.com/file/d/0Bw8n0yHMUHF-Tkp6VzVtMjZOekk/view)
+    - Template:
+      <table><tr><td>🗺 Download transparent images of the new Little Devil cards on School Idol Tomodachi → http://schoolido.lu/collection/Little%20Devil/ ✨<br>#LLSIF #LoveLive</td></td></tr></table>
+    - Example: [tweet](https://twitter.com/schoolidolu/status/833583436908552193)
+      ![](http://i.imgur.com/YWt1Oq3.png)
 
-        * Happens ~twice a month
+- Clean UR
+    - Same as transparents, can be done a long time after the cards announcement (up to 12h)
+    - It's only when both URs of a set get released, so once every ~3 weeks, I'd say?
+    - Images:
+        - 1st image: normal UR pair
+        - 2nd image: idolized UR pair
+        - 3rd image: guide to download UR pairs - [download the guide](https://drive.google.com/file/d/0Bw8n0yHMUHF-WDhvZFRvUnBMYlE/view)
+    - Example: [tweet](https://twitter.com/schoolidolu/status/853231773181804545)
+        ![](http://i.imgur.com/yTHOf5Y.jpg)
+    - Template:
+      <table>
+        <tr>
+          <td>🗺 Download clean UR pair pictures of Valentine's Mari + Yohane on School Idol Tomodachi → http://schoolido.lu/collection/Kimono/ 👌✨<br>
+       #LLSIF #LoveLive #スクフェス</td>
+        </tr>
+    </table>
 
-        * Dates unknown, needs to check everyday between events
+# EN Events Announcements
 
-    * Daily content
+- ⚠️ VERY Time sensitive (< 1 min)
+- 🗺 English version
+- 8am UTC
+- Happens twice / month
+- Announcement dates are unknown, but we can know them in advance:
+   - When **Aqours** cards get released (at the end of an event), the banner on the homepage will tell you until when the rate is higher for these new cards. This is the date when the next event will start, so the announcement will be the day before.
+   - For example, this banner shows that the cards will have a higher rate until the 29th, which means the event starts on the 29th, so you can get ready to announce the event on the 28th! *Just imagine that this is an Aqours banner, OK? couldn't find a recent image ;p *
+     ![](http://i.imgur.com/t6Acfbl.png)
+- 1st tweet must be out max 1 min after announcement, other tweets as soon as possible but not as important
 
-        * Midnight UTC
+#### Detailed tasks
 
-        * Every single day
+- Announcement
+    - Get ready before:
+        - Open [the list of upcoming events](http://schoolido.lu/events/?is_world=off&reverse_order=on)
+    - Go to llsif.info/en/, download the banner and check which event it is
+    - Write the tweet with the event type and the 2 idols
+    - Go back to the page you previously opened and get the link to the event
+    - Paste the link and hit tweet!
+    - Image: EN event banner
+    - Template:
+      <table>
+        <tr>
+          <td>🗺 Next event is a Challenge Festival with SR Maki & Hanayo!<br>
+      Countdown before it starts → http://schoolido.lu/events/Challenge%20Festival%20Round%208/<br>
+      #LLSIF #LoveLive
+          </td>
+        </tr>
+      </table>
+    - Example: [tweet](https://twitter.com/schoolidolu/status/853881518493540353)
+      ![](http://i.imgur.com/TTCNPcu.png)
 
-        * In-game news, login bonuses, ten fes comics, sticker shop updates and b-side songs
+- Announcement of the tier
+    - To know who's tier and who's points, go to http://llsif.info/en/, click the news to get more details and go to the part that lists the cards you can get
+    - Then quote the tweet you just made and add the following sentence:
+    - Template:
+      <table>
+         <tr>
+          <td>You can get Maki by playing the event normally but to get Hanayo you'll need to place well in the final rankings! </td>
+        </tr>
+      </table>
+    - Example: [tweet](https://twitter.com/schoolidolu/status/854580698019229696)
+      ![](http://i.imgur.com/roL9I9g.png)
 
-    * KLab Game Station B-sides
+
+# EN Daily Content
+
+- ⏰ Time sensitive (< 1 hour)
+- 🗺 Japanese version
+- midnight UTC
+- Every single day
+
+#### Detailed tasks
+
+- Everyday at midnight JP, open your game.
+- Check for new content and tweet about it.
+- Check for content in this order:
+    - In-game news
+    - Login bonuses
+    - Ten fes comics
+    - Sticker shop updates
+    - B-side songs or new songs
+    - New stories
+- You should always include an image and a link.
+- Read the details below for each content:
+
+##### In-game news
+
+-  If it's a long news, write an activity ([how to](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/How-to-post-an-activity%3F)) with more details, link to that activity
+-  Example: [tweet](https://twitter.com/schoolidolu/status/841851986039324672)
+  ![](http://i.imgur.com/xWuBgRZ.jpg)
+
+```
+🗺#LLSIF announcements🎉
+- 2 new events types!
+- Contest: Design #LLSIF cards Halloween costume!
+- Better daily log in bonuses!
+- MASTER Daily songs! 
+```
+
+```
+>🎉 School Idol Fan Packs are available now!<br>
+Details copied here→ http://schoolido.lu/activities/5489841/<br>
+#ラブライブ #LoveLive #LLSIF
+```
+
+##### Login bonuses
+
+- If you can get a card, link to that card, or multiple cards, link to the list of cards :)
+- Example: [tweet](https://twitter.com/schoolidolu/status/836491094770630656)
+  ![](http://i.imgur.com/0zDx9R5.jpg)
+
+```
+🗺 Log in 7 days in April to get 3 promo UR / μ's 1st years!<br>
+Card's info / stats → http://schoolido.lu/cards/?ids=872,873,874 #LoveLive #LLSIF
+```
+```
+🗺 Today is the 1st day of #Aqours 1st #LoveLive! ~Step! ZERO to ONE~<br>
+Log in to #LLSIF JP to get a free scouting ticket! ✨<br>
+#スクフェス #ラブライブ
+```
+
+##### Ten fes comics
+
+- Create an activity with the comic as an image and link to that activity
+- or you can also link to the profiles of the characters featured in the tenfes comic. Example: [tweet](https://twitter.com/schoolidolu/status/827371949621800960)
+      ![](http://i.imgur.com/FQUDZNv.png)
+
+```
+🗺 New Transfer Student Festival (TenFes) episode!<br>
+Featuring:<br>
+- http://schoolido.lu/idols/Saeki%20Reine/<br>
+- http://schoolido.lu/idol/Tsukishima%20Yuuka/<br>
+#LLSIF #LoveLive #スクフェス
+```
+
+##### Sticker shop updates
+
+- You can provide a link to the list of cards available in the sticker shop. for example, if you make the URL `http://schoolido.lu/cards/?ids=1,2,3` only the cards 1, 2 and 3 will appear. you can use that to link to a list of cards. so search for the cards in the sticker shop, write down a list of IDs and make a URL with that list
+- Example: [tweet](https://twitter.com/schoolidolu/status/826588904992051200)
+  ![](http://i.imgur.com/2xV3d1k.jpg)
+
+```
+🗺 #LLSIF Sticker Shop rotation changed!<br>
+Dec Eli+Nozomi May Rin+Hanayo Chinese Nico+Kotori Animal v2 Honoka+Maki ✨<br>
+→ http://schoolido.lu/cards/?ids=203,196,187,180,397,378,708,701
+```
+
+##### B-side songs or new songs available
+
+- We have the list of songs, so just link to a specific song
+- Example: [tweet](https://twitter.com/schoolidolu/status/721000877864128513) and [tweet](https://twitter.com/schoolidolu/status/842176978912391168)
+
+![](http://i.imgur.com/5ZId4QR.png)
+
+![](http://i.imgur.com/HgcP3Tj.jpg)
+
+
+```
+🗺 JP #LLSIF<br>
+Have you played the 529🎶 10⭐️ "Natsu, Owaranaide" [Master] version yet?<br>
+→ https://goo.gl/cnDJQA #LoveLive #スクフェス #ラブライブ
+```
+
+# KLab Game Station B-sides
 
         * Watch weekly episodes
 
