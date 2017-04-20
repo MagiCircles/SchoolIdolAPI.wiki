@@ -220,6 +220,7 @@ Have you played the 529🎶 10⭐️ "Natsu, Owaranaide" [Master] version yet?<b
 link to the site could be either:
 
 - write an activity (https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/How-to-post-an-activity%3F) with more details, link to that activity
+- for log in bonuses, if you can get a card, link to that card, or multiple cards, link to the list of cards :)
 - if the new thing is a tenfes comic, create an activity with the comic as an image and link to that activity
 - OR for tenfes you can also link to the profiles of the characters featured in the tenfes comic, for example: https://twitter.com/schoolidolu/status/827371949621800960
 - for sticker shop updates, you can provide a link to the list of cards available in the sticker shop. for example, if you make the URL http://schoolido.lu/cards/?ids=1,2,3 only the cards 1, 2 and 3 will appear. you can use that to link to a list of cards. so search for the cards in the sticker shop, write down a list of IDs and make a URL with that list
