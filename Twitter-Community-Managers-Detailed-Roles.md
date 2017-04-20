@@ -319,6 +319,20 @@ For now, only the JP new cards guide is complete. Bear with me, I'll take care o
 
         * https://www.youtube.com/channel/UCBKuE98xlGETCGyWZblyH5w
 
+
+I recommend you to subscribe to get notified when klab game station starts streaming!
+they you can either watch the thing or just wait and only watch the love live part
+i think the love live part is usually at the beginning so you don't have to watch everything
+they sometimes announce things in advance!
+so just like EN daily content, when they announce something on klab game stations, you tweet about it~
+this goes for things they confirm as well!
+here's a "confirmation" tweet for example: https://twitter.com/schoolidolu/status/842211749461819392
+with the screenshot of the show
+most of the time though, the only thing you'll have to tweet about is the b-sides exclusive songs
+there's 2 separate tweets to make: https://twitter.com/schoolidolu/status/839682872415932416
+1st tweet has one image: the jacket of the song
+2nd tweet has 2 images: screenshot of the show with the jacket of the song visible + screenshot of the show with the tips to clear the song
+
 <table>
   <tr>
     <td>🗺 WILD STARS will be in B-sides from March 11th to 17th! More rewards✨🎉<br>
