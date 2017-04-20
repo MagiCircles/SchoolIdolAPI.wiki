@@ -2,7 +2,20 @@ Twitter Detailed role
 
 This guide is a work in progress.
 
-# JP New cards ⚠️
+Scroll to your role:
+
+- [JP New cards](#jp-new-cards)
+- [JP Events Announcements](#jp-events-announcements)
+- [JP Daily Content](#jp-daily-content)
+- [JP Event cards](#jp-event-cards)
+
+- [EN New cards](#en-new-cards)
+- [EN Events Announcements](#en-events-announcements)
+- [EN Daily Content](#en-daily-content)
+
+- [KLab Game Station B-sides](#-klab-game-station-b-sides)
+
+# JP New cards
 
 - ⚠️ VERY Time sensitive (< 1 min)
 - 🇯🇵 Japanese version
@@ -292,7 +305,7 @@ Have you played the 529🎶 10⭐️ "Natsu, Owaranaide" [Master] version yet?<b
     - Example: [tweet](https://twitter.com/schoolidolu/status/833583436908552193)
       ![](http://i.imgur.com/YWt1Oq3.png)
 
-# EN New cards ⚠️
+# EN New cards
 
 - ⚠️ VERY Time sensitive (< 1 min)
 - 🗺 English version
@@ -532,21 +545,21 @@ Have you played the 529🎶 10⭐️ "Natsu, Owaranaide" [Master] version yet?<b
 
 # KLab Game Station B-sides
 
-        * Watch weekly episodes
+- Every week or so
+- Slightly time sensitive (< 12 hours)
+- Happens once a week or so
 
-        * twitch.tv/klabgamesstation
+#### Detailed tasks
 
-        * https://www.youtube.com/channel/UCBKuE98xlGETCGyWZblyH5w
-
-
-I recommend you to subscribe to get notified when klab game station starts streaming!
-they you can either watch the thing or just wait and only watch the love live part
-i think the love live part is usually at the beginning so you don't have to watch everything
-they sometimes announce things in advance!
-so just like EN daily content, when they announce something on klab game stations, you tweet about it~
-this goes for things they confirm as well!
-here's a "confirmation" tweet for example: https://twitter.com/schoolidolu/status/842211749461819392
-with the screenshot of the show
+- It's recommended to subscribe to the Twitch channel and get notified on your mobile app when the channel starts streaming!
+- Watch weekly episodes
+        - twitch.tv/klabgamesstation
+        - https://www.youtube.com/channel/UCBKuE98xlGETCGyWZblyH5w
+- You can either watch the thing or just wait and only watch the love live part. I think the love live part is usually at the beginning so you don't have to watch everything.
+- They sometimes announce things in advance! When they announce something on klab game stations, you tweet about it~ [See how to tweet about daily EN content](#en-daily-content)
+- This goes for things they confirm as well!
+    - Example of a "confirmation" tweet: [tweet](https://twitter.com/schoolidolu/status/842211749461819392)
+    - with the screenshot of the show
 most of the time though, the only thing you'll have to tweet about is the b-sides exclusive songs
 there's 2 separate tweets to make: https://twitter.com/schoolidolu/status/839682872415932416
 1st tweet has one image: the jacket of the song
