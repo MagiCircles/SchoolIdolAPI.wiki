@@ -29,7 +29,8 @@ Needs re-assignement: EN Events announcement (2nd), EN New cards (1st), MASTER/B
 
 - **rowlet**: JP Daily content (1st), Contests schedule, Affiliate Links | Backup: JP New cards, JP Events announcement
     - training done
-    - training confirmation in progress
+    - training confirmation done - waiting for list of extra twitter followed
+    - roles explained: JP Daily content (1st)
 
 - **Maralina**: ??, Birthday schedule, Contests schedule, Affiliate Links
     - training done
@@ -37,7 +38,7 @@ Needs re-assignement: EN Events announcement (2nd), EN New cards (1st), MASTER/B
 
 - **Cradlesong**: EN Events announcement (1st), EN Daily content (1st), EN New cards (2nd), KLab Game Station B-sides, Love Live! News (1st), Limited scouting boxes
     - training done
-    - training confirmation in progress
+    - training confirmation done - waiting for iftt alarms
 
 - **ryuko**: JP Event cards, EN Daily content, KLab Game Station B-sides, Events reminders, MASTER/B-sides reminders | Backup: EN New cards, EN Events announcement
     - training done
