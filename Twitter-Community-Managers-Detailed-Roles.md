@@ -644,3 +644,15 @@ Reserve yours now! 🌎🎉<br>
 #ラブライブ</td>
   </tr>
 </table>
+
+
+
+FAQ
+===
+
+Timezones?
+
+- When you schedule tweets on tweetdeck the time you enter and see on the list of scheduled tweets is your own timezone
+- On School Idol Tomodachi, the event dates and times have their timezones displayed next to them
+- JP in-game news are always in Japan timezone
+- EN in-game news will always specify the timezone, but most of the time it says "UTC"
