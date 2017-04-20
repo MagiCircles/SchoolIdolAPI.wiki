@@ -36,11 +36,13 @@ Needs re-assignement: EN Events announcement (2nd), EN New cards (1st), MASTER/B
     - training confirmation in progress
 
 - **Cradlesong**: EN Events announcement (1st), EN Daily content (1st), EN New cards (2nd), KLab Game Station B-sides, Love Live! News (1st), Limited scouting boxes
+    - training done
+    - training confirmation in progress
 
 - **ryuko**: JP Event cards, EN Daily content, KLab Game Station B-sides, Events reminders, MASTER/B-sides reminders | Backup: EN New cards, EN Events announcement
     - training done
     - training confirmation in progress
-    - roles explained: JP Event cards
+    - roles explained: JP Event cards, EN Daily content, 
 
 - **hoochMTZ**: EN Daily content (1st), Seiyuu news (1st)
     - training done
