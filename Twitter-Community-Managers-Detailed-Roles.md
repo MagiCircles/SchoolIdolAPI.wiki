@@ -243,25 +243,44 @@ For now, only the JP new cards guide is complete. Bear with me, I'll take care o
 
 
 
+# JP Event cards
 
-* **🇯🇵 Japanese version:**
+- 🇯🇵 Japanese version
+- 4pm Japan time
+- Happens twice a month
+- Dates are known in advance: 5th and 20th
 
+- Cards tweets
+    - ⏰ Time sensitive (< 1 hour)
+    - For each event card (2 SRs + 1 N), we write a tweet with basic stats
+    - Just change the first name, attribute, skill, position in the ranking and link
+    - The image is the screenshot of the card from sukutomo (with bottom bar!)
+    - Do it for each card one by one, and start with the highest rarities, SRs then N!
+    - It can be a thread or separate tweets, it doesn't matter
+    - Template:
 
-    * Event cards
+      <table>
+        <tr>
+          <td>🇯🇵 Riko is Pure and Perfect Lock! It's the 20th best SR event Pure.<br>
+      Card's stats > http://schoolido.lu/cards/1146/SR-Sakurauchi-Riko-Pure/<br>
+      #LLSIF #LoveLive #Aqours</td>
+          <td>Image: screenshot of the card on sukutomo, with bottom bar
+      For all cards one by one separately, including new Ns</td>
+        </tr>
+      </table>
 
-        * When the event cards get added to the db
+    - Example: [thread](https://twitter.com/schoolidolu/status/841917029246488576)
+      ![](http://i.imgur.com/ZpFq3y9.jpg)
 
-        * Happens right when the event starts
-
-<table>
-  <tr>
-    <td>🇯🇵 Token event cards: Nico is Score up, Rin is Perfect Lock 👹<br>
-All cards stats+info here → http://schoolido.lu/collection/Setsubun/<br>
-#スクフェス #LoveLive #LLSIF</td>
-    <td>Screenshot of the cards from sukutomo with bottom border</td>
-  </tr>
-</table>
-
+- Transparents tweet
+    - Can be done a few hours after the event starts (up to 12h), not as urgent as the other ones.
+    - 1st image: normal transparents all in one image
+    - 2nd image: idolized transparents all in one image
+    - 3rd image: guide to download transparent images - [download the guide](https://drive.google.com/file/d/0Bw8n0yHMUHF-Tkp6VzVtMjZOekk/view)
+    - Template:
+      <table><tr><td>🇯🇵 Download transparent images of the new Little Devil cards on School Idol Tomodachi → http://schoolido.lu/collection/Little%20Devil/ ✨<br>#LLSIF #LoveLive</td></td></tr></table>
+    - Example: [tweet](https://twitter.com/schoolidolu/status/833583436908552193)
+      ![](http://i.imgur.com/YWt1Oq3.png)
 
 * **🗺 English version:**
 
@@ -531,6 +550,7 @@ Check out the TOP 10 → http://schoolido.lu/contest/result/102/What-s-your-favo
 This means you have one hour to watch all the Honoka side stories!<br>
 Here → http://schoolido.lu/cards/?name=Kousaka%20Honoka&with_side_story=on</td>
   </tr>
+<td>:flag_jp: The #LLSIF Medley Festival just started! Are you gonna rush to get Hanamaru? Share your time! Countdown → https://t.co/xsG0JJ8N7O #スクフェス</td>
   <tr>
     <td>🇯🇵 Halfway through the #LLSIF Maki/Hanayo Challenge Festival! How are you doing?<br>
 Countdown+Info+Discuss → http://schoolido.lu/events/Challenge%20Festival%20Round%208/
