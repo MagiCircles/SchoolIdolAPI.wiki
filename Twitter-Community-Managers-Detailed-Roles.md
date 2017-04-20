@@ -316,7 +316,33 @@ Watch → https://www.youtube.com/watch?v=7ZpTbeOM2G4<br>
 </table>
 
 
-* **LoveLive! Content:**
+# LoveLive News
+
+for love live news it's a little bit more time consuming, because you have to follow all the news from various platforms very closely. "Love Live" means the whole license, not just the game, which includes the anime, the concerts, the merch, events, etc(edited)
+did you also set the alarms for new reddit posts? that's requried for love live news
+for love live news i also recommend you to get notifications for most of the twitter accounts that were listed in the video
+another good thing to know: most of the time new love live things get announced at 9 am or 10 am japan time
+so it's a good time to check
+most important things get announced on twitter, and most of the time the official tweet will link to the official love live website with an article that gives more information
+can you speak Japanese?
+most of the team can't, but google translate and the context is usually enough to understand what the news is about
+if you still can't guess, feel free to ask people in #chat, other people might help understand what the news is about
+download images to illustrate the new thing
+and take screenshots if needed as well
+then write a tweet to summarize that
+if you can't fit everything in one tweet, you can write an activity on school idol tomodachi (here's how: https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/How-to-post-an-activity%3F) and link to the activity in your tweet
+GitHub
+SchoolIdolTomodachi/SchoolIdolAPI
+SchoolIdolAPI - The ultimate resource for LLSIF players
+
+but most of the time things can fit in one tweet with the image that goes with it :smiley:
+for love live news... you can really write things the way you want!
+there's no specific template or anything :smiley:
+examples of love live news
+
+once you see this message, tell me if that works for you!
+and if you have any question
+
 
     * Important announcements, new merch, other LL news (including SIFAC)
 
