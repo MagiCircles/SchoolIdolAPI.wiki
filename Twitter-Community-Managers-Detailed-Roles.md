@@ -15,6 +15,7 @@ Finished guides:
 
 - [KLab Game Station B-sides](#klab-game-station-b-sides)
 - [Love Live! News](#lovelive-news)
+- [Seiyuu News](#seiyuu-news)
 
 # JP New cards
 
@@ -608,6 +609,7 @@ Here are the steps to follow when you see something getting announced:
 - If you can't fit everything in one tweet, you can write an activity on school idol tomodachi ([here's how](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/How-to-post-an-activity%3F)) and link to the activity in your tweet
 - Note: Most of the time things can fit in one tweet with the image that goes with it.
 - We don't have templates... you can really write things the way you want!
+- If a lot of things or new merch get announced the same day, schedule tweets for the upcoming days. It's good to spread out news. However, if it's something big, or something a lot of people have been waiting for, tweet it right away!
 
 #### ⚠️ Important  ⚠️ 
 
@@ -658,19 +660,16 @@ It's voiced by Yohane's voice actress Aikyan<br>
 
 # Seiyuu News
 
+- Seiyuu = voice actresses
 - Every day, whenever you're awake, when you see something, tweet about it
-- Make sure you get alarms from major Twitter accounts, Reddit informations, and various news websites. Learn more about alarms and notifications [here](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/Community-Manager#how-to-never-miss-any-announcement).
+- Make sure you get alarms from all the seiyuus Twitter account ([see list](https://twitter.com/schoolidolu/lists/seiyuus/members)) and their Instagram account. Learn more about alarms and notifications [here](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/Community-Manager#how-to-never-miss-any-announcement).
+- You can find the seiyuu's instagram account on each of the idols pages [here](http://schoolido.lu/idols/).
 - We have 24 hours coverage with staff members in different timezones
-- Slightly time sensitive (< 12 hours)
-- Time consuming!
-- Good thing to know: most important, major Love Live things (like new anime, new projects, new big things, new important figures, etc) get announced at 9 am or 10 am Japan time
-- You have to follow all the news from various platforms very closely.
-- "Love Live" means the whole license, not just the game, which includes the anime, the concerts, the merch, events, other games, etc.
-- Most important things get announced on twitter, and most of the time the official tweet will link to the official Love Live website with an article that gives more information
+- Slightly time sensitive (< 48 hours)
 
 #### Detailed tasks
 
-Here are the steps to follow when you see something getting announced:
+Here are the steps to follow when you see something getting announced from a seiyuu, or a seiyuu posting a photo:
 
 - Figure out what it's about. If there's a link for more details, click the link. Use Google Translate or equivalent if you can't read Japanese, and don't hesitate to ask on Discord if you can't figure it out.
 - Download images to illustrate the new thing. You may also take screenshots if needed.
@@ -678,10 +677,12 @@ Here are the steps to follow when you see something getting announced:
 - If you can't fit everything in one tweet, you can write an activity on school idol tomodachi ([here's how](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/How-to-post-an-activity%3F)) and link to the activity in your tweet
 - Note: Most of the time things can fit in one tweet with the image that goes with it.
 - We don't have templates... you can really write things the way you want!
+- If many pictures/things get posted the same day, schedule them for the next day to spread out a bit.
+- **Note: most of the time, seiyuus will just post photos of themselves, without announcing anything specific. In that case, just add a cute description and post the photo~**
 
 #### ⚠️ Important  ⚠️ 
 
-- If it's about new merch, before publishing the tweet, go to [this link](http://www.cdjapan.co.jp/series/3208?order=new&page=1) to see if the item is available to order or pre-order with international shipping.
+- Seiyuus will often tweet about their new products, such as a new albun, new single, new blu-ray, etc. Before publishing your tweet, go to [this link](http://www.cdjapan.co.jp/) and search for that item to see if it's available to order or pre-order with international shipping. Most of the time, it will be!
 - If it is, follow this guide to create a link, and use that link in your tweet:
     - Take the last part of the item URL.
         - Example: `http://www.cdjapan.co.jp/product/NEOGDS-23120`
@@ -689,10 +690,9 @@ Here are the steps to follow when you see something getting announced:
     - Copy it at the end of this URL: `http://www.cdjapan.co.jp/aff/click.cgi/PytJTGW7Lok/5590/A364348/product%2F`
         - Example final URL: `http://www.cdjapan.co.jp/aff/click.cgi/PytJTGW7Lok/5590/A364348/product%2FNEOGDS-231207`
 
-- If you can't find it, you may direct link to a Japanese shop and mention that it's only available in Japan. Most of the time, I recommend you to write the following sentence:
-  `Japan only but we'll tell you if/when it ships worldwide.`
+- If you can't find it, just announce it without any link, and later when it becomes available, make another link with the tweet.
 
-News come from Twitter + Instagram
+#### Examples of Seiyuu tweets
 
 <table>
   <tr>
@@ -706,13 +706,6 @@ Preview: https://www.youtube.com/watch?v=6zupo29cYdc<br>
 #ラブライブ #LoveLive</td>
   </tr>
 </table>
-
-for seiyuu, you're free to write whatever you want in the tweets, we don't have specific templates
-it's just:
-- follow the seiyuu news and photos
-- when you see somethign interesting / cute / funny / people might want to know, tweet about it
-- include images and links if needed
-- if there's too many things in a single day, schedule a tweet for another day
 
 - [tweet](https://twitter.com/schoolidolu/status/842301869808525312)
   ![](http://i.imgur.com/QXY1QAd.jpg)
