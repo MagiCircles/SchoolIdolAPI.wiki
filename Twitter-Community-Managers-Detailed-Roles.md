@@ -13,8 +13,8 @@ Finished guides:
 - [EN Events Announcements](#en-events-announcements)
 - [EN Daily Content](#en-daily-content)
 
-- [KLab Game Station B-sides](#-klab-game-station-b-sides)
-- [Love Live! News](#love-live-news)
+- [KLab Game Station B-sides](#klab-game-station-b-sides)
+- [Love Live! News](#lovelive-news)
 
 # JP New cards
 
