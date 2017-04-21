@@ -2,18 +2,19 @@ Twitter Detailed role
 
 This guide is a work in progress.
 
-Scroll to your role:
+Finished guides:
 
-- [JP New cards](#jp-new-cards)
+- [JP New Cards](#jp-new-cards)
 - [JP Events Announcements](#jp-events-announcements)
 - [JP Daily Content](#jp-daily-content)
-- [JP Event cards](#jp-event-cards)
+- [JP Event Cards](#jp-event-cards)
 
-- [EN New cards](#en-new-cards)
+- [EN New Cards](#en-new-cards)
 - [EN Events Announcements](#en-events-announcements)
 - [EN Daily Content](#en-daily-content)
 
 - [KLab Game Station B-sides](#-klab-game-station-b-sides)
+- [Love Live! News](#love-live-news)
 
 # JP New cards
 
@@ -443,7 +444,6 @@ Have you played the 529🎶 10⭐️ "Natsu, Owaranaide" [Master] version yet?<b
     - Example: [tweet](https://twitter.com/schoolidolu/status/854580698019229696)
       ![](http://i.imgur.com/roL9I9g.png)
 
-
 # EN Daily Content
 
 - ⏰ Time sensitive (< 1 hour)
@@ -560,59 +560,78 @@ Have you played the 529🎶 10⭐️ "Natsu, Owaranaide" [Master] version yet?<b
 - This goes for things they confirm as well!
     - Example of a "confirmation" tweet: [tweet](https://twitter.com/schoolidolu/status/842211749461819392)
     - with the screenshot of the show
-most of the time though, the only thing you'll have to tweet about is the b-sides exclusive songs
-there's 2 separate tweets to make: https://twitter.com/schoolidolu/status/839682872415932416
-1st tweet has one image: the jacket of the song
-2nd tweet has 2 images: screenshot of the show with the jacket of the song visible + screenshot of the show with the tips to clear the song
-
-<table>
+      ![](http://i.imgur.com/8vgDpsP.jpg)
+- Most of the time though, the only thing you'll have to tweet about is the B-sides exclusive songs. There's 2 separate tweets to make for this.
+- 1st tweet:
+    <table>
   <tr>
     <td>🗺 WILD STARS will be in B-sides from March 11th to 17th! More rewards✨🎉<br>
 Song Info+discuss it → http://schoolido.lu/songs/WILD%20STARS/<br>
 #LLSIF #LoveLive</td>
-    <td>Image: song cover</td>
+</table>
   </tr>
+    - Image: song cover
+    - Example: [tweet](https://twitter.com/schoolidolu/status/839682747505377280)
+      ![](http://i.imgur.com/My5876u.jpg)
+- 2nd tweet
+   <table>
   <tr>
     <td>🗺 WILD STARS was featured in KLabGamesStation 19 with 3 tips to clear the EXPERT song 👾🎉<br>
 Watch → https://www.youtube.com/watch?v=7ZpTbeOM2G4<br>
 #LLSIF #LoveLive</td>
-    <td>1st Image: Screenshot of the KlabGamesStation live stream, when the song is about to start where we can see the cover
-2nd image: Screenshot of the KlabGamesStation live stream where we see the tips to clear the song</td>
   </tr>
 </table>
-
+    - 1st Image: Screenshot of the KlabGamesStation live stream, when the song is about to start where we can see the cover
+    - 2nd image: Screenshot of the KlabGamesStation live stream where we see the tips to clear the song
+    - Example: [tweet](https://twitter.com/schoolidolu/status/839682872415932416)
+      ![](http://i.imgur.com/oST1Fan.png)
 
 # LoveLive News
 
-for love live news it's a little bit more time consuming, because you have to follow all the news from various platforms very closely. "Love Live" means the whole license, not just the game, which includes the anime, the concerts, the merch, events, etc(edited)
-did you also set the alarms for new reddit posts? that's requried for love live news
-for love live news i also recommend you to get notifications for most of the twitter accounts that were listed in the video
-another good thing to know: most of the time new love live things get announced at 9 am or 10 am japan time
-so it's a good time to check
-most important things get announced on twitter, and most of the time the official tweet will link to the official love live website with an article that gives more information
-can you speak Japanese?
-most of the team can't, but google translate and the context is usually enough to understand what the news is about
-if you still can't guess, feel free to ask people in #chat, other people might help understand what the news is about
-download images to illustrate the new thing
-and take screenshots if needed as well
-then write a tweet to summarize that
-if you can't fit everything in one tweet, you can write an activity on school idol tomodachi (here's how: https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/How-to-post-an-activity%3F) and link to the activity in your tweet
-GitHub
-SchoolIdolTomodachi/SchoolIdolAPI
-SchoolIdolAPI - The ultimate resource for LLSIF players
+- Every day, whenever you're awake, when you see something, tweet about it
+- Make sure you get alarms from major Twitter accounts, Reddit informations, and various news websites. Learn more about alarms and notifications [here](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/Community-Manager#how-to-never-miss-any-announcement).
+- We have 24 hours coverage with staff members in different timezones
+- Slightly time sensitive (< 12 hours)
+- Time consuming!
+- Good thing to know: most important, major Love Live things (like new anime, new projects, new big things, new important figures, etc) get announced at 9 am or 10 am Japan time
+- You have to follow all the news from various platforms very closely.
+- "Love Live" means the whole license, not just the game, which includes the anime, the concerts, the merch, events, other games, etc.
+- Most important things get announced on twitter, and most of the time the official tweet will link to the official Love Live website with an article that gives more information
 
-but most of the time things can fit in one tweet with the image that goes with it :smiley:
-for love live news... you can really write things the way you want!
-there's no specific template or anything :smiley:
-examples of love live news
+#### Detailed tasks
 
-once you see this message, tell me if that works for you!
-and if you have any question
+Here are the steps to follow when you see something getting announced:
 
+- Figure out what it's about. If there's a link for more details, click the link. Use Google Translate or equivalent if you can't read Japanese, and don't hesitate to ask on Discord if you can't figure it out.
+- Download images to illustrate the new thing. You may also take screenshots if needed.
+- Write a tweet to summarize the news.
+- If you can't fit everything in one tweet, you can write an activity on school idol tomodachi ([here's how](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/How-to-post-an-activity%3F)) and link to the activity in your tweet
+- Note: Most of the time things can fit in one tweet with the image that goes with it.
+- We don't have templates... you can really write things the way you want!
 
-    * Important announcements, new merch, other LL news (including SIFAC)
+#### ⚠️ Important  ⚠️ 
 
-        * Happens all the time, unknown dates, needs to follow news closely
+- If it's about new merch, before publishing the tweet, go to [this link](http://www.cdjapan.co.jp/series/3208?order=new&page=1) to see if the item is available to order or pre-order with international shipping.
+- If it is, follow this guide to create a link, and use that link in your tweet:
+    - Take the last part of the item URL.
+        - Example: `http://www.cdjapan.co.jp/product/NEOGDS-23120`
+        - Last part is: `NEOGDS-23120`
+    - Copy it at the end of this URL: `http://www.cdjapan.co.jp/aff/click.cgi/PytJTGW7Lok/5590/A364348/product%2F`
+        - Example final URL: `http://www.cdjapan.co.jp/aff/click.cgi/PytJTGW7Lok/5590/A364348/product%2FNEOGDS-231207`
+
+- If you can't find it, you may direct link to a Japanese shop and mention that it's only available in Japan. Most of the time, I recommend you to write the following sentence:
+  `Japan only but we'll tell you if/when it ships worldwide.`
+
+#### Examples of Love Live News tweet:
+
+- [tweet](https://twitter.com/schoolidolu/status/842558970698989572)
+  ![](http://i.imgur.com/juWZPr5.jpg)
+
+- [tweet](https://twitter.com/schoolidolu/status/842558625071550464)
+  ![](http://i.imgur.com/l3Bgbhq.jpg)
+
+- [tweet](https://twitter.com/schoolidolu/status/841855148649467904)
+  ![](http://i.imgur.com/c4iKR6m.jpg)
 
 <table>
   <tr>
@@ -633,12 +652,47 @@ It's voiced by Yohane's voice actress Aikyan<br>
   </tr>
 </table>
 
-* **LoveLive! Content:**
+***
+***
+***
 
+# Seiyuu News
 
-    * Seiyuu news and photos
+- Every day, whenever you're awake, when you see something, tweet about it
+- Make sure you get alarms from major Twitter accounts, Reddit informations, and various news websites. Learn more about alarms and notifications [here](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/Community-Manager#how-to-never-miss-any-announcement).
+- We have 24 hours coverage with staff members in different timezones
+- Slightly time sensitive (< 12 hours)
+- Time consuming!
+- Good thing to know: most important, major Love Live things (like new anime, new projects, new big things, new important figures, etc) get announced at 9 am or 10 am Japan time
+- You have to follow all the news from various platforms very closely.
+- "Love Live" means the whole license, not just the game, which includes the anime, the concerts, the merch, events, other games, etc.
+- Most important things get announced on twitter, and most of the time the official tweet will link to the official Love Live website with an article that gives more information
 
-        * News come from Twitter + Instagram
+#### Detailed tasks
+
+Here are the steps to follow when you see something getting announced:
+
+- Figure out what it's about. If there's a link for more details, click the link. Use Google Translate or equivalent if you can't read Japanese, and don't hesitate to ask on Discord if you can't figure it out.
+- Download images to illustrate the new thing. You may also take screenshots if needed.
+- Write a tweet to summarize the news.
+- If you can't fit everything in one tweet, you can write an activity on school idol tomodachi ([here's how](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/How-to-post-an-activity%3F)) and link to the activity in your tweet
+- Note: Most of the time things can fit in one tweet with the image that goes with it.
+- We don't have templates... you can really write things the way you want!
+
+#### ⚠️ Important  ⚠️ 
+
+- If it's about new merch, before publishing the tweet, go to [this link](http://www.cdjapan.co.jp/series/3208?order=new&page=1) to see if the item is available to order or pre-order with international shipping.
+- If it is, follow this guide to create a link, and use that link in your tweet:
+    - Take the last part of the item URL.
+        - Example: `http://www.cdjapan.co.jp/product/NEOGDS-23120`
+        - Last part is: `NEOGDS-23120`
+    - Copy it at the end of this URL: `http://www.cdjapan.co.jp/aff/click.cgi/PytJTGW7Lok/5590/A364348/product%2F`
+        - Example final URL: `http://www.cdjapan.co.jp/aff/click.cgi/PytJTGW7Lok/5590/A364348/product%2FNEOGDS-231207`
+
+- If you can't find it, you may direct link to a Japanese shop and mention that it's only available in Japan. Most of the time, I recommend you to write the following sentence:
+  `Japan only but we'll tell you if/when it ships worldwide.`
+
+News come from Twitter + Instagram
 
 <table>
   <tr>
@@ -660,6 +714,8 @@ it's just:
 - include images and links if needed
 - if there's too many things in a single day, schedule a tweet for another day
 
+- [tweet](https://twitter.com/schoolidolu/status/842301869808525312)
+  ![](http://i.imgur.com/QXY1QAd.jpg)
 
 ### Can be done anytime
 
