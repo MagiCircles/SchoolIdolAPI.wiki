@@ -30,15 +30,17 @@ Needs re-assignement: EN Events announcement (2nd), EN New cards (1st), MASTER/B
 - **rowlet**: JP Daily content (1st), Contests schedule, Affiliate Links | Backup: JP New cards, JP Events announcement
     - training done
     - training confirmation done - waiting for list of extra twitter followed
-    - roles explained: JP Daily content (1st)
+    - roles explained: JP Daily content (1st), Contests - waiting for guide confirmation
 
 - **Maralina**: ??, Birthday schedule, Contests schedule, Affiliate Links
     - training done
-    - training confirmation in progress
+    - training confirmation done
+    - roles explained: pending confirmation of birthday/contests guides
 
 - **Cradlesong**: EN Events announcement (1st), EN Daily content (1st), EN New cards (2nd), KLab Game Station B-sides, Love Live! News (1st), Limited scouting boxes
     - training done
     - training confirmation done - waiting for iftt alarms
+    - roles explained: EN events announcements
 
 - **ryuko**: JP Event cards, EN Daily content, KLab Game Station B-sides, Events reminders, MASTER/B-sides reminders | Backup: EN New cards, EN Events announcement
     - training done
@@ -55,6 +57,7 @@ Needs re-assignement: EN Events announcement (2nd), EN New cards (1st), MASTER/B
 - **Amir-chan-kun**: JP Event cards, Events reminders, Limited scouting boxes, Affiliate Links | Backup: Seiyuu news
     - training done
     - training confirmation in progress
+    - no response after multiple days
 
 - **nekocc3**: Seiyuu news (2nd), Events reminders | Backup: Love Live! News
     - training done
