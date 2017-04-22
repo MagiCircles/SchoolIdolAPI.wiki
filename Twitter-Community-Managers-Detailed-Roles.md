@@ -18,6 +18,7 @@ Finished guides:
 - [Seiyuu News](#seiyuu-news)
 
 - [Birthday Schedule](#birthday-schedule)
+- [Contests Schedule](#contests-schedule)
 
 # JP New cards
 
