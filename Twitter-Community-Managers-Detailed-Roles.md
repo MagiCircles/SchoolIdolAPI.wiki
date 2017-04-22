@@ -735,14 +735,14 @@ Preview: https://www.youtube.com/watch?v=6zupo29cYdc<br>
 - The same day, at midnight Japan time, 4 images of the character
     - It's not possible to schedule multiple images from Tweetdeck, so prepare the tweet and the images and send that to @db0 on Discord and she will schedule it for you.
     - My source for HD images is [this website](https://yande.re/) (⚠️ also has 18+ content)
+    - Example: [tweet](https://twitter.com/schoolidolu/status/841665255231115264)
+      ![](http://i.imgur.com/NMpQpOA.jpg)
     <table><tr>
     <td>🎂 Today is Umi Sonoda's Birthday! 🏹<br>
     She's 16 y/old and loves calligraphy!<br>
     Learn more about her → http://schoolido.lu/idol/Sonoda%20Umi/<br>
     #ラブライブ #LoveLive</td><td><img src="http://i.imgur.com/94SHCIn.png"></td>
       </tr></table>
-    - Example: [tweet](https://twitter.com/schoolidolu/status/841665255231115264)
-      ![](http://i.imgur.com/NMpQpOA.jpg)
 
 
 - At midnight Japan, tweet to suggest to log in today to get 5 love gems in JP
