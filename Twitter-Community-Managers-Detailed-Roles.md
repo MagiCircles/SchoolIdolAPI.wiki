@@ -724,12 +724,12 @@ Preview: https://www.youtube.com/watch?v=6zupo29cYdc<br>
       </tr>
     </table>
      - Regular scouting box
-    <table>
-      <tr>
-        <td>🗺 Until March 16th: Umi only regular scouting box available in addition to the steps box🏹<br>
-           All Cards → http://schoolido.lu/cards/?search&name=Sonoda%20Umi<br>
-          #LLSIF #スクフェス</td><td><img src="https://pbs.twimg.com/media/C6TGCq5VMAAlP-w.png"></td>
-      </tr></table> 
+        <table>
+          <tr>
+            <td>🗺 Until March 16th: Umi only regular scouting box available in addition to the steps box🏹<br>
+               All Cards → http://schoolido.lu/cards/?search&name=Sonoda%20Umi<br>
+              #LLSIF #スクフェス</td><td><img src="https://pbs.twimg.com/media/C6TGCq5VMAAlP-w.png"></td>
+          </tr></table> 
 
 
 - The same day, at midnight Japan time, 4 images of the character
