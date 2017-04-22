@@ -725,40 +725,45 @@ Preview: https://www.youtube.com/watch?v=6zupo29cYdc<br>
     </table>
      - Regular scouting box
     <table>
-  <tr>
-    <td>🗺 Until March 16th: Umi only regular scouting box available in addition to the steps box🏹<br>
-All Cards → http://schoolido.lu/cards/?search&name=Sonoda%20Umi<br>
-#LLSIF #スクフェス</td><td><img src="https://pbs.twimg.com/media/C6TGCq5VMAAlP-w.png"></td>
-  </tr></table> 
-* The same day, at midnight Japan time, 4 images of the character
+      <tr>
+        <td>🗺 Until March 16th: Umi only regular scouting box available in addition to the steps box🏹<br>
+           All Cards → http://schoolido.lu/cards/?search&name=Sonoda%20Umi<br>
+          #LLSIF #スクフェス</td><td><img src="https://pbs.twimg.com/media/C6TGCq5VMAAlP-w.png"></td>
+      </tr></table> 
+
+
+- The same day, at midnight Japan time, 4 images of the character
     - It's not possible to schedule multiple images from Tweetdeck, so prepare the tweet and the images and send that to @db0 on Discord and she will schedule it for you.
     - My source for HD images is [this website](https://yande.re/) (⚠️ also has 18+ content)
     <table><tr>
     <td>🎂 Today is Umi Sonoda's Birthday! 🏹<br>
-She's 16 y/old and loves calligraphy!<br>
-Learn more about her → http://schoolido.lu/idol/Sonoda%20Umi/<br>
-#ラブライブ #LoveLive</td><td><img src="http://i.imgur.com/94SHCIn.png"></td>
-  </tr></table>
+    She's 16 y/old and loves calligraphy!<br>
+    Learn more about her → http://schoolido.lu/idol/Sonoda%20Umi/<br>
+    #ラブライブ #LoveLive</td><td><img src="http://i.imgur.com/94SHCIn.png"></td>
+      </tr></table>
     - Example: [tweet](https://twitter.com/schoolidolu/status/841665255231115264)
       ![](http://i.imgur.com/NMpQpOA.jpg)
-* At midnight Japan, tweet to suggest to log in today to get 5 love gems in JP
+
+
+- At midnight Japan, tweet to suggest to log in today to get 5 love gems in JP
     <table><tr>
     <td>
-🇯🇵 Happy Birthday Umi! 🏹🎂<br>
-Get 5 free loveca 💝 in #LLSIF JP now<br>
-+ Vote for your favorite cards → http://schoolido.lu/contest/102/What-s-your-favorite-Umi-card--2017-ed-/<br>
-#LoveLive #ラブライブ</td><td><img src="https://pbs.twimg.com/media/C6S_dMxU8AAStJc.png:large"></td>
-  </tr></table>
-* At midnight UTC, log in today to get 5 love gems in EN
+    🇯🇵 Happy Birthday Umi! 🏹🎂<br>
+    Get 5 free loveca 💝 in #LLSIF JP now<br>
+    + Vote for your favorite cards → http://schoolido.lu/contest/102/What-s-your-favorite-Umi-card--2017-ed-/<br>
+    #LoveLive #ラブライブ</td><td><img src="https://pbs.twimg.com/media/C6S_dMxU8AAStJc.png:large"></td>
+      </tr></table>
+
+- At midnight UTC, log in today to get 5 love gems in EN
     <table>  <tr>
-    <td>🗺 Happy Birthday Umi! 🏹🎂<br>
-Get 5 free love gems 💝 in #LLSIF EN now<br>
-+ Vote for your favorite cards → http://schoolido.lu/contest/102/What-s-your-favorite-Umi-card--2017-ed-/<br>
-#LoveLive #ラブライブ</td><td><img src="https://pbs.twimg.com/media/C6S_KuGUsAAPC8V.png:large"></td></tr></table>
-  </tr></table>
+        <td>🗺 Happy Birthday Umi! 🏹🎂<br>
+    Get 5 free love gems 💝 in #LLSIF EN now<br>
+    + Vote for your favorite cards → http://schoolido.lu/contest/102/What-s-your-favorite-Umi-card--2017-ed-/<br>
+    #LoveLive #ラブライブ</td><td><img src="https://pbs.twimg.com/media/C6S_KuGUsAAPC8V.png:large"></td></tr></table>
+      </tr></table>
 
 
-* Throughout the day: quotes/info about the character.
+- Throughout the day: quotes/info about the character.
     - Find funny parts of the anime and use a screenshot
     - Share animated GIFs with quotes
     - Go through the cards, watch the stories, take a screenshot of the story, share a link to watch the story with a guide ([download guide here]()) - Example: [tweet](https://twitter.com/schoolidolu/status/854779133322293248)
