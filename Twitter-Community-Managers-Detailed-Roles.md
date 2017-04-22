@@ -795,66 +795,96 @@ Enter our giveaway → http://schoolido.lu/activities/5347821/ ← 🎁🎉<br>
     - Example: [tweet](https://twitter.com/schoolidolu/status/829872275029504001)
       ![](http://i.imgur.com/WnpVdQq.jpg)
 
-***
-***
-***
-***
-***
-***
+# Contests Schedule
 
-# Contests
+- For School Idol Tomodachi only, not linked with the game itself
+- A few times a month
+- The list of upcoming contests is [here](https://docs.google.com/spreadsheets/d/1XA3RDWEE1eOD_PS0MNkHskezI192jWZg9iW2OJxT4zg/edit#gid=0)
+- Only administrators can add contests in the database.
+- When a contest has been added in the database, you will get a message from the administrator who added it, asking you to schedule the contests tweet :)
 
-* **Schedule:**
-    * Contests
+#### Detailed Tasks
 
-        * When it starts (1am UTC)
+You will receive the following information:
+- Link to the contest voting page
+- Illustration
 
-        * In the middle of the contest
+From the link to the contest page, you can extract the following information that you will need:
+- Link to the results page
+- Exact name of the contest
+- Day when it starts/ends
+- Who designed the banner
+- If it's a short contest (~5 days) or a long contest (~12 days)
 
-        * 2 days before the end
+For all the tweets that you will schedule, use the illustration of the contest. You may add "2 days left" or things like that if you want.
 
-        * 1 day before the end
+Schedule the following tweets:
 
-        * 12 hours before the end
+- When it starts (1am UTC)
+    - Announce a new contest, introduce it with a short sentence.
+    - You can rewrite the question if you can't think of anything, but it's already on the image, so it's better to write something else.
+    - Link to the voting page
+    - Example:
+      ```
+      New Special Contest!
+      Our favorite N idols deserve more love~
+      Vote for your favorite here →       http://schoolido.lu/contest/183/Who-s-your-favorite-idol-from-Shion-Girls-Academy-/
+      #LLSIF #LoveLive
+      ```
+      ![](http://i.imgur.com/GFvadNi.png)
 
-        * When it ends, to see results
+- In the middle of the contest
+    - Link to the voting page
+    ```
+    Halfway through the Shion Girls contest!
+    Is your favorite idol 1st or not yet? 🏆
+    VOTE NOW → http://schoolido.lu/contest/183/Who-s-your-favorite-idol-from-Shion-Girls-Academy-/
+    #LoveLive #Aqours
+    ```
+    ![](http://i.imgur.com/YXrXz32.png)
 
+- 2 days before the end (only for long contests!)
+    - Link to the voting page
+    ```
+    2 days left to vote for your favorite Umi card 🏹
+    Vote now to change her destiny → http://schoolido.lu/contest/102/What-s-your-favorite-Umi-card--2017-ed-/ 💕
+    #LoveLive #LLSIF #スクフェス #ラブライブ
+    ```
+    ![](http://i.imgur.com/BshRidA.png)
 
-<table>
-  <tr>
-    <td>New Special Contest!<br>
-Our favorite N idols deserve more love~<br>
-Vote for your favorite here → http://schoolido.lu/contest/183/Who-s-your-favorite-idol-from-Shion-Girls-Academy-/<br>
-#LLSIF #LoveLive</td>
-  </tr>
-    <tr><td>Halfway through the Shion Girls contest!<br>
-Is your favorite idol 1st or not yet? 🏆<br>
-VOTE NOW → http://schoolido.lu/contest/183/Who-s-your-favorite-idol-from-Shion-Girls-Academy-/<br>
-#LoveLive #Aqours</td>
-  </tr>
-    <tr><td>2 days left to vote for your favorite Umi card 🏹<br>
-Vote now to change her destiny → http://schoolido.lu/contest/102/What-s-your-favorite-Umi-card--2017-ed-/ 💕<br>
-#LoveLive #LLSIF #スクフェス #ラブライブ</td>
-  </tr>
-  <tr>
-    <td>1 day left to vote for your favorite Umi card 🏹<br>
-It's time to vote, get your favorite 1st! → http://schoolido.lu/contest/102/What-s-your-favorite-Umi-card--2017-ed-/💕<br>
-#LoveLive #LLSIF #スクフェス</td>
-  </tr>
-  <tr>
-    <td>12 hours left to vote for your favorite Umi card 😱<br>
-Your last chance to vote!<br>
-Do it now → http://schoolido.lu/contest/102/What-s-your-favorite-Umi-card--2017-ed-/💕<br>
-#LoveLive #LLSIF #スクフェス</td>
-  </tr>
-  <tr>
-    <td>🏹 Umi Special Contest just ended 🏹<br>
-Did your favorite card win?<br>
-Check out the TOP 10 → http://schoolido.lu/contest/result/102/What-s-your-favorite-Umi-card--2017-ed-/<br>
-#LoveLive #LLSIF #スクフェス #ラブライブ</td>
-  </tr>
-</table>
+- 1 day before the end (short + long contests)
+    - Link to the voting page
+    ```
+    1 day left to vote for your favorite Umi card 🏹
+    It's time to vote, get your favorite 1st! → http://schoolido.lu/contest/102/What-s-your-favorite-Umi-card--2017-ed-/💕
+    #LoveLive #LLSIF #スクフェス
+    ```
+    ![](http://i.imgur.com/ErMPiUP.png)
 
+- 12 hours before the end (only for long contests!)
+    - Link to the voting page
+    ```
+    12 hours left to vote for your favorite Umi card 😱
+    Your last chance to vote!
+    Do it now → http://schoolido.lu/contest/102/What-s-your-favorite-Umi-card--2017-ed-/💕
+    #LoveLive #LLSIF #スクフェス
+    ```
+    ![](http://i.imgur.com/YHvPm9n.png)
+
+- When it ends, to see results
+    - Link to the **results** page
+    ```
+    🏹 Umi Special Contest just ended 🏹
+    Did your favorite card win?
+    Check out the TOP 10 → http://schoolido.lu/contest/result/102/What-s-your-favorite-Umi-card--2017-ed-/
+    #LoveLive #LLSIF #スクフェス #ラブライブ
+    ```
+    ![](http://i.imgur.com/r7T4E4v.png)
+    
+    
+    ***
+    ***
+    ***
 * **Schedule:**
 
     * Events
