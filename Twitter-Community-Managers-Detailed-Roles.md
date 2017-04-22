@@ -563,24 +563,20 @@ Have you played the 529🎶 10⭐️ "Natsu, Owaranaide" [Master] version yet?<b
       ![](http://i.imgur.com/8vgDpsP.jpg)
 - Most of the time though, the only thing you'll have to tweet about is the B-sides exclusive songs. There's 2 separate tweets to make for this.
 - 1st tweet:
-    <table>
-  <tr>
-    <td>🗺 WILD STARS will be in B-sides from March 11th to 17th! More rewards✨🎉<br>
-Song Info+discuss it → http://schoolido.lu/songs/WILD%20STARS/<br>
-#LLSIF #LoveLive</td>
-</table>
-  </tr>
+    ```
+    🗺 WILD STARS will be in B-sides from March 11th to 17th! More rewards✨🎉<
+    Song Info+discuss it → http://schoolido.lu/songs/WILD%20STARS/
+    #LLSIF #LoveLive
+    ```
     - Image: song cover
     - Example: [tweet](https://twitter.com/schoolidolu/status/839682747505377280)
       ![](http://i.imgur.com/My5876u.jpg)
 - 2nd tweet
-   <table>
-  <tr>
-    <td>🗺 WILD STARS was featured in KLabGamesStation 19 with 3 tips to clear the EXPERT song 👾🎉<br>
-Watch → https://www.youtube.com/watch?v=7ZpTbeOM2G4<br>
-#LLSIF #LoveLive</td>
-  </tr>
-</table>
+    ```
+    🗺 WILD STARS was featured in KLabGamesStation 19 with 3 tips to clear the EXPERT song 👾🎉
+    Watch → https://www.youtube.com/watch?v=7ZpTbeOM2G4
+    #LLSIF #LoveLive
+    ```
     - 1st Image: Screenshot of the KlabGamesStation live stream, when the song is about to start where we can see the cover
     - 2nd image: Screenshot of the KlabGamesStation live stream where we see the tips to clear the song
     - Example: [tweet](https://twitter.com/schoolidolu/status/839682872415932416)
