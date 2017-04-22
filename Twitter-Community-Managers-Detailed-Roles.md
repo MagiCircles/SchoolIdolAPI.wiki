@@ -649,10 +649,6 @@ It's voiced by Yohane's voice actress Aikyan<br>
   </tr>
 </table>
 
-***
-***
-***
-
 # Seiyuu News
 
 - Seiyuu = voice actresses
@@ -760,6 +756,8 @@ Get 5 free love gems 💝 in #LLSIF EN now<br>
 + Vote for your favorite cards → http://schoolido.lu/contest/102/What-s-your-favorite-Umi-card--2017-ed-/<br>
 #LoveLive #ラブライブ</td><td><img src="https://pbs.twimg.com/media/C6S_KuGUsAAPC8V.png:large"></td></tr></table>
   </tr></table>
+
+
 * Throughout the day: quotes/info about the character.
     - Find funny parts of the anime and use a screenshot
     - Share animated GIFs with quotes
