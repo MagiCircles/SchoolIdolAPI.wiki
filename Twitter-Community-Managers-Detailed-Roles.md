@@ -773,6 +773,8 @@ Get 5 free love gems 💝 in #LLSIF EN now<br>
     - Example: [tweet](https://twitter.com/schoolidolu/status/854863176877264896)
       ![](http://i.imgur.com/rICjUOo.jpg)
 * If we're having a giveaway: schedule that too!
+    - Example: [tweet](https://twitter.com/schoolidolu/status/837691465299980289)
+      ![](http://i.imgur.com/iYcuoHK.jpg)
     <table>
   <tr>
     <td>🏹 Celebrate Umi's birthday with the School Idol Tomodachi community! 🎂<br>
@@ -780,8 +782,6 @@ Enter our giveaway → http://schoolido.lu/activities/5347821/ ← 🎁🎉<br>
 #Aqours #LoveLive</td><td><img src="https://pbs.twimg.com/media/C67AR5OV0AAuED-.jpg"></td>
   </tr>
 </table>
-    - Example: [tweet](https://twitter.com/schoolidolu/status/837691465299980289)
-      ![](http://i.imgur.com/iYcuoHK.jpg)
 
 - If we don't have a giveaway, tweet to encourage people to post about the birthday on School Idol Tomodachi~
     - Example: [tweet](https://twitter.com/schoolidolu/status/829872275029504001)
