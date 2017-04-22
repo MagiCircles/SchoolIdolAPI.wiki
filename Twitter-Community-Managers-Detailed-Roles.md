@@ -123,12 +123,10 @@ Finished guides:
     - Example: [tweet](https://twitter.com/schoolidolu/status/853231773181804545)
         ![](http://i.imgur.com/yTHOf5Y.jpg)
     - Template:
-      <table>
-        <tr>
-          <td>🇯🇵 Download clean UR pair pictures of Valentine's Mari + Yohane on School Idol Tomodachi → http://schoolido.lu/collection/Kimono/ 👌✨<br>
-       #LLSIF #LoveLive #スクフェス</td>
-        </tr>
-    </table>
+      ```
+    🇯🇵 Download clean UR pair pictures of Valentine's Mari + Yohane on School Idol Tomodachi → http://schoolido.lu/collection/Kimono/ 👌✨
+       #LLSIF #LoveLive #スクフェス
+       ```
 
 # JP Events Announcements
 
