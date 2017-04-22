@@ -713,16 +713,16 @@ Preview: https://www.youtube.com/watch?v=6zupo29cYdc<br>
     - 3 times for EN: all 3 at midnight UTC, a day before the birthday date, the same day, and the day after.
     - For the last day, you might change "Until March 16th:" to "Last day!".
     - Steps scouting box
-    <table>
-      <tr>
-        <td> 🗺 Until March 16th: Umi only scouting box by steps!🏹<br>
-    1) 30💖 1 SR+ guaranteed<br>
-    2) 40💖 1 SR+ guaranteed<br>
-    3) 50💖 1 SSR+ guaranteed<br>
-    #LLSIF #スクフェス</td>
-<td><img src="https://pbs.twimg.com/media/C6TGPJIU0AAJ_tP.png:large"></td>
-      </tr>
-    </table>
+      <table>
+        <tr>
+          <td> 🗺 Until March 16th: Umi only scouting box by steps!🏹<br>
+          1) 30💖 1 SR+ guaranteed<br>
+          2) 40💖 1 SR+ guaranteed<br>
+          3) 50💖 1 SSR+ guaranteed<br>
+        #LLSIF #スクフェス</td>
+            <td><img src="https://pbs.twimg.com/media/C6TGPJIU0AAJ_tP.png:large"></td>
+         </tr>
+       </table>
      - Regular scouting box
         <table>
           <tr>
