@@ -782,7 +782,8 @@ Enter our giveaway → http://schoolido.lu/activities/5347821/ ← 🎁🎉<br>
 </table>
     - Example: [tweet](https://twitter.com/schoolidolu/status/837691465299980289)
       ![](http://i.imgur.com/iYcuoHK.jpg)
-* If we don't have a giveaway, tweet to encourage people to post about the birthday on School Idol Tomodachi~
+
+- If we don't have a giveaway, tweet to encourage people to post about the birthday on School Idol Tomodachi~
     - Example: [tweet](https://twitter.com/schoolidolu/status/829872275029504001)
       ![](http://i.imgur.com/WnpVdQq.jpg)
 
