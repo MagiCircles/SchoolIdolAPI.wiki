@@ -20,6 +20,8 @@ Finished guides:
 - [Birthday Schedule](#birthday-schedule)
 - [Contests Schedule](#contests-schedule)
 
+- [FAQ](#faq)
+
 # JP New cards
 
 - ⚠️ VERY Time sensitive (< 1 min)
@@ -1198,3 +1200,11 @@ Timezones?
 - On School Idol Tomodachi, the event dates and times have their timezones displayed next to them
 - JP in-game news are always in Japan timezone
 - EN in-game news will always specify the timezone, but most of the time it says "UTC"
+
+Schedule tweets?
+
+- To schedule a tweet, open tweetdeck, then click the top left button to write a tweet.
+- A side panel will open. write your tweet and add one image (only one).
+- Then don't click tweet, but use the button below to select a date and time when the tweet will be published.
+- The date and time is in your timezone.
+- To convert Japan time and UTC time to your own timezone, I suggest to use this: https://www.timeanddate.com/worldclock/converter.html?p1=1440&p2=248&p3=236&p4=224
