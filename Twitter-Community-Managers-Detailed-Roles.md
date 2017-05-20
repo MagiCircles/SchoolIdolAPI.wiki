@@ -901,7 +901,7 @@ Schedule the following tweets:
 
 ![](https://pbs.twimg.com/media/C7MBjmbU8AEWQ9a.jpg)
 
-###### 6 hours before the event starts
+#### 6 hours before the event starts
 
 ![Example](http://i.imgur.com/cpjrDT6.png)
 
@@ -912,7 +912,7 @@ Don't miss it with the countdown → http://schoolido.lu/events/%E9%9B%A2%E3%81%
 
 Image: Event banner
 
-###### When the maintenance starts (1 hour before the event starts)
+#### When the maintenance starts (1 hour before the event starts)
 
 [Example](https://twitter.com/schoolidolu/status/842647868338978816)
 
@@ -941,7 +941,7 @@ Here → http://schoolido.lu/cards/?name=Kousaka%20Honoka&with_side_story=on
 
 [Example](https://twitter.com/schoolidolu/status/838267844034875392)
 
-###### When the event starts
+#### When the event starts
 
 ```
 🇯🇵 #LLSIF Score Match just started! Are you gonna rush to get Ruby? Share your time!
@@ -987,7 +987,7 @@ for the others it has to be 48 hours before, then 24 hours, then 12 hours, then 
 
 ---
 
-###### When the maintenance starts: ask people to guess the next cards
+#### When the maintenance starts: ask people to guess the next cards
 
 ![](http://i.imgur.com/saW3b7e.png)
 
@@ -1000,7 +1000,7 @@ Can you guess who it will be?
 
 [Example](https://twitter.com/schoolidolu/status/853133287145054208)
 
-###### Halfway through the maintenance: mini games
+#### Halfway through the maintenance: mini games
 
 Examples:
 - https://twitter.com/schoolidolu/status/826309931477327873
@@ -1019,7 +1019,7 @@ If you're bored while waiting, try your knowledge of idols with our trivia: http
 - [Download full size image for LoveLive! memory](https://drive.google.com/file/d/0Bw8n0yHMUHF-U3g1VFQ5OXpoQjQ/view)
 - For Trivia, you can just take a screenshot of the website, we don't have an official logo
 
-###### A few hours after the event ends: share your score
+#### A few hours after the event ends: share your score
 
 ![](http://i.imgur.com/J5S2GIu.png)
 
