@@ -19,6 +19,7 @@ Finished guides:
 
 - [Birthday Schedule](#birthday-schedule)
 - [Contests Schedule](#contests-schedule)
+- [Events Schedule](#events-schedule)
 
 - [FAQ](#faq)
 
@@ -880,207 +881,190 @@ Schedule the following tweets:
     ```
     ![](http://i.imgur.com/r7T4E4v.png)
     
-    
-    ***
-    ***
-    ***
-* **Schedule:**
+# Events Schedule
 
-    * Events
+- 🇯🇵 Japanese version + 🗺 English version
+- Should be done in 2 parts:
+    - After the event gets announced:
+        - 6 hours before the event starts
+        - When the maintenance starts (1 hour before the event starts)
+        - When the event starts
+    - After the event starts:
+        - Halfway through
+        - 2 days before the end
+        - 1 day before the end
+        - 12 hours before the end
+        - When the maintenance starts: ask people to guess the next cards
+        - Halfway through the maintenance: mini games
+        - A few hours after the event ends: share your score
+- Happens 4 times a month (2 events per version)
 
-        * When it starts
+![](https://pbs.twimg.com/media/C7MBjmbU8AEWQ9a.jpg)
 
-        * Cards stats
+###### 6 hours before the event starts
 
-        * Halfway through
+![Example](http://i.imgur.com/cpjrDT6.png)
 
-        * 2 days before the end
+```
+🗺 6 hours left until the #LLSIF "Don't Let Me Go You are My Love" Token Event starts!
+Don't miss it with the countdown → http://schoolido.lu/events/%E9%9B%A2%E3%81%95%E3%81%AA%E3%81%84%E3%81%A7You%20are%20my%20love/
+```
 
-        * 1 day before the end
+Image: Event banner
 
-        * 12 hours before the end
-        * When it ends
+###### When the maintenance starts (1 hour before the event starts)
 
+[Example](https://twitter.com/schoolidolu/status/842647868338978816)
 
-
-next is event reminders
-for both EN and JP, the event gets announced, and then the event starts 24 hours after that
-within these 24 hours, you have 2 tweets to schedule:
-when the maintenance starts (one hour before the event starts)
+```
 🗺 The #LLSIF maintenance just started~
 This means you have one hour to watch all the Honoka side stories!
 Here → http://schoolido.lu/cards/?name=Kousaka%20Honoka&with_side_story=on
-ryuko - Today at 10:57 AM
-so basically like the tweets about eli earlier
-db0 - Today at 10:57 AM
-here's an example: https://twitter.com/schoolidolu/status/842647868338978816
+```
 
-LoveLive! Sukutomo 友 (@schoolidolu)
-:map: The #LLSIF maintenance just started~ This means you have one hour to watch all the Honoka side stories! Here → https://t.co/4nIva0xiEV
+- To generate the link, go to your browser, copy this link:
+  `http://schoolido.lu/cards/?name=XXXXXXX&with_side_story=on`
+  replace `XXXXXXX` with the Name of the idol, or multiple idols separated with `,`
 
-Twitter
-the image can be anything, but i recommend using the guide to watch side stories + the banner of the event
-ryuko - Today at 10:57 AM
-alright
-db0 - Today at 10:58 AM
-here is the guide to watch side stories: https://drive.google.com/file/d/0Bw8n0yHMUHF-RVFEZ21sMkdTaHc/view
-Google Docs
-Screen Shot 2017-02-05 at 1.34.57 PM.png
+  For example, `Kousaka Honoka,Nishikino Maki`
 
-always the same image :smiley:
-another example with the JP banner: https://twitter.com/schoolidolu/status/838267844034875392(edited)
-from:schoolidolu watch side - Twitter Search
-The latest Tweets on from:schoolidolu watch side. Read what people are saying and join the conversation.
-Twitter
-do you think you can make an edit like that?
-db0 - Today at 11:00 AM
-to create the link, use this link as a template and replace with the name of the idol you want: http://schoolido.lu/cards/?name=Kousaka%20Honoka&with_side_story=on
-i recommend to paste this link in the URL bar of your browser (google chrome or else) and change the name from there, then load the page to check if it worked, then copy the link from there
-google chrome will change the special characters for you when you copy and you'll get a valid link
-for multiple idols, you can use a comma
-for example:
-http://schoolido.lu/cards/?name=Kousaka%20Honoka,Hoshizora%20Rin&with_side_story=on
-ryuko - Today at 11:02 AM
-ah, thank you!
-db0 - Today at 11:03 AM
-if you have trouble making the link or images, tell me, ill help you
-then right when it starts, you have to schedule this tweet:
+  Press enter, check if both idols appear and copy-paste the URL from your browser, which will have the correct encoded characters.
+
+- For the image, download [the guide to watch side stories](https://drive.google.com/file/d/0Bw8n0yHMUHF-RVFEZ21sMkdTaHc/view)
+    - If you don't have a photo editor, you can use it as is, but the tweet will have more impact if you make a montage
+    - Pick a background (from here)[https://drive.google.com/drive/u/0/folders/0Bw8n0yHMUHF-Y3V1VUl6VEtqOEE] and open it in a photo editor
+    - Put the event banner vertically center, taking the full width
+    - Add [the guide to watch side stories](https://drive.google.com/file/d/0Bw8n0yHMUHF-RVFEZ21sMkdTaHc/view) in the middle
+    - Final image:
+      ![](https://pbs.twimg.com/media/C6IGJa0VMAI9BvK.jpg:large)
+    - You don't have to follow exactly this guide, you can make your own image if you'd like to. This guide is easy if you don't know much about graphic design :)
+
+[Example](https://twitter.com/schoolidolu/status/838267844034875392)
+
+###### When the event starts
+
+```
+🇯🇵 #LLSIF Score Match just started! Are you gonna rush to get Ruby? Share your time!
+Countdown → http://schoolido.lu/events/Score%20Match%20Round%2030/ …
+#LoveLive #Aqours
+```
+
+```
 🇯🇵 The #LLSIF Medley Festival just started!
 Are you gonna rush to get Hanamaru?
 Share your time!
 Countdown → https://t.co/xsG0JJ8N7O
 #スクフェス
-the link is a link to the event page
-the image is the event banner
-ryuko - Today at 11:05 AM
-alright! sounds good
-db0 - Today at 11:07 AM
-once the event starts, we can get the full image of the background of the event
-https://pbs.twimg.com/media/C7MBjmbU8AEWQ9a.jpg
+```
 
-it looks like this
-we can get if from the site i showed you
-https://luckylucky.kirara.ca/
-ryuko - Today at 11:10 AM
-how do i specifically get an image from there?
-db0 - Today at 11:10 AM
-https://luckylucky.kirara.ca/en_des/tree/assets/image/event/contents
-This is for EN you can bookmark this link
-It will be one of these files
-ryuko - Today at 11:11 AM
-oh thank you!
-db0 - Today at 11:11 AM
-You can guess from the name of the file it's usually the last one of each set of images
-You can see in the filenames bt fs ma mf
-That's the shortnames for the event types and it's usually the last of each
-Or the one before
-Same link, but for JP: https://luckylucky.kirara.ca/jp_des/tree/assets/image/event/contents
-Bookmark both :)
-ryuko - Today at 11:13 AM
-ah, i see how to get through it now
-db0 - Today at 11:14 AM
-It's all the files available inside the game source :)
-ryuko - Today at 11:15 AM
-i see now :>
-when i opened it last night i was like "whoa thats a lot of text i cant recognize" so thank you
-db0 - Today at 11:18 AM
-ok so after you get this super cool image :sunglasses:
-you can schedule the rest of the tweets
+Image: event banner
+
+---
+
+![](http://i.imgur.com/OWkWsYj.jpg)
+
+After the event starts, all the scheduled tweets are very similar. They all use the full size image.
+
+[Example of all the tweets](https://twitter.com/search?f=tweets&q=from%3Aschoolidolu%20Maki%2FHanayo%20Challenge%20Festival!%20)
+
+You'll need the full screen image ([example](https://pbs.twimg.com/media/C7MBjmbU8AEWQ9a.jpg))
+
+- You can get the full size image after asking permissions to access this website:
+    - [EN backgrounds](https://luckylucky.kirara.ca/en_des/tree/assets/image/event/contents)
+    - [JP backgrounds](https://luckylucky.kirara.ca/jp_des/tree/assets/image/event/contents)
+
 - Halfway through
 - 2 days before the end
 - 1 day before the end
 - 12 hours before the end
-- when it ends(edited)
-all of these use the same image
-that you just got
-check out this link, it should show you all the tweets for the same event, it gives you an idea of what needs to be done: https://twitter.com/search?f=tweets&q=from%3Aschoolidolu%20Maki%2FHanayo%20Challenge%20Festival!%20&src=typd
-from:schoolidolu Maki/Hanayo Challenge Festival! - Twitter Search
-The latest Tweets on from:schoolidolu Maki/Hanayo Challenge Festival! . Read what people are saying and join the conversation.
-Twitter
-you can also bookmark that link for future reference :smiley:
-ryuko - Today at 11:21 AM
-sounds great :ok_hand:
-db0 - Today at 11:21 AM
-they're all pretty much the same, just the text changes slightly
-you can also change the image to add 1 day left or 2 days left, you don't have to
-it's easy to schedule all of them in a row because the text is very similar, so you copy paste, edit, schedule, and again for the next one :smiley:
-the tricky part is figuring out the right time to tweet
-for the halfway through the time doesn't matter that much
-for the others it has to be 48 hours before, then 24 hours, then 12 hours, then exactly when it ends
-it's a bit tricky, so to make sure i tweet them at the right time, i use this: https://www.timeanddate.com/worldclock/converter.html?iso=20170420T030000&p1=1440&p2=248&p3=236&p4=224
 
-for me i live in singapore and san francisco (i travel between the 2) so i added that, but you should remove these 2 and add your city instead :smiley:
-then you enter the exact date time when the event ends (in UTC or japan time depending on EN or JP)
-and you can calcuate from there
-if you have something else to manage timezone, of course, you don't need to use my thing :smiley:
-ryuko - Today at 11:26 AM
-thank you!
-db0 - Today at 11:28 AM
-and then there's one more tweet you can make if you want
-when maintenance start, we like to promote our mini games
-so you can schedule that if you'd like as well
-ryuko - Today at 11:28 AM
-oh alright!
-the minigames are very cute
-db0 - Today at 11:29 AM
-here are 2 examples:
+They're all pretty much the same, just the text changes slightly. You can also change the image to add 1 day left or 2 days left, you don't have to.
+
+It's easy to schedule all of them in a row because the text is very similar, so you copy paste, edit, schedule, and again for the next one :smiley:
+
+The tricky part is figuring out the right time to tweet. For the halfway through the time doesn't matter that much
+for the others it has to be 48 hours before, then 24 hours, then 12 hours, then exactly when it ends. It's a bit tricky, so to make sure I tweet them at the right time, I use [this link](https://www.timeanddate.com/worldclock/converter.html?iso=20170420T030000&p1=1440&p2=248&p3=236&p4=224) (change to your city timezone). Then you enter the exact date time when the event ends (in UTC or japan time depending on EN or JP) and you can calculate from there.
+
+---
+
+###### When the maintenance starts: ask people to guess the next cards
+
+![](http://i.imgur.com/saW3b7e.png)
+
+```
+🇯🇵 The #LLSIF Maki/Hanayo Challenge Festival just ended! ⏲
+We'll get new #Aqours cards + a new N in 1 hour!
+Can you guess who it will be?
+🌟
+```
+
+[Example](https://twitter.com/schoolidolu/status/853133287145054208)
+
+###### Halfway through the maintenance: mini games
+
+Examples:
 - https://twitter.com/schoolidolu/status/826309931477327873
 - https://twitter.com/schoolidolu/status/853125744121323521
 
-LoveLive! Sukutomo 友 (@schoolidolu)
-:flag_jp: The maintenance started in #LLSIF JP! If you're bored while waiting, try your knowledge of idols with our trivia: https://t.co/sz5dwDCuJ5
+```
+🇯🇵 The maintenance started in #LLSIF JP!
+If you're bored while waiting, try your knowledge of idols with our trivia: http://schoolido.lu/trivia/ 
+```
 
-Twitter
+```
+🇯🇵 #LLSIF event just ended, it's maintenance time! While you wait, play our #LoveLive game: School Idol Memory
+→ http://schoolido.lu/memory/   ✨
+```
 
-LoveLive! Sukutomo 友 (@schoolidolu)
-:flag_jp: #LLSIF event just ended, it's maintenance time! While you wait, play our #LoveLive game: School Idol Memory → https://t.co/b4rSnnLCAC  :sparkles:
+- [Download full size image for LoveLive! memory](https://drive.google.com/file/d/0Bw8n0yHMUHF-U3g1VFQ5OXpoQjQ/view)
+- For Trivia, you can just take a screenshot of the website, we don't have an official logo
 
-Twitter
-that would be at the same time the maintenances start (before and after the events), or in the middle of the maintenance, up to you
+###### A few hours after the event ends: share your score
 
+![](http://i.imgur.com/J5S2GIu.png)
 
+```
+🇯🇵 How was the event? Did you get what you wanted?
+Share your result here: http://schoolido.lu/events/Score%20Match%20Round%2027/
+#LLSIF #LoveLive
+```
 
-Example: https://twitter.com/search?f=tweets&q=from%3Aschoolidolu%20Maki%2FHanayo%20Challenge%20Festival!%20&src=typd
+[Example](https://twitter.com/schoolidolu/status/776329987515305984)
 
-<table>
-  <tr>
-    <td>🗺 The #LLSIF maintenance just started~<br>
-This means you have one hour to watch all the Honoka side stories!<br>
-Here → http://schoolido.lu/cards/?name=Kousaka%20Honoka&with_side_story=on</td>
-  </tr>
-<td>:flag_jp: The #LLSIF Medley Festival just started! Are you gonna rush to get Hanamaru? Share your time! Countdown → https://t.co/xsG0JJ8N7O #スクフェス</td>
-  <tr>
-    <td>🇯🇵 Halfway through the #LLSIF Maki/Hanayo Challenge Festival! How are you doing?<br>
-Countdown+Info+Discuss → http://schoolido.lu/events/Challenge%20Festival%20Round%208/
-#LoveLive</td>
-  </tr>
-  <tr>
-    <td>🇯🇵 2 days left before the end of the #LLSIF Maki/Hanayo Challenge Festival! Play now!<br>
-Countdown+Discuss → http://schoolido.lu/events/Challenge%20Festival%20Round%208/
-#LoveLive</td>
-  </tr>
-  <tr>
-    <td>🇯🇵 1 day left before the end of the #LLSIF Maki/Hanayo Challenge Festival! Play now!<br>
-Countdown+Discuss → http://schoolido.lu/events/Challenge%20Festival%20Round%208/
-#LoveLive</td>
-  </tr>
-  <tr>
-    <td>🇯🇵 12 hours left before the end of the #LLSIF Maki/Hanayo Challenge Festival! Play now 😱<br>
-Countdown → http://schoolido.lu/events/Challenge%20Festival%20Round%208/
-#LoveLive</td>
-  </tr>
-  <tr>
-    <td>🇯🇵 The #LLSIF Maki/Hanayo Challenge Festival just ended! ⏲<br>
-We'll get new #Aqours cards + a new N in 1 hour!<br>
-Can you guess who it will be?<br>
-🌟</td>
-  </tr>
-  <tr>
-    <td>🗺 #LLSIF event just ended, it's maintenance time!<br>
-While you wait, play our #LoveLive game: School Idol Memory<br>
-→ http://schoolido.lu/memory/   ✨</td>
-  </tr>
-</table>
+![](http://i.imgur.com/hUtueqc.png)
+
+```
+🇯🇵 Maintenance ended!
+It's time to share your score for the Medley Festival~
+Click ➡ http://schoolido.lu/events/Medley%20Festival%20Round%2013/
+#LLSIF
+```
+
+[Example](https://twitter.com/schoolidolu/status/759644528697483265)
+
+![](http://i.imgur.com/qfBuRlt.png)
+
+```
+🇯🇵 How was the Maki chafes? Did you get the SR? T1, T2?
+🏆 Share your rank: http://schoolido.lu/events/Challenge%20Festival%20Round%201
+#LoveLive #スクフェス
+```
+
+[Example](https://twitter.com/schoolidolu/status/709901840024875008)
+
+![](http://i.imgur.com/Z3WtVym.png)
+
+```
+🗺 How was the #LLSIF EN Umi event? Did you get the SR? T1, T2?
+🏆 Share your rank: http://schoolido.lu/events/%E5%B9%BC%E3%81%AA%E3%81%98%E3%81%BF%E3%81%AE2%E4%BA%BA%E3%80%82/ …
+#LoveLive
+```
+
+[Example](https://twitter.com/schoolidolu/status/647808471304417281)
+
+***
+***
+***
 
 * **Schedule:**
 
