@@ -132,18 +132,18 @@ Methods
 Methods are added when people ask for them, so if there's something that you can do on the site but not with the API, just [[Contact us]] and we'll add it.
 
 1. **[[Users|API Users]]**
- 1. [Get the authenticated user](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Users/#get-the-authenticated-user)
- 1. [Follow a user](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Users/#follow-a-user)
- 1. [Unfollow a user](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Users/#unfollow-a-user)
+    1. [Get the authenticated user](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Users/#get-the-authenticated-user)
+    1. [Follow a user](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Users/#follow-a-user)
+    1. [Unfollow a user](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Users/#unfollow-a-user)
 1. **[[Owned Cards| API Owned Cards]]**
- 1. [Note regarding adding/editing owned cards](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards/#note-regarding-adding-editing-owned-cards)
- 1. [Add an owned card](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards/#add-an-owned-card)
- 1. [Edit an owned card](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards/#edit-an-owned-card)
- 1. [Delete an owned card](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards/#delete-an-owned-card)
+    1. [Note regarding adding/editing owned cards](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards/#note-regarding-adding-editing-owned-cards)
+    1. [Add an owned card](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards/#add-an-owned-card)
+    1. [Edit an owned card](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards/#edit-an-owned-card)
+    1. [Delete an owned card](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Owned-Cards/#delete-an-owned-card)
 1. **[[Activities|API Activities]]**
- 1. [Note regarding likes](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Activities#note-regarding-likes)
- 1. [Post an activity](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Activities#post-an-activity)
- 1. [Edit an activity](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Activities#edit-an-activity)
- 1. [Delete an activity](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Activities#delete-an-activity)
- 1. [Like an activity](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Activities#like-an-activity)
- 1. [Unlike an activity](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Activities#unlike-an-activity)
+    1. [Note regarding likes](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Activities#note-regarding-likes)
+    1. [Post an activity](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Activities#post-an-activity)
+    1. [Edit an activity](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Activities#edit-an-activity)
+    1. [Delete an activity](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Activities#delete-an-activity)
+    1. [Like an activity](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Activities#like-an-activity)
+    1. [Unlike an activity](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/API-Activities#unlike-an-activity)
