@@ -51,7 +51,7 @@
 ## Help us!
 
 - Do you speak another language? [[Translate the website]]
-- Are you a graphic designer or an artist? [Submit your artwork|Graphic Designers &amp; Community Artists](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/Graphic-Designers-&-Community-Artists)
+- Are you a graphic designer or an artist? [Submit your artwork](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/Graphic-Designers-&-Community-Artists)
 - Extra time to spare? [[Join the staff team!|How to join the staff?]] _(Community Managers, Moderators, Verifications, Japanese speakers, Database maintainers, and more)_
 - Want to help us pay for the servers that host the site? [Donate](http://schoolido.lu/about/#donate)
 
