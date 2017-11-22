@@ -28,7 +28,7 @@ How?
 
 #### List of idols that need a chibi drawing
 
-- [Miyama Satoko](http://schoolido.lu/idol/Miyama Satoko/)
+- [Miyama Satoko](http://schoolido.lu/idol/Miyama%20Satoko/)
 - [Uchicchi](http://schoolido.lu/idol/Uchicchi/)
 
 Note: You can submit a chibi drawing of any character, even if someone else already submitted a drawing.
