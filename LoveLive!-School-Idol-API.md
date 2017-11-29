@@ -131,8 +131,10 @@ See also: [[API Changelog]]
 - If you have to get a very long long list of elements and then manually search through it in your code, you're doing it wrong. We provide lots of filters, so use them! If you need to filter/search through something very specific and can't find how to do it, contact me, I might update the API for you.
 
 - In general, if you have to do a `for` or a `while` in which you get data from the API (except for pagination), you're doing it wrong. There's probably a way to get the data you need without spamming with queries (and you'll just get kicked out at some point). Example:
- - If you do something like: 1/ get all the owned cards in the API 2/ for each owned card, get the card in the API
- - You should do something like: get all the owned cards with the parameter `expand_card`
+  - If you do something like:
+    1. get all the owned cards in the API
+    2. for each owned card, get the card in the API
+  - You should do something like: get all the owned cards with the parameter `expand_card`
 
 - If there's anything you're not sure about, or if you just want to know if everything is fine before publishing your code, talk to me! I'll always take the time to help.
 
