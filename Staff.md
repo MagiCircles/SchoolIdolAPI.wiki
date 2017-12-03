@@ -1,5 +1,12 @@
 # Twitter Community Manager
 
+## New joiners
+
+- nasa.deevo
+- Memoly
+- snowflakehealer
+- Oharaharmony
+
 ###  Coordinators of the community managers team, various
 
 - rdsathene
