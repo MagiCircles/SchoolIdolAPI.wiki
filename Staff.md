@@ -15,26 +15,24 @@
 
 JP New cards
 
-- Hikari_dragneel, nasa.deevo
+- Hikari_dragneel
 - Idolmistress
 - Backup: rowlet
 
 JP Events announcement
 
-- Idolmistress, nasa.deevo
+- Idolmistress
 - Hikari_dragneel
 - Backup: rowlet
 
 EN New cards
 
-- nasa.deevo
 - Cradlesong
 - Backup: ryuko
 
 EN Events announcement
 
 - Cradlesong
-- nasa.deevo
 - Backup: ryuko
 
 ### Time sensitive roles
