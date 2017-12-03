@@ -11,96 +11,38 @@
 
 - zolixe
 
-### Summary
-
-Needs re-assignement: EN Events announcement (2nd), EN New cards (1st), MASTER/B-sides reminders
-
-- **Hikari_dragneel**: JP New cards (1st), JP Events announcement (2nd), Staff picks activities | Backup: JP Daily content
-    - training done
-    - training confirmation done
-    - roles explained: JP New cards (1st), JP Events announcement (2nd), Staff picks activities, JP Daily content
-    - ready 🎉
-
-- **Idolmistress**: JP New cards (1st), JP Events announcement (1st), JP Daily content (2nd), Staff picks activities, Affiliate Links
-    - training done
-    - training confirmation done
-    - roles explained: JP New cards, JP Events announcement, JP Daily content
-    - missing roles to explain: Staff picks activities, Affiliate Links
-
-- **rowlet**: JP Daily content (1st), Contests schedule, Affiliate Links | Backup: JP New cards, JP Events announcement
-    - training done
-    - training confirmation done - waiting for list of extra twitter followed
-    - roles explained: JP Daily content (1st), Contests - waiting for guide confirmation
-
-- **Maralina**: ??, Birthday schedule, Contests schedule, Affiliate Links
-    - training done
-    - training confirmation done
-    - roles explained: pending confirmation of birthday/contests guides
-
-- **Cradlesong**: EN Events announcement (1st), EN Daily content (1st), EN New cards (2nd), KLab Game Station B-sides, Love Live! News (1st), Limited scouting boxes
-    - training done
-    - training confirmation done - waiting for iftt alarms
-    - roles explained: EN events announcements
-
-- **ryuko**: JP Event cards, EN Daily content, KLab Game Station B-sides, Events reminders, MASTER/B-sides reminders | Backup: EN New cards, EN Events announcement
-    - training done
-    - training confirmation in progress
-    - roles explained: JP Event cards, EN Daily content, KLab Game Station B-sides, Events reminders, MASTER/B-sides reminders, EN New cards, EN Events announcement
-    - ready 🎉
-
-- **hoochMTZ**: EN Daily content (1st), Seiyuu news (1st)
-    - training done
-    - training confirmation done
-    - roles explained: EN Daily content (1st), Seiyuu news (1st)
-    - may need an other role, suggested love live news
-
-- **Amir-chan-kun**: JP Event cards, Events reminders, Limited scouting boxes, Affiliate Links | Backup: Seiyuu news
-    - training done
-    - training confirmation in progress
-    - no response after multiple days
-
-- **nekocc3**: Seiyuu news (2nd), Events reminders | Backup: Love Live! News
-    - training done
-    - training confirmation done
-    - roles explained: Events reminders, Love Live! News, Seiyuu news
-    - ready 🎉
-
-- **Weedspagon**: Birthday schedule, Limited scouting boxes, MASTER/B-sides reminders
-    - training done
-    - training confirmation in progress
-
 ### Very time sensitive roles
 
 JP New cards
 
-- 1st: Hikari_dragneel
-- 2nd: Idolmistress
+- Hikari_dragneel, nasa.deevo
+- Idolmistress
 - Backup: rowlet
 
 JP Events announcement
 
-- 1st: Idolmistress
-- 2nd: Hikari_dragneel
+- Idolmistress, nasa.deevo
+- Hikari_dragneel
 - Backup: rowlet
 
 EN New cards
 
-- 1st: ??
-- 2nd: Cradlesong
+- nasa.deevo
+- Cradlesong
 - Backup: ryuko
 
 EN Events announcement
 
-- 1st: Cradlesong
-- 2nd: ??
+- Cradlesong
+- nasa.deevo
 - Backup: ryuko
 
 ### Time sensitive roles
 
 JP Daily content
 
-- 1st: rowlet
-- 2nd: Idolmistress
+- rowlet
+- Idolmistress
 - Backup: Hikari_dragneel
 
 JP Event cards
@@ -110,9 +52,9 @@ JP Event cards
 
 EN Daily content
 
-- 1st: Cradlesong
-- 2nd: hoochMTZ
-- Backup: ryuko
+- Cradlesong
+- hoochMTZ
+- ryuko
 
 KLab Game Station B-sides
 
