@@ -1,3 +1,12 @@
+We are making a new version of School Idol Tomodachi and deprecating the current one.
+
+Join our private Discord server to learn more: https://discord.gg/fmc6fef
+
+Everything below refers to the soon-to-be-deprecated version.
+
+***
+
+
 If you wish to contribute but you don't know what to do, feel free to [browse tasks that are ready to be implemented](https://waffle.io/schoolidoltomodachi/schoolidolapi): [![Stories in Ready](https://badge.waffle.io/schoolidoltomodachi/schoolidolapi.png?label=ready&title=Ready)](https://waffle.io/schoolidoltomodachi/schoolidolapi)
 
 ### Repository
