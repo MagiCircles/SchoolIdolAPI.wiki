@@ -144,19 +144,6 @@ Finished guides:
     - Example: [tweet](https://twitter.com/schoolidolu/status/854575655568244736)
       ![](http://i.imgur.com/LG2gYFM.png)
 
-- Announcement of the tier
-    - To know who's tier and who's points, go to http://llsif.info/jp/, click the news to get more details and go to the part that lists the cards you can get
-    - You can google translate that part to see who's tier or points
-    - Then quote the tweet you just made and add the following sentence:
-    - Template:
-      <table>
-         <tr>
-          <td>You can get Maki by playing the event normally but to get Hanayo you'll need to place well in the final rankings! </td>
-        </tr>
-      </table>
-    - Example: [tweet](https://twitter.com/schoolidolu/status/854580698019229696)
-      ![](http://i.imgur.com/roL9I9g.png)
-
 # JP Daily Content
 
 - ⏰ Time sensitive (< 1 hour)
