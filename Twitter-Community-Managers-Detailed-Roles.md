@@ -36,26 +36,8 @@ Finished guides:
 - 1st tweet, prepared before the announcement:
     - You have to be online when new cards get released, have the tweet ready on your computer (you don't need to know anything in advance, the only thing that changes in that tweet is the image - see template)
     - Then when it's the exact time, go to llsif.info/jp and save the banner
-    - Add the banner to the tweet you prepared in advance
-    - Copy the content of that tweet - you'll need it later
-    - Hit "Tweet"!
-    - Template:
-
-      <table>
-        <tr>
-          <td>🇯🇵 New cards available in Honor Scouting!<br>
-      Discover them here with images/stats/skills/downloads→ http://schoolido.lu/cards/?search ←<br>
-      #LLSIF  #スクフェス</td>
-        </tr>
-      </table>
-
-    - Example: [tweet](https://twitter.com/schoolidolu/status/851330615857238016)
-
-      ![](http://i.imgur.com/PQjWvyd.png)
-
-- 2nd tweet, same with more images:
-    - Open your own game and go to the scouting screen
-    - Take a screenshot
+        - OR open your own game and go to the scouting screen, take a screenshot and crop it
+    - Add the banner/screenshot to the tweet you prepared in advance
     - Then go to the list of cards on School Idol Tomodachi
     - Take screenshots of the new cards, with the bottom bar
         - the UR
@@ -63,12 +45,12 @@ Finished guides:
         - all the SRs in one screenshot
             - on your computer: if they're not in the same line, add &rarity=SR at the end of the URL
             - on your phone: you should have an option to get the desktop-like view
-    - Paste the previous tweet - we're re-using the same content
     - Images should be like this:
         - 1st image: cropped scouting screen
         - 2nd image: UR
         - 3rd image: SSR
         - 4th image: all SRs
+    - Hit "Tweet"!
     - Template:
 
       <table>
