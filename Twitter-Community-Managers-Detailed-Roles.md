@@ -79,7 +79,8 @@ Finished guides:
       <table>
         <tr>
           <td>🇯🇵 The new SR Riko is Pure and Perfect Lock!<br>
-      Card's stats > http://schoolido.lu/cards/1146/SR-Sakurauchi-Riko-Pure/<br>
+      Card's stats → http://schoolido.lu/cards/1146/SR-Sakurauchi-Riko-Pure/<br><br>
+      She's so cute with her braids, I'm in love 😍 Are you gonna scout for her? 👀<br><br>
       #LLSIF  #スクフェス #ラブライブ #LoveLive #Aqours</td>
           <td>Images: idolized card, normal card, (if UR or SSR) clean waifu2x images, (if N) transparents</td>
         </tr>
