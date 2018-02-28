@@ -55,9 +55,10 @@ Finished guides:
 
       <table>
         <tr>
-          <td>🇯🇵 New cards available in Honor Scouting!<br>
-      Discover them here with images/stats/skills/downloads→ http://schoolido.lu/cards/?search ←<br>
-      #LLSIF  #スクフェス</td>
+          <td>🇯🇵 New cards available in Honor Scouting!<br><br>
+      Discover them here with images/stats/skills/downloads → http://schoolido.lu/cards/?search ←<br><br>
+      Are you gonna scout for them? 👀<br><br>
+      #LLSIF  #スクフェス #ラブライブ #LoveLive #Aqours</td>
         </tr>
       </table>
 
@@ -68,20 +69,19 @@ Finished guides:
 - Cards tweets
     - For each card, starting with the UR, we write a tweet with basic stats
     - Just change the first name, attribute, skill, position in the ranking and link
-    - The image is the screenshot of the card from sukutomo
+    - 2 images: the cards images you can download from School Idol Tomodachi. Put the idolized first if possible
     - Do it for each card one by one, and start with the highest rarities, UR, SSR, then SR, then N!
-    - the N also gets her tweet~
-    - It can be a thread or separate tweets, it doesn't matter
+    - the N also gets her tweet~ 
+    - It's better to make separate tweets and not a thread
     - You might wonder why, it's because people like retweeting just the card they really like! They usually retweet the one with all the cards (either 1st or 2nd), then retweet their best girl card~
     - Template:
 
       <table>
         <tr>
-          <td>🇯🇵 Riko is Pure and Perfect Lock! It's the 20th best SR event Pure.<br>
+          <td>🇯🇵 The new SR Riko is Pure and Perfect Lock!<br>
       Card's stats > http://schoolido.lu/cards/1146/SR-Sakurauchi-Riko-Pure/<br>
-      #LLSIF #LoveLive #Aqours</td>
-          <td>Image: screenshot of the card on sukutomo, with bottom bar
-      For all cards one by one separately, including new Ns</td>
+      #LLSIF  #スクフェス #ラブライブ #LoveLive #Aqours</td>
+          <td>Images: idolized card, normal card, (if UR or SSR) clean waifu2x images, (if N) transparents</td>
         </tr>
       </table>
 
@@ -94,7 +94,7 @@ Finished guides:
     - 2nd image: idolized transparents all in one image
     - 3rd image: guide to download transparent images - [download the guide](https://drive.google.com/file/d/0Bw8n0yHMUHF-Tkp6VzVtMjZOekk/view)
     - Template:
-      <table><tr><td>🇯🇵 Download transparent images of the new Little Devil cards on School Idol Tomodachi → http://schoolido.lu/collection/Little%20Devil/ ✨<br>#LLSIF #LoveLive</td></td></tr></table>
+      <table><tr><td>🇯🇵 Download transparent images of the new Little Devil cards on School Idol Tomodachi → http://schoolido.lu/collection/Little%20Devil/ ✨<br><br>If you use them, show us your creations! 👀<br><br>#LLSIF  #スクフェス #ラブライブ #LoveLive #Aqours</td></td></tr></table>
     - Example: [tweet](https://twitter.com/schoolidolu/status/833583436908552193)
       ![](http://i.imgur.com/YWt1Oq3.png)
 
@@ -110,7 +110,7 @@ Finished guides:
     - Template:
     ```
     🇯🇵 Download clean UR pair pictures of Valentine's Mari + Yohane on School Idol Tomodachi → http://schoolido.lu/collection/Kimono/ 👌✨
-    #LLSIF #LoveLive #スクフェス
+    #LLSIF  #スクフェス #ラブライブ #LoveLive #Aqours
     ```
 
 # JP Events Announcements
@@ -133,9 +133,10 @@ Finished guides:
     - Template:
       <table>
         <tr>
-          <td>🇯🇵 Next event is a Challenge Festival with SR Maki & Hanayo!<br>
-      Countdown before it starts → http://schoolido.lu/events/Challenge%20Festival%20Round%208/<br>
-      #LLSIF #LoveLive
+          <td>🇯🇵 Next event is a Challenge Festival with SR Maki & Hanayo!<br><br>
+      Countdown before it starts → http://schoolido.lu/events/Challenge%20Festival%20Round%208/<br><br>
+      You can get Maki by playing the event normally but to get Hanayo you'll need to place well in the final rankings! <br><br>
+      #LLSIF  #スクフェス #ラブライブ #LoveLive #Aqours
           </td>
         </tr>
       </table>
