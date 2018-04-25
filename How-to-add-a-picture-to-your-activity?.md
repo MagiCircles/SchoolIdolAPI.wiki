@@ -31,7 +31,8 @@ example:
 
 markdown using "Original GIF Link"
 
-\![](https://i.imgur.com/VEaOuLw.gif)
+\!\[\]\(https://i.imgur.com/VEaOuLw.gif\)
+
 
 
 ![](https://i.imgur.com/VEaOuLw.gif)
