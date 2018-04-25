@@ -8,10 +8,6 @@ Here's some more image tips:
 
 ![Using Imgur to add images to Sukutomo Activity Posts](https://i.imgur.com/zSF0UQU.jpg)
 
-* * *
-
-[友 News Feed Archive](http://schoolido.lu/activities/5464949/)
-
 
 ***
 
