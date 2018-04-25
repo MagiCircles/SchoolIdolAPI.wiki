@@ -15,9 +15,9 @@ Here's some more image tips:
 
 ***
 
-# **For Animated Gifs**
+# **For Animated Gifs in activities**
 
-Animated gifs have an additional option under imgur (the above instructions were written using static images).
+Animated gifs have an additional option under imgur.com (the above instructions were written using static images).
 
 For animated gifs, there is an additional field entitled
 
