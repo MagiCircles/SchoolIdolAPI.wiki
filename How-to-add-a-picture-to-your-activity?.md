@@ -29,6 +29,9 @@ example:
 
 [https://imgur.com/VEaOuLw](https://imgur.com/VEaOuLw)
 
-markedown using "Original GIF Link"
+markdown using "Original GIF Link"
+
+\![](https://i.imgur.com/VEaOuLw.gif)
+
 
 ![](https://i.imgur.com/VEaOuLw.gif)
