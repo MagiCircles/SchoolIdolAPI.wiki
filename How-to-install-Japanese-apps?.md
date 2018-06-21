@@ -1,3 +1,5 @@
+ℹ️  This guide might be outdated. Please refer to [this guide](https://github.com/MagiCircles/Circles/wiki/Install-Japanese-apps) for the latest version.
+
 This guide allows you to download apps directly from the stores, so you only have to follow this once and you will be able to update the app without having to install anything else!
 
 - [Android](#android)
