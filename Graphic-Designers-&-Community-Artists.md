@@ -5,6 +5,8 @@ Anyone can submit an artwork anytime, all levels accepted. There's no competitio
 Submit a chibi character
 ==
 
+# ⚠️ WE DO NOT ACCEPT CHIBI ILLUSTRATIONS ANYMORE
+
 We need chibi drawings of **all the idols in LLSIF** for [this page](http://schoolido.lu/idols/).
 
 Those drawings also appear on [the map](http://schoolido.lu/map/), [the profiles](http://schoolido.lu/users/), [the contests rankings](http://schoolido.lu/contest/best/) and [the credits page](http://schoolido.lu/about/).
