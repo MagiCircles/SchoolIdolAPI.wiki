@@ -101,7 +101,7 @@ To get the full UR pair [Card Object](#objects) in `card`, use the parameter `ex
 
 ##### Choices
 
-- __rarity__: `N`, `R`, `SR`, `UR`
+- __rarity__: `N`, `R`, `SR`, `SSR`, `UR`
 - __attribute__: `Smile`, `Pure`, `Cool`, `All`
 - __skill__: `Score Up`, `Healer`, `Perfect Lock`, `Perfect Charm`, `Rhythmical Charm`, `Timer Yell`, `Timer Charm`, `Rhythmical Yell`, `Total Charm`, `Total Trick`, `Perfect Yell`, `Total Yell`, `Timer Trick`
 
