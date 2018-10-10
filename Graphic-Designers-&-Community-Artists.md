@@ -38,30 +38,44 @@ Note: You can submit a chibi drawing of any character, even if someone else alre
 Submit a Special Contest banner
 ==
 
-We need banners to illustrate our **Special Contests**. You can see the list of all the banners [here](http://schoolido.lu/contest/results/), but you're free to express your creativity~
+We need banners to illustrate our **Special Contests** and **Birthday Giveaways**. You can see the list of all the banners [here](http://schoolido.lu/contest/results/), but you're free to express your creativity~
 
-The banner will be posted on various sites when we announce the contest. We will mention you on Twitter when the contest is announced, but you can opt-out if you don't want to.
-
-Requirements:
+⚠️ Requirements ⚠️ 
 
 - Can be a graphic editing or a fan-art drawing
+
 - Minimum width 900px, minimum height 600px.  But the higher the quality the better!
-- The contest question must be vertically exactly in the middle of the picture (only that part is visible on the homepage). [See this](http://i.imgur.com/Icdi7o5.png)
-- If the question doesn't look very nice in the middle of the image, you can submit two banners: one for the homepage and one for the rest (example: [homepage banner](https://i.imgur.com/sZO3jzI.png) ~1700x500 + [banner](https://i.imgur.com/BR3X6Z0.png) ~900x600)
-- It must be the **exact same question** (copy-paste it, don't re-write it)
-- "School Idol Tomodachi Special Contest" must also be written somewhere
+
+- For Special Contests:
+    - Main text: Question in banner assignment doc
+    - It must be the **exact same question** (copy-paste it, don't re-write it)
+    - "School Idol Tomodachi Special Contest" must also be written somewhere
+- For Birthday Giveaways:
+    - Main text: "Happy Birthday {name of the idol}!" (Example: "Happy Birthday Eli!")
+    - The birthday date must also be written somewhere (Example: "01.06" or "January 6th")
+    - "School Idol Tomodachi Giveaway" must also be written somewhere
+
+- The main text must be vertically exactly in the middle of the picture (only that part is visible on the homepage).
+    ![](http://i.imgur.com/Icdi7o5.png)
+
+- If the main text doesn't look very nice in the middle of the image, you can submit two banners:
+    - Main banner: ~900x600 ([example](https://i.imgur.com/BR3X6Z0.png))
+    - Homepage banner: ~1700x500 ([example](https://i.imgur.com/sZO3jzI.png))
+
 - Don't use fan-arts you don't own! Use official artworks or your own
+
 - You may write your name on the banner if you want to, as long as it doesn't take more than 5% of the banner
-- Need inspiration? [Check out the previous banners](http://schoolido.lu/contest/results/)
-- Though we used to do it in the past, don't write the dates on the banner, as they might change and it would be annoying to edit the picture.
-- We give you a deadline to submit the banner, but it's better if you send it as early as possible :)
+
+- Need inspiration? Check out the [previous contest banners](http://schoolido.lu/contest/results/) and [previous birthday giveaways](https://schoolido.lu/giveaways/).
+
+- Though we used to do it in the past, don't write the dates of the contest/giveaway on the banner, as they might change and it would be annoying to edit the picture.
+
+- We give you a 30 days limit to submit the banner, but it's better if you send it as early as possible :)
 
 How?
 
-- [[Contact us]] before starting.
-- I'll ask you a few questions to see if I can find an upcoming Special Contest you might be interested in, and you tell me if you want to make the banner.
-- You have until one day before the event starts to send me the banner.
-- You can do multiple banners if you want, there's no limit.
+- [Join the graphic design team](https://github.com/MagiCircles/Circles/wiki/Join-the-graphic-design-team)
+- Once you're in the team, read the instructions in the pinned messages.
 
 ***
 
