@@ -76,7 +76,3 @@ How?
 
 - [Join the graphic design team](https://github.com/MagiCircles/Circles/wiki/Join-the-graphic-design-team)
 - Once you're in the team, read the instructions in the pinned messages.
-
-***
-
-If you're interested in making lots of artworks for us, you can also join the **staff team**. We have a Twitter private group [now on discord] in which artists talk together and admins ask when they need something done for the site. [[Contact us]] with your Twitter username and we will add you!
