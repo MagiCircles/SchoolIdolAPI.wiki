@@ -61,6 +61,7 @@ GET http://schoolido.lu/api/songs/
 | `is_event` | `True` or `False` | |
 | `is_daily_rotation` | `True` or `False` | |
 | `available` | `True` or `False` | |
+| `main_unit` | `μ's` or `Aqours` | |
 
 - Ordering by any field is possible.
 - Ordering by `random` is possible.
