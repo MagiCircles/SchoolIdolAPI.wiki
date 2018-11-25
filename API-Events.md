@@ -19,6 +19,8 @@ Objects
 | `english_end` | Date `yyyy-MM-dd'T'HH:mm:ssZZZZZ` | "2014-07-15T10:00:00Z" | UTC time zone |
 | `japan_current` | Boolean | false | |
 | `world_current` | Boolean | false | |
+| `english_status` | String | unknown, announced, ongoing, finished | |
+| `japan_status` | String | unknown, announced, ongoing, finished | |
 | `japanese_t1_points` | Int | 47472 | |
 | `japanese_t1_rank` | Int | 1000 | |
 | `japanese_t2_points` | Int | 31330 | |
